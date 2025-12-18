@@ -1,0 +1,2194 @@
+tipo_contacto,agente_accion,fecha_accion,NOME,SUPERVISOR,Total
+cd,ext_aguisouz,2025-12-08,Aguida Manoela Pereira de Souza,Cinthya,47
+cd,ext_aguisouz,2025-12-09,Aguida Manoela Pereira de Souza,Cinthya,58
+cd,ext_aguisouz,2025-12-10,Aguida Manoela Pereira de Souza,Cinthya,54
+cd,ext_aguisouz,2025-12-11,Aguida Manoela Pereira de Souza,Cinthya,70
+cd,ext_aguisouz,2025-12-12,Aguida Manoela Pereira de Souza,Cinthya,45
+cd,ext_alesr,2025-12-08,Alessandro Ferreira Rodrigues,Cinthya,32
+cd,ext_alesr,2025-12-09,Alessandro Ferreira Rodrigues,Cinthya,11
+cd,ext_alesr,2025-12-10,Alessandro Ferreira Rodrigues,Cinthya,15
+cd,ext_alesr,2025-12-11,Alessandro Ferreira Rodrigues,Cinthya,23
+cd,ext_alesr,2025-12-12,Alessandro Ferreira Rodrigues,Cinthya,16
+cd,ext_alesr,2025-12-13,Alessandro Ferreira Rodrigues,Cinthya,5
+cd,ext_alvelorr,2025-12-10,Lorrayne Da Silva Alves ,Adriana,1
+cd,ext_alvelorr,2025-12-11,Lorrayne Da Silva Alves ,Adriana,15
+cd,ext_alvelorr,2025-12-12,Lorrayne Da Silva Alves ,Adriana,4
+cd,ext_alvelorr,2025-12-15,Lorrayne Da Silva Alves ,Adriana,11
+cd,ext_alycarva,2025-12-08,Alysson Kaua Rocha de Carvalho,Chayene,73
+cd,ext_alycarva,2025-12-09,Alysson Kaua Rocha de Carvalho,Chayene,26
+cd,ext_alycarva,2025-12-13,Alysson Kaua Rocha de Carvalho,Chayene,15
+cd,ext_alycarva,2025-12-15,Alysson Kaua Rocha de Carvalho,Chayene,16
+cd,ext_amaca,2025-12-11,Amanda Soares Cardoso,Chayene,1
+cd,ext_anatos,2025-12-08,Ana Beatriz Araujo Dos Santos,Adriana,3
+cd,ext_anatos,2025-12-09,Ana Beatriz Araujo Dos Santos,Adriana,14
+cd,ext_anatos,2025-12-12,Ana Beatriz Araujo Dos Santos,Adriana,3
+cd,ext_anatos,2025-12-13,Ana Beatriz Araujo Dos Santos,Adriana,3
+cd,ext_anatos,2025-12-15,Ana Beatriz Araujo Dos Santos,Adriana,9
+cd,ext_anatos,2025-12-16,Ana Beatriz Araujo Dos Santos,Adriana,11
+cd,ext_anatos,2025-12-17,Ana Beatriz Araujo Dos Santos,Adriana,1
+cd,ext_anivo,2025-12-08,Ana Clara Dos Santos Ivo,Cinthya,46
+cd,ext_anivo,2025-12-09,Ana Clara Dos Santos Ivo,Cinthya,33
+cd,ext_anivo,2025-12-10,Ana Clara Dos Santos Ivo,Cinthya,27
+cd,ext_anivo,2025-12-12,Ana Clara Dos Santos Ivo,Cinthya,39
+cd,ext_anivo,2025-12-13,Ana Clara Dos Santos Ivo,Cinthya,41
+cd,ext_anivo,2025-12-15,Ana Clara Dos Santos Ivo,Cinthya,36
+cd,ext_anivo,2025-12-16,Ana Clara Dos Santos Ivo,Cinthya,37
+cd,ext_anivo,2025-12-17,Ana Clara Dos Santos Ivo,Cinthya,12
+cd,ext_anlisilv,2025-12-08,ANNA LIDIA DA SILVA SANTOS,Adriana,10
+cd,ext_anlisilv,2025-12-09,ANNA LIDIA DA SILVA SANTOS,Adriana,4
+cd,ext_anlisilv,2025-12-10,ANNA LIDIA DA SILVA SANTOS,Adriana,4
+cd,ext_anlisilv,2025-12-11,ANNA LIDIA DA SILVA SANTOS,Adriana,1
+cd,ext_anlisilv,2025-12-12,ANNA LIDIA DA SILVA SANTOS,Adriana,4
+cd,ext_anlisilv,2025-12-15,ANNA LIDIA DA SILVA SANTOS,Adriana,5
+cd,ext_anlisilv,2025-12-16,ANNA LIDIA DA SILVA SANTOS,Adriana,8
+cd,ext_anlisilv,2025-12-17,ANNA LIDIA DA SILVA SANTOS,Adriana,8
+cd,ext_anmart,2025-12-08,Andreia Torres Rocha Martins,Cinthya,19
+cd,ext_anmart,2025-12-09,Andreia Torres Rocha Martins,Cinthya,24
+cd,ext_anmart,2025-12-10,Andreia Torres Rocha Martins,Cinthya,28
+cd,ext_anmart,2025-12-11,Andreia Torres Rocha Martins,Cinthya,35
+cd,ext_anmart,2025-12-12,Andreia Torres Rocha Martins,Cinthya,44
+cd,ext_anmart,2025-12-17,Andreia Torres Rocha Martins,Cinthya,16
+cd,ext_annicost,2025-12-08,Anniara Olga Marinho Costa,Klaus,121
+cd,ext_annicost,2025-12-09,Anniara Olga Marinho Costa,Klaus,107
+cd,ext_annicost,2025-12-10,Anniara Olga Marinho Costa,Klaus,123
+cd,ext_annicost,2025-12-11,Anniara Olga Marinho Costa,Klaus,122
+cd,ext_annicost,2025-12-12,Anniara Olga Marinho Costa,Klaus,110
+cd,ext_annicost,2025-12-13,Anniara Olga Marinho Costa,Klaus,104
+cd,ext_annicost,2025-12-15,Anniara Olga Marinho Costa,Klaus,107
+cd,ext_annicost,2025-12-16,Anniara Olga Marinho Costa,Klaus,53
+cd,ext_annicost,2025-12-17,Anniara Olga Marinho Costa,Klaus,29
+cd,ext_anvinhal,2025-12-08,Ana Carolina Silva Vinhal,Adriana,18
+cd,ext_anvinhal,2025-12-09,Ana Carolina Silva Vinhal,Adriana,24
+cd,ext_anvinhal,2025-12-10,Ana Carolina Silva Vinhal,Adriana,19
+cd,ext_anvinhal,2025-12-11,Ana Carolina Silva Vinhal,Adriana,13
+cd,ext_anvinhal,2025-12-12,Ana Carolina Silva Vinhal,Adriana,8
+cd,ext_anvinhal,2025-12-13,Ana Carolina Silva Vinhal,Adriana,20
+cd,ext_anvinhal,2025-12-15,Ana Carolina Silva Vinhal,Adriana,41
+cd,ext_anvinhal,2025-12-16,Ana Carolina Silva Vinhal,Adriana,31
+cd,ext_anvinhal,2025-12-17,Ana Carolina Silva Vinhal,Adriana,5
+cd,ext_asilv,2025-12-08,Ana Carolina dos Santos Silva,Cinthya,69
+cd,ext_asilv,2025-12-09,Ana Carolina dos Santos Silva,Cinthya,77
+cd,ext_asilv,2025-12-10,Ana Carolina dos Santos Silva,Cinthya,77
+cd,ext_asilv,2025-12-11,Ana Carolina dos Santos Silva,Cinthya,62
+cd,ext_asilv,2025-12-12,Ana Carolina dos Santos Silva,Cinthya,64
+cd,ext_asilv,2025-12-13,Ana Carolina dos Santos Silva,Cinthya,80
+cd,ext_asilv,2025-12-15,Ana Carolina dos Santos Silva,Cinthya,83
+cd,ext_asilv,2025-12-16,Ana Carolina dos Santos Silva,Cinthya,78
+cd,ext_ayxavier,2025-12-08,Ayla Miranda Xavier,Cinthya,65
+cd,ext_ayxavier,2025-12-09,Ayla Miranda Xavier,Cinthya,35
+cd,ext_ayxavier,2025-12-10,Ayla Miranda Xavier,Cinthya,77
+cd,ext_ayxavier,2025-12-11,Ayla Miranda Xavier,Cinthya,35
+cd,ext_ayxavier,2025-12-12,Ayla Miranda Xavier,Cinthya,9
+cd,ext_ayxavier,2025-12-15,Ayla Miranda Xavier,Cinthya,69
+cd,ext_ayxavier,2025-12-16,Ayla Miranda Xavier,Cinthya,42
+cd,ext_ayxavier,2025-12-17,Ayla Miranda Xavier,Cinthya,7
+cd,ext_barrgust,2025-12-10,Gustavo Henrique Barros Ribeiro,Chayene,2
+cd,ext_barvaler,2025-12-08,Valeria de Paula Barbosa,Chayene,94
+cd,ext_barvaler,2025-12-09,Valeria de Paula Barbosa,Chayene,84
+cd,ext_barvaler,2025-12-10,Valeria de Paula Barbosa,Chayene,85
+cd,ext_barvaler,2025-12-11,Valeria de Paula Barbosa,Chayene,83
+cd,ext_barvaler,2025-12-12,Valeria de Paula Barbosa,Chayene,66
+cd,ext_barvaler,2025-12-13,Valeria de Paula Barbosa,Chayene,87
+cd,ext_barvaler,2025-12-15,Valeria de Paula Barbosa,Chayene,102
+cd,ext_barvaler,2025-12-16,Valeria de Paula Barbosa,Chayene,63
+cd,ext_barvaler,2025-12-17,Valeria de Paula Barbosa,Chayene,26
+cd,ext_beatraze,2025-12-08,Beatriz Saraiva de Azevedo,Adriana,20
+cd,ext_brenndna,2025-12-09,Brennda Yasmin Alves Do Nascimento,Cinthya,24
+cd,ext_brenndna,2025-12-10,Brennda Yasmin Alves Do Nascimento,Cinthya,37
+cd,ext_cail,2025-12-08,Caio Victor Mazieiro de Lima,Cinthya,20
+cd,ext_cail,2025-12-09,Caio Victor Mazieiro de Lima,Cinthya,14
+cd,ext_cail,2025-12-10,Caio Victor Mazieiro de Lima,Cinthya,25
+cd,ext_cail,2025-12-11,Caio Victor Mazieiro de Lima,Cinthya,15
+cd,ext_cail,2025-12-12,Caio Victor Mazieiro de Lima,Cinthya,11
+cd,ext_cail,2025-12-15,Caio Victor Mazieiro de Lima,Cinthya,12
+cd,ext_cail,2025-12-16,Caio Victor Mazieiro de Lima,Cinthya,8
+cd,ext_cail,2025-12-17,Caio Victor Mazieiro de Lima,Cinthya,12
+cd,ext_cardclar,2025-12-08,Clara de Sousa Cardoso,Klaus,54
+cd,ext_cardclar,2025-12-09,Clara de Sousa Cardoso,Klaus,75
+cd,ext_cardclar,2025-12-10,Clara de Sousa Cardoso,Klaus,65
+cd,ext_cardclar,2025-12-11,Clara de Sousa Cardoso,Klaus,76
+cd,ext_cardclar,2025-12-12,Clara de Sousa Cardoso,Klaus,48
+cd,ext_cardclar,2025-12-16,Clara de Sousa Cardoso,Klaus,26
+cd,ext_chraiol,2025-12-08,Chayane Silveira Raiol,Cinthya,14
+cd,ext_chraiol,2025-12-09,Chayane Silveira Raiol,Cinthya,25
+cd,ext_chraiol,2025-12-10,Chayane Silveira Raiol,Cinthya,4
+cd,ext_chraiol,2025-12-11,Chayane Silveira Raiol,Cinthya,19
+cd,ext_chraiol,2025-12-12,Chayane Silveira Raiol,Cinthya,15
+cd,ext_chraiol,2025-12-13,Chayane Silveira Raiol,Cinthya,15
+cd,ext_chraiol,2025-12-15,Chayane Silveira Raiol,Cinthya,39
+cd,ext_chraiol,2025-12-16,Chayane Silveira Raiol,Cinthya,17
+cd,ext_chraiol,2025-12-17,Chayane Silveira Raiol,Cinthya,12
+cd,ext_coizabel,2025-12-08,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,67
+cd,ext_coizabel,2025-12-09,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,60
+cd,ext_coizabel,2025-12-10,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,31
+cd,ext_coizabel,2025-12-11,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,69
+cd,ext_coizabel,2025-12-12,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,55
+cd,ext_coizabel,2025-12-15,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,71
+cd,ext_coizabel,2025-12-16,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,63
+cd,ext_correhen,2025-12-08,Henrique Oliveira Correa,Adriana,8
+cd,ext_correhen,2025-12-09,Henrique Oliveira Correa,Adriana,5
+cd,ext_correhen,2025-12-10,Henrique Oliveira Correa,Adriana,12
+cd,ext_correhen,2025-12-11,Henrique Oliveira Correa,Adriana,15
+cd,ext_correhen,2025-12-12,Henrique Oliveira Correa,Adriana,5
+cd,ext_correhen,2025-12-13,Henrique Oliveira Correa,Adriana,18
+cd,ext_correhen,2025-12-15,Henrique Oliveira Correa,Adriana,15
+cd,ext_correhen,2025-12-16,Henrique Oliveira Correa,Adriana,10
+cd,ext_correhen,2025-12-17,Henrique Oliveira Correa,Adriana,2
+cd,ext_davpa,2025-12-11,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,35
+cd,ext_davpa,2025-12-12,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,62
+cd,ext_davpa,2025-12-15,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,77
+cd,ext_davpa,2025-12-16,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,32
+cd,ext_davpa,2025-12-17,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,25
+cd,ext_dayp,2025-12-08,DAYANE GABRYELLI ALVES PEREIRA,Chayene,56
+cd,ext_dayp,2025-12-09,DAYANE GABRYELLI ALVES PEREIRA,Chayene,49
+cd,ext_dayp,2025-12-10,DAYANE GABRYELLI ALVES PEREIRA,Chayene,49
+cd,ext_dayp,2025-12-11,DAYANE GABRYELLI ALVES PEREIRA,Chayene,56
+cd,ext_dayp,2025-12-12,DAYANE GABRYELLI ALVES PEREIRA,Chayene,54
+cd,ext_dayp,2025-12-13,DAYANE GABRYELLI ALVES PEREIRA,Chayene,50
+cd,ext_dayp,2025-12-15,DAYANE GABRYELLI ALVES PEREIRA,Chayene,47
+cd,ext_dayp,2025-12-16,DAYANE GABRYELLI ALVES PEREIRA,Chayene,34
+cd,ext_dayp,2025-12-17,DAYANE GABRYELLI ALVES PEREIRA,Chayene,18
+cd,ext_deba,2025-12-08,Debora Guedes Alves,Nycolle,151
+cd,ext_deba,2025-12-09,Debora Guedes Alves,Nycolle,129
+cd,ext_deba,2025-12-10,Debora Guedes Alves,Nycolle,135
+cd,ext_deba,2025-12-11,Debora Guedes Alves,Nycolle,199
+cd,ext_deba,2025-12-12,Debora Guedes Alves,Nycolle,142
+cd,ext_deba,2025-12-13,Debora Guedes Alves,Nycolle,134
+cd,ext_deba,2025-12-15,Debora Guedes Alves,Nycolle,107
+cd,ext_deba,2025-12-16,Debora Guedes Alves,Nycolle,90
+cd,ext_deba,2025-12-17,Debora Guedes Alves,Nycolle,46
+cd,ext_dousa,2025-12-08,Douglas Oliveira dos Santos,Klaus,127
+cd,ext_dousa,2025-12-09,Douglas Oliveira dos Santos,Klaus,140
+cd,ext_dousa,2025-12-10,Douglas Oliveira dos Santos,Klaus,112
+cd,ext_dousa,2025-12-11,Douglas Oliveira dos Santos,Klaus,107
+cd,ext_dousa,2025-12-12,Douglas Oliveira dos Santos,Klaus,97
+cd,ext_dousa,2025-12-15,Douglas Oliveira dos Santos,Klaus,93
+cd,ext_dousa,2025-12-16,Douglas Oliveira dos Santos,Klaus,61
+cd,ext_edisjuni,2025-12-08,Edison Galdino Junior,Chayene,7
+cd,ext_edisjuni,2025-12-09,Edison Galdino Junior,Chayene,12
+cd,ext_edisjuni,2025-12-10,Edison Galdino Junior,Chayene,12
+cd,ext_edisjuni,2025-12-11,Edison Galdino Junior,Chayene,7
+cd,ext_edisjuni,2025-12-12,Edison Galdino Junior,Chayene,21
+cd,ext_edisjuni,2025-12-13,Edison Galdino Junior,Chayene,6
+cd,ext_edisjuni,2025-12-15,Edison Galdino Junior,Chayene,9
+cd,ext_edisjuni,2025-12-16,Edison Galdino Junior,Chayene,12
+cd,ext_elinalds,2025-12-08,Elinaldo da Silva Araujo,Chayene,93
+cd,ext_elinalds,2025-12-09,Elinaldo da Silva Araujo,Chayene,95
+cd,ext_elinalds,2025-12-10,Elinaldo da Silva Araujo,Chayene,69
+cd,ext_elinalds,2025-12-11,Elinaldo da Silva Araujo,Chayene,87
+cd,ext_elinalds,2025-12-12,Elinaldo da Silva Araujo,Chayene,68
+cd,ext_elinalds,2025-12-13,Elinaldo da Silva Araujo,Chayene,76
+cd,ext_elinalds,2025-12-15,Elinaldo da Silva Araujo,Chayene,92
+cd,ext_elinalds,2025-12-16,Elinaldo da Silva Araujo,Chayene,74
+cd,ext_elinalds,2025-12-17,Elinaldo da Silva Araujo,Chayene,23
+cd,ext_emo,2025-12-11,Emilly Gabrielly Almeida de Oliveira,Chayene,1
+cd,ext_emo,2025-12-13,Emilly Gabrielly Almeida de Oliveira,Chayene,1
+cd,ext_emo,2025-12-15,Emilly Gabrielly Almeida de Oliveira,Chayene,2
+cd,ext_eussi,2025-12-16,Matheus De Souza Silva ,Adriana,12
+cd,ext_fekaic,2025-12-08,Kaic Miguel da Silva Ferreira,Cinthya,16
+cd,ext_fekaic,2025-12-09,Kaic Miguel da Silva Ferreira,Cinthya,39
+cd,ext_fekaic,2025-12-10,Kaic Miguel da Silva Ferreira,Cinthya,26
+cd,ext_fekaic,2025-12-11,Kaic Miguel da Silva Ferreira,Cinthya,31
+cd,ext_fekaic,2025-12-12,Kaic Miguel da Silva Ferreira,Cinthya,32
+cd,ext_fekaic,2025-12-13,Kaic Miguel da Silva Ferreira,Cinthya,19
+cd,ext_fekaic,2025-12-15,Kaic Miguel da Silva Ferreira,Cinthya,19
+cd,ext_fekaic,2025-12-16,Kaic Miguel da Silva Ferreira,Cinthya,20
+cd,ext_fekaic,2025-12-17,Kaic Miguel da Silva Ferreira,Cinthya,15
+cd,ext_games,2025-12-08,GABRIEL DE SOUZA MESSIAS ,Chayene,34
+cd,ext_games,2025-12-09,GABRIEL DE SOUZA MESSIAS ,Chayene,30
+cd,ext_games,2025-12-10,GABRIEL DE SOUZA MESSIAS ,Chayene,25
+cd,ext_games,2025-12-11,GABRIEL DE SOUZA MESSIAS ,Chayene,27
+cd,ext_games,2025-12-12,GABRIEL DE SOUZA MESSIAS ,Chayene,2
+cd,ext_games,2025-12-15,GABRIEL DE SOUZA MESSIAS ,Chayene,23
+cd,ext_games,2025-12-16,GABRIEL DE SOUZA MESSIAS ,Chayene,4
+cd,ext_gbilpere,2025-12-08,Gabriel Rodrigues Pereira,Cinthya,5
+cd,ext_gbilpere,2025-12-09,Gabriel Rodrigues Pereira,Cinthya,22
+cd,ext_gbilpere,2025-12-10,Gabriel Rodrigues Pereira,Cinthya,24
+cd,ext_gbilpere,2025-12-11,Gabriel Rodrigues Pereira,Cinthya,26
+cd,ext_gbilpere,2025-12-12,Gabriel Rodrigues Pereira,Cinthya,15
+cd,ext_gbilpere,2025-12-13,Gabriel Rodrigues Pereira,Cinthya,7
+cd,ext_gbilpere,2025-12-15,Gabriel Rodrigues Pereira,Cinthya,7
+cd,ext_gianmend,2025-12-08,Giana Gisely de Sousa Mendes,Nycolle,25
+cd,ext_gianmend,2025-12-09,Giana Gisely de Sousa Mendes,Nycolle,13
+cd,ext_gianmend,2025-12-10,Giana Gisely de Sousa Mendes,Nycolle,17
+cd,ext_gianmend,2025-12-11,Giana Gisely de Sousa Mendes,Nycolle,2
+cd,ext_gianmend,2025-12-12,Giana Gisely de Sousa Mendes,Nycolle,13
+cd,ext_gianmend,2025-12-15,Giana Gisely de Sousa Mendes,Nycolle,15
+cd,ext_gianmend,2025-12-16,Giana Gisely de Sousa Mendes,Nycolle,10
+cd,ext_gianmend,2025-12-17,Giana Gisely de Sousa Mendes,Nycolle,6
+cd,ext_giog,2025-12-08,Giovanna Soares Araújo Gonçalves,Klaus,10
+cd,ext_giog,2025-12-09,Giovanna Soares Araújo Gonçalves,Klaus,9
+cd,ext_giog,2025-12-10,Giovanna Soares Araújo Gonçalves,Klaus,13
+cd,ext_giog,2025-12-11,Giovanna Soares Araújo Gonçalves,Klaus,6
+cd,ext_giog,2025-12-12,Giovanna Soares Araújo Gonçalves,Klaus,11
+cd,ext_giog,2025-12-13,Giovanna Soares Araújo Gonçalves,Klaus,6
+cd,ext_giog,2025-12-15,Giovanna Soares Araújo Gonçalves,Klaus,14
+cd,ext_giso,2025-12-08,Geovani Lucio Soares,Cinthya,17
+cd,ext_giso,2025-12-09,Geovani Lucio Soares,Cinthya,12
+cd,ext_giso,2025-12-10,Geovani Lucio Soares,Cinthya,20
+cd,ext_giso,2025-12-11,Geovani Lucio Soares,Cinthya,14
+cd,ext_giso,2025-12-12,Geovani Lucio Soares,Cinthya,5
+cd,ext_giso,2025-12-13,Geovani Lucio Soares,Cinthya,27
+cd,ext_giso,2025-12-15,Geovani Lucio Soares,Cinthya,20
+cd,ext_grazielg,2025-12-08,Maria Graziella Oliveira Gomes,Nycolle,85
+cd,ext_grazielg,2025-12-09,Maria Graziella Oliveira Gomes,Nycolle,71
+cd,ext_grazielg,2025-12-10,Maria Graziella Oliveira Gomes,Nycolle,75
+cd,ext_grazielg,2025-12-11,Maria Graziella Oliveira Gomes,Nycolle,74
+cd,ext_grazielg,2025-12-12,Maria Graziella Oliveira Gomes,Nycolle,82
+cd,ext_grazielg,2025-12-15,Maria Graziella Oliveira Gomes,Nycolle,76
+cd,ext_grazielg,2025-12-16,Maria Graziella Oliveira Gomes,Nycolle,59
+cd,ext_grazielg,2025-12-17,Maria Graziella Oliveira Gomes,Nycolle,20
+cd,ext_guilhec,2025-12-10,Guilherme Daniel Garcia da Costa,Nycolle,32
+cd,ext_guilhec,2025-12-11,Guilherme Daniel Garcia da Costa,Nycolle,28
+cd,ext_guilhec,2025-12-12,Guilherme Daniel Garcia da Costa,Nycolle,25
+cd,ext_guilhec,2025-12-15,Guilherme Daniel Garcia da Costa,Nycolle,38
+cd,ext_guilhec,2025-12-16,Guilherme Daniel Garcia da Costa,Nycolle,19
+cd,ext_guilhec,2025-12-17,Guilherme Daniel Garcia da Costa,Nycolle,6
+cd,ext_hubotelh,2025-12-08,Hugo Almeida Botelho,Chayene,57
+cd,ext_hubotelh,2025-12-09,Hugo Almeida Botelho,Chayene,57
+cd,ext_hubotelh,2025-12-10,Hugo Almeida Botelho,Chayene,81
+cd,ext_hubotelh,2025-12-11,Hugo Almeida Botelho,Chayene,63
+cd,ext_hubotelh,2025-12-12,Hugo Almeida Botelho,Chayene,58
+cd,ext_hubotelh,2025-12-13,Hugo Almeida Botelho,Chayene,49
+cd,ext_hubotelh,2025-12-15,Hugo Almeida Botelho,Chayene,57
+cd,ext_hubotelh,2025-12-16,Hugo Almeida Botelho,Chayene,26
+cd,ext_igso,2025-12-08,Igor de Araujo Sousa,Nycolle,75
+cd,ext_igso,2025-12-09,Igor de Araujo Sousa,Nycolle,45
+cd,ext_igso,2025-12-10,Igor de Araujo Sousa,Nycolle,77
+cd,ext_igso,2025-12-11,Igor de Araujo Sousa,Nycolle,58
+cd,ext_igso,2025-12-12,Igor de Araujo Sousa,Nycolle,56
+cd,ext_igso,2025-12-13,Igor de Araujo Sousa,Nycolle,55
+cd,ext_igso,2025-12-15,Igor de Araujo Sousa,Nycolle,52
+cd,ext_igso,2025-12-16,Igor de Araujo Sousa,Nycolle,50
+cd,ext_igso,2025-12-17,Igor de Araujo Sousa,Nycolle,20
+cd,ext_incardoz,2025-12-08,Ingrid Siqueira Cardozo,Nycolle,46
+cd,ext_incardoz,2025-12-09,Ingrid Siqueira Cardozo,Nycolle,41
+cd,ext_incardoz,2025-12-10,Ingrid Siqueira Cardozo,Nycolle,31
+cd,ext_incardoz,2025-12-11,Ingrid Siqueira Cardozo,Nycolle,40
+cd,ext_incardoz,2025-12-12,Ingrid Siqueira Cardozo,Nycolle,37
+cd,ext_incardoz,2025-12-15,Ingrid Siqueira Cardozo,Nycolle,39
+cd,ext_incardoz,2025-12-16,Ingrid Siqueira Cardozo,Nycolle,24
+cd,ext_ingsa,2025-12-08,INGRIDY LIRA DOS SANTOS,Cinthya,12
+cd,ext_ingsa,2025-12-09,INGRIDY LIRA DOS SANTOS,Cinthya,20
+cd,ext_ingsa,2025-12-10,INGRIDY LIRA DOS SANTOS,Cinthya,24
+cd,ext_ingsa,2025-12-11,INGRIDY LIRA DOS SANTOS,Cinthya,31
+cd,ext_ingsa,2025-12-12,INGRIDY LIRA DOS SANTOS,Cinthya,23
+cd,ext_ingsa,2025-12-13,INGRIDY LIRA DOS SANTOS,Cinthya,19
+cd,ext_ingsa,2025-12-15,INGRIDY LIRA DOS SANTOS,Cinthya,5
+cd,ext_issanto,2025-12-08,Isabela Menezes dos Santos,Nycolle,130
+cd,ext_issanto,2025-12-09,Isabela Menezes dos Santos,Nycolle,124
+cd,ext_issanto,2025-12-10,Isabela Menezes dos Santos,Nycolle,132
+cd,ext_issanto,2025-12-11,Isabela Menezes dos Santos,Nycolle,134
+cd,ext_issanto,2025-12-12,Isabela Menezes dos Santos,Nycolle,102
+cd,ext_issanto,2025-12-13,Isabela Menezes dos Santos,Nycolle,139
+cd,ext_issanto,2025-12-15,Isabela Menezes dos Santos,Nycolle,136
+cd,ext_issanto,2025-12-16,Isabela Menezes dos Santos,Nycolle,79
+cd,ext_janaguia,2025-12-08,Janaína da Silva Aguiar,Klaus,163
+cd,ext_janaguia,2025-12-09,Janaína da Silva Aguiar,Klaus,183
+cd,ext_janaguia,2025-12-10,Janaína da Silva Aguiar,Klaus,139
+cd,ext_janaguia,2025-12-11,Janaína da Silva Aguiar,Klaus,195
+cd,ext_janaguia,2025-12-12,Janaína da Silva Aguiar,Klaus,122
+cd,ext_janaguia,2025-12-13,Janaína da Silva Aguiar,Klaus,150
+cd,ext_janaguia,2025-12-15,Janaína da Silva Aguiar,Klaus,139
+cd,ext_janaguia,2025-12-16,Janaína da Silva Aguiar,Klaus,85
+cd,ext_jaqveras,2025-12-08,JAQUELINE GONÇALVES VERAS,Adriana,29
+cd,ext_jaqveras,2025-12-15,JAQUELINE GONÇALVES VERAS,Adriana,21
+cd,ext_jaqveras,2025-12-16,JAQUELINE GONÇALVES VERAS,Adriana,27
+cd,ext_jhenifso,2025-12-08,Jheniffer Alves de Sousa,Cinthya,54
+cd,ext_jhenifso,2025-12-09,Jheniffer Alves de Sousa,Cinthya,41
+cd,ext_jhenifso,2025-12-10,Jheniffer Alves de Sousa,Cinthya,57
+cd,ext_jhenifso,2025-12-15,Jheniffer Alves de Sousa,Cinthya,93
+cd,ext_jhenifso,2025-12-16,Jheniffer Alves de Sousa,Cinthya,53
+cd,ext_jhenifso,2025-12-17,Jheniffer Alves de Sousa,Cinthya,5
+cd,ext_joaal,2025-12-10,JOAO VITOR PEREIRA DE ALMEIDA,Cinthya,1
+cd,ext_joaal,2025-12-12,JOAO VITOR PEREIRA DE ALMEIDA,Cinthya,1
+cd,ext_joaal,2025-12-16,JOAO VITOR PEREIRA DE ALMEIDA,Cinthya,1
+cd,ext_joafe,2025-12-08,João Paulo Rodrigues Fernandes,Nycolle,56
+cd,ext_joigoula,2025-12-08,Joice Costa Goulart,Cinthya,72
+cd,ext_joigoula,2025-12-09,Joice Costa Goulart,Cinthya,68
+cd,ext_joigoula,2025-12-10,Joice Costa Goulart,Cinthya,66
+cd,ext_joigoula,2025-12-11,Joice Costa Goulart,Cinthya,93
+cd,ext_joigoula,2025-12-12,Joice Costa Goulart,Cinthya,67
+cd,ext_joigoula,2025-12-15,Joice Costa Goulart,Cinthya,80
+cd,ext_joigoula,2025-12-16,Joice Costa Goulart,Cinthya,51
+cd,ext_joigoula,2025-12-17,Joice Costa Goulart,Cinthya,24
+cd,ext_jomi,2025-12-08,JOAO VITOR OLIVEIRA MIRANDA,Chayene,88
+cd,ext_jomi,2025-12-09,JOAO VITOR OLIVEIRA MIRANDA,Chayene,58
+cd,ext_jomi,2025-12-10,JOAO VITOR OLIVEIRA MIRANDA,Chayene,73
+cd,ext_jomi,2025-12-11,JOAO VITOR OLIVEIRA MIRANDA,Chayene,67
+cd,ext_jomi,2025-12-12,JOAO VITOR OLIVEIRA MIRANDA,Chayene,60
+cd,ext_jomi,2025-12-13,JOAO VITOR OLIVEIRA MIRANDA,Chayene,65
+cd,ext_jomi,2025-12-15,JOAO VITOR OLIVEIRA MIRANDA,Chayene,64
+cd,ext_jomi,2025-12-16,JOAO VITOR OLIVEIRA MIRANDA,Chayene,62
+cd,ext_jomi,2025-12-17,JOAO VITOR OLIVEIRA MIRANDA,Chayene,35
+cd,ext_josiaand,2025-12-08,Josiane de Andrade,Cinthya,70
+cd,ext_josiaand,2025-12-09,Josiane de Andrade,Cinthya,67
+cd,ext_josiaand,2025-12-10,Josiane de Andrade,Cinthya,49
+cd,ext_josiaand,2025-12-11,Josiane de Andrade,Cinthya,60
+cd,ext_josiaand,2025-12-12,Josiane de Andrade,Cinthya,43
+cd,ext_josiaand,2025-12-13,Josiane de Andrade,Cinthya,64
+cd,ext_josiaand,2025-12-15,Josiane de Andrade,Cinthya,62
+cd,ext_josiaand,2025-12-16,Josiane de Andrade,Cinthya,56
+cd,ext_josiaand,2025-12-17,Josiane de Andrade,Cinthya,28
+cd,ext_juaqueir,2025-12-08,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,76
+cd,ext_juaqueir,2025-12-09,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,50
+cd,ext_juaqueir,2025-12-10,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,46
+cd,ext_juaqueir,2025-12-11,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,46
+cd,ext_juaqueir,2025-12-12,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,41
+cd,ext_juaqueir,2025-12-13,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,42
+cd,ext_juaqueir,2025-12-15,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,69
+cd,ext_juaqueir,2025-12-16,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,46
+cd,ext_juaqueir,2025-12-17,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,26
+cd,ext_julgraca,2025-12-08,Julia Oliveira da Graça,Adriana,23
+cd,ext_julgraca,2025-12-09,Julia Oliveira da Graça,Adriana,8
+cd,ext_julgraca,2025-12-10,Julia Oliveira da Graça,Adriana,8
+cd,ext_julgraca,2025-12-11,Julia Oliveira da Graça,Adriana,1
+cd,ext_julgraca,2025-12-12,Julia Oliveira da Graça,Adriana,12
+cd,ext_julgraca,2025-12-13,Julia Oliveira da Graça,Adriana,18
+cd,ext_julgraca,2025-12-15,Julia Oliveira da Graça,Adriana,11
+cd,ext_julgraca,2025-12-16,Julia Oliveira da Graça,Adriana,16
+cd,ext_julgraca,2025-12-17,Julia Oliveira da Graça,Adriana,8
+cd,ext_jullyssa,2025-12-08,Jhully Ramos dos Santos,Chayene,18
+cd,ext_jullyssa,2025-12-09,Jhully Ramos dos Santos,Chayene,17
+cd,ext_jullyssa,2025-12-10,Jhully Ramos dos Santos,Chayene,16
+cd,ext_jullyssa,2025-12-11,Jhully Ramos dos Santos,Chayene,22
+cd,ext_jullyssa,2025-12-12,Jhully Ramos dos Santos,Chayene,26
+cd,ext_jullyssa,2025-12-15,Jhully Ramos dos Santos,Chayene,22
+cd,ext_jullyssa,2025-12-16,Jhully Ramos dos Santos,Chayene,14
+cd,ext_karicsil,2025-12-08,Karoline Rodrigues da Silva,Cinthya,19
+cd,ext_karicsil,2025-12-09,Karoline Rodrigues da Silva,Cinthya,30
+cd,ext_karicsil,2025-12-10,Karoline Rodrigues da Silva,Cinthya,15
+cd,ext_karicsil,2025-12-13,Karoline Rodrigues da Silva,Cinthya,20
+cd,ext_karicsil,2025-12-15,Karoline Rodrigues da Silva,Cinthya,18
+cd,ext_karicsil,2025-12-16,Karoline Rodrigues da Silva,Cinthya,15
+cd,ext_kasmarqu,2025-12-08,Kassia Nathalia Marques De Matos,Cinthya,21
+cd,ext_kasmarqu,2025-12-09,Kassia Nathalia Marques De Matos,Cinthya,14
+cd,ext_kasmarqu,2025-12-10,Kassia Nathalia Marques De Matos,Cinthya,15
+cd,ext_kasmarqu,2025-12-11,Kassia Nathalia Marques De Matos,Cinthya,24
+cd,ext_kasmarqu,2025-12-12,Kassia Nathalia Marques De Matos,Cinthya,11
+cd,ext_kasmarqu,2025-12-16,Kassia Nathalia Marques De Matos,Cinthya,16
+cd,ext_kauso,2025-12-08,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,41
+cd,ext_kauso,2025-12-10,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,10
+cd,ext_kauso,2025-12-11,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,84
+cd,ext_kauso,2025-12-15,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,75
+cd,ext_kauso,2025-12-16,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,72
+cd,ext_kaymateu,2025-12-09,Kayro Mateus Mendes Ribeiro,Adriana,15
+cd,ext_kaymateu,2025-12-10,Kayro Mateus Mendes Ribeiro,Adriana,14
+cd,ext_kaymateu,2025-12-12,Kayro Mateus Mendes Ribeiro,Adriana,3
+cd,ext_kaymateu,2025-12-16,Kayro Mateus Mendes Ribeiro,Adriana,7
+cd,ext_kaymateu,2025-12-17,Kayro Mateus Mendes Ribeiro,Adriana,5
+cd,ext_kevebarb,2025-12-08,Keven Samuel Sousa Barbosa,Cinthya,77
+cd,ext_kevebarb,2025-12-09,Keven Samuel Sousa Barbosa,Cinthya,47
+cd,ext_kevebarb,2025-12-10,Keven Samuel Sousa Barbosa,Cinthya,58
+cd,ext_kevebarb,2025-12-11,Keven Samuel Sousa Barbosa,Cinthya,97
+cd,ext_kevebarb,2025-12-12,Keven Samuel Sousa Barbosa,Cinthya,61
+cd,ext_kevebarb,2025-12-15,Keven Samuel Sousa Barbosa,Cinthya,113
+cd,ext_kevebarb,2025-12-16,Keven Samuel Sousa Barbosa,Cinthya,56
+cd,ext_kevebarb,2025-12-17,Keven Samuel Sousa Barbosa,Cinthya,28
+cd,ext_lauramac,2025-12-08,Laura Vicente Maciel,Klaus,59
+cd,ext_lauramac,2025-12-09,Laura Vicente Maciel,Klaus,44
+cd,ext_lauramac,2025-12-10,Laura Vicente Maciel,Klaus,39
+cd,ext_lauramac,2025-12-12,Laura Vicente Maciel,Klaus,54
+cd,ext_lauramac,2025-12-13,Laura Vicente Maciel,Klaus,54
+cd,ext_lauramac,2025-12-15,Laura Vicente Maciel,Klaus,48
+cd,ext_lauramac,2025-12-16,Laura Vicente Maciel,Klaus,31
+cd,ext_lauramac,2025-12-17,Laura Vicente Maciel,Klaus,23
+cd,ext_layancar,2025-12-10,Layane Ribeiro Carvalho,Chayene,33
+cd,ext_layancar,2025-12-11,Layane Ribeiro Carvalho,Chayene,26
+cd,ext_layancar,2025-12-12,Layane Ribeiro Carvalho,Chayene,28
+cd,ext_layancar,2025-12-13,Layane Ribeiro Carvalho,Chayene,25
+cd,ext_layancar,2025-12-15,Layane Ribeiro Carvalho,Chayene,23
+cd,ext_layancar,2025-12-16,Layane Ribeiro Carvalho,Chayene,21
+cd,ext_leosia,2025-12-08,LEONARDO ALVES DA SILVA,Chayene,135
+cd,ext_leosia,2025-12-09,LEONARDO ALVES DA SILVA,Chayene,137
+cd,ext_leosia,2025-12-10,LEONARDO ALVES DA SILVA,Chayene,137
+cd,ext_leosia,2025-12-11,LEONARDO ALVES DA SILVA,Chayene,131
+cd,ext_leosia,2025-12-12,LEONARDO ALVES DA SILVA,Chayene,96
+cd,ext_leosia,2025-12-13,LEONARDO ALVES DA SILVA,Chayene,129
+cd,ext_leosia,2025-12-15,LEONARDO ALVES DA SILVA,Chayene,107
+cd,ext_leosia,2025-12-16,LEONARDO ALVES DA SILVA,Chayene,93
+cd,ext_lethonor,2025-12-08,LETICIA SIMAS RIBEIRO HONORIO,Chayene,130
+cd,ext_lethonor,2025-12-09,LETICIA SIMAS RIBEIRO HONORIO,Chayene,99
+cd,ext_lethonor,2025-12-10,LETICIA SIMAS RIBEIRO HONORIO,Chayene,64
+cd,ext_lethonor,2025-12-11,LETICIA SIMAS RIBEIRO HONORIO,Chayene,68
+cd,ext_lethonor,2025-12-12,LETICIA SIMAS RIBEIRO HONORIO,Chayene,74
+cd,ext_lethonor,2025-12-13,LETICIA SIMAS RIBEIRO HONORIO,Chayene,104
+cd,ext_lethonor,2025-12-15,LETICIA SIMAS RIBEIRO HONORIO,Chayene,96
+cd,ext_lethonor,2025-12-16,LETICIA SIMAS RIBEIRO HONORIO,Chayene,66
+cd,ext_lethonor,2025-12-17,LETICIA SIMAS RIBEIRO HONORIO,Chayene,27
+cd,ext_letico,2025-12-08,Leticia Mirella Carvalho de Oliveira,Klaus,87
+cd,ext_letico,2025-12-09,Leticia Mirella Carvalho de Oliveira,Klaus,141
+cd,ext_letico,2025-12-10,Leticia Mirella Carvalho de Oliveira,Klaus,77
+cd,ext_letico,2025-12-11,Leticia Mirella Carvalho de Oliveira,Klaus,92
+cd,ext_letico,2025-12-12,Leticia Mirella Carvalho de Oliveira,Klaus,74
+cd,ext_letico,2025-12-13,Leticia Mirella Carvalho de Oliveira,Klaus,103
+cd,ext_letico,2025-12-15,Leticia Mirella Carvalho de Oliveira,Klaus,101
+cd,ext_letico,2025-12-16,Leticia Mirella Carvalho de Oliveira,Klaus,60
+cd,ext_letico,2025-12-17,Leticia Mirella Carvalho de Oliveira,Klaus,28
+cd,ext_lilaisa,2025-12-08,Laisa Viana Lima,Klaus,62
+cd,ext_lilaisa,2025-12-09,Laisa Viana Lima,Klaus,71
+cd,ext_lilaisa,2025-12-10,Laisa Viana Lima,Klaus,69
+cd,ext_lilaisa,2025-12-11,Laisa Viana Lima,Klaus,56
+cd,ext_lilaisa,2025-12-12,Laisa Viana Lima,Klaus,64
+cd,ext_lilaisa,2025-12-13,Laisa Viana Lima,Klaus,57
+cd,ext_lilaisa,2025-12-15,Laisa Viana Lima,Klaus,100
+cd,ext_lilaisa,2025-12-16,Laisa Viana Lima,Klaus,71
+cd,ext_lilaisa,2025-12-17,Laisa Viana Lima,Klaus,22
+cd,ext_limlara,2025-12-09,LARA MARINHO TAVARES LIMA ,Chayene,77
+cd,ext_limlara,2025-12-10,LARA MARINHO TAVARES LIMA ,Chayene,81
+cd,ext_limlara,2025-12-11,LARA MARINHO TAVARES LIMA ,Chayene,57
+cd,ext_limlara,2025-12-12,LARA MARINHO TAVARES LIMA ,Chayene,57
+cd,ext_limlara,2025-12-16,LARA MARINHO TAVARES LIMA ,Chayene,56
+cd,ext_limlara,2025-12-17,LARA MARINHO TAVARES LIMA ,Chayene,20
+cd,ext_lofreire,2025-12-08,Lorenne Araujo Freire,Nycolle,74
+cd,ext_lofreire,2025-12-09,Lorenne Araujo Freire,Nycolle,43
+cd,ext_lofreire,2025-12-10,Lorenne Araujo Freire,Nycolle,49
+cd,ext_lofreire,2025-12-11,Lorenne Araujo Freire,Nycolle,50
+cd,ext_lofreire,2025-12-12,Lorenne Araujo Freire,Nycolle,52
+cd,ext_lofreire,2025-12-15,Lorenne Araujo Freire,Nycolle,98
+cd,ext_lofreire,2025-12-16,Lorenne Araujo Freire,Nycolle,45
+cd,ext_lofreire,2025-12-17,Lorenne Araujo Freire,Nycolle,24
+cd,ext_luavaran,2025-12-08,Luana de Oliveira Varanda,Nycolle,87
+cd,ext_luavaran,2025-12-09,Luana de Oliveira Varanda,Nycolle,123
+cd,ext_luavaran,2025-12-10,Luana de Oliveira Varanda,Nycolle,125
+cd,ext_luavaran,2025-12-11,Luana de Oliveira Varanda,Nycolle,103
+cd,ext_luavaran,2025-12-12,Luana de Oliveira Varanda,Nycolle,84
+cd,ext_luavaran,2025-12-16,Luana de Oliveira Varanda,Nycolle,79
+cd,ext_lucmat,2025-12-08,Lucas Oliveira Matos,Adriana,3
+cd,ext_lucmat,2025-12-13,Lucas Oliveira Matos,Adriana,5
+cd,ext_lucmat,2025-12-15,Lucas Oliveira Matos,Adriana,11
+cd,ext_lucmat,2025-12-16,Lucas Oliveira Matos,Adriana,5
+cd,ext_lucmat,2025-12-17,Lucas Oliveira Matos,Adriana,1
+cd,ext_luizn,2025-12-08,Luiz Eduardo de Souza Nascimento,Klaus,59
+cd,ext_luizn,2025-12-09,Luiz Eduardo de Souza Nascimento,Klaus,40
+cd,ext_luizn,2025-12-10,Luiz Eduardo de Souza Nascimento,Klaus,24
+cd,ext_luizn,2025-12-11,Luiz Eduardo de Souza Nascimento,Klaus,42
+cd,ext_luizn,2025-12-12,Luiz Eduardo de Souza Nascimento,Klaus,52
+cd,ext_luizn,2025-12-13,Luiz Eduardo de Souza Nascimento,Klaus,51
+cd,ext_luizn,2025-12-15,Luiz Eduardo de Souza Nascimento,Klaus,54
+cd,ext_luizn,2025-12-16,Luiz Eduardo de Souza Nascimento,Klaus,35
+cd,ext_malodani,2025-12-08,Daniel Martins Lopes,Klaus,5
+cd,ext_malodani,2025-12-09,Daniel Martins Lopes,Klaus,10
+cd,ext_malodani,2025-12-11,Daniel Martins Lopes,Klaus,8
+cd,ext_malodani,2025-12-12,Daniel Martins Lopes,Klaus,5
+cd,ext_malodani,2025-12-13,Daniel Martins Lopes,Klaus,8
+cd,ext_maranna,2025-12-08,Anna Carolina Dantas Martins,Cinthya,45
+cd,ext_maranna,2025-12-09,Anna Carolina Dantas Martins,Cinthya,12
+cd,ext_maranna,2025-12-10,Anna Carolina Dantas Martins,Cinthya,13
+cd,ext_maranna,2025-12-11,Anna Carolina Dantas Martins,Cinthya,42
+cd,ext_maranna,2025-12-12,Anna Carolina Dantas Martins,Cinthya,7
+cd,ext_maranna,2025-12-13,Anna Carolina Dantas Martins,Cinthya,16
+cd,ext_maranna,2025-12-17,Anna Carolina Dantas Martins,Cinthya,14
+cd,ext_marcuama,2025-12-08,Marcus Hyan de Jesus Amado,Klaus,69
+cd,ext_marcuama,2025-12-09,Marcus Hyan de Jesus Amado,Klaus,31
+cd,ext_marcuama,2025-12-10,Marcus Hyan de Jesus Amado,Klaus,58
+cd,ext_marcuama,2025-12-12,Marcus Hyan de Jesus Amado,Klaus,81
+cd,ext_marcuama,2025-12-13,Marcus Hyan de Jesus Amado,Klaus,88
+cd,ext_marcuama,2025-12-15,Marcus Hyan de Jesus Amado,Klaus,70
+cd,ext_marcuama,2025-12-16,Marcus Hyan de Jesus Amado,Klaus,51
+cd,ext_marcuama,2025-12-17,Marcus Hyan de Jesus Amado,Klaus,23
+cd,ext_maridi,2025-12-08,Maria Eduarda Santos Dias,Nycolle,75
+cd,ext_maridi,2025-12-09,Maria Eduarda Santos Dias,Nycolle,98
+cd,ext_maridi,2025-12-10,Maria Eduarda Santos Dias,Nycolle,89
+cd,ext_maridi,2025-12-11,Maria Eduarda Santos Dias,Nycolle,91
+cd,ext_maridi,2025-12-12,Maria Eduarda Santos Dias,Nycolle,99
+cd,ext_maridi,2025-12-13,Maria Eduarda Santos Dias,Nycolle,102
+cd,ext_maridi,2025-12-15,Maria Eduarda Santos Dias,Nycolle,88
+cd,ext_maridi,2025-12-16,Maria Eduarda Santos Dias,Nycolle,75
+cd,ext_maridi,2025-12-17,Maria Eduarda Santos Dias,Nycolle,33
+cd,ext_marifr,2025-12-08,Maria Eduarda dos Santos Freitas,Nycolle,61
+cd,ext_marifr,2025-12-09,Maria Eduarda dos Santos Freitas,Nycolle,75
+cd,ext_marifr,2025-12-10,Maria Eduarda dos Santos Freitas,Nycolle,89
+cd,ext_marifr,2025-12-11,Maria Eduarda dos Santos Freitas,Nycolle,76
+cd,ext_marifr,2025-12-12,Maria Eduarda dos Santos Freitas,Nycolle,60
+cd,ext_marifr,2025-12-15,Maria Eduarda dos Santos Freitas,Nycolle,70
+cd,ext_marifr,2025-12-16,Maria Eduarda dos Santos Freitas,Nycolle,47
+cd,ext_marisnaa,2025-12-08,Maria Isabela Pereira Santana,Nycolle,47
+cd,ext_marisnaa,2025-12-09,Maria Isabela Pereira Santana,Nycolle,48
+cd,ext_marisnaa,2025-12-10,Maria Isabela Pereira Santana,Nycolle,27
+cd,ext_marisnaa,2025-12-12,Maria Isabela Pereira Santana,Nycolle,53
+cd,ext_marisnaa,2025-12-15,Maria Isabela Pereira Santana,Nycolle,37
+cd,ext_marisnaa,2025-12-16,Maria Isabela Pereira Santana,Nycolle,17
+cd,ext_marisnaa,2025-12-17,Maria Isabela Pereira Santana,Nycolle,10
+cd,ext_matosfra,2025-12-08,Francisco Leonardo Vieira Matos,Adriana,14
+cd,ext_matosfra,2025-12-09,Francisco Leonardo Vieira Matos,Adriana,10
+cd,ext_matosfra,2025-12-10,Francisco Leonardo Vieira Matos,Adriana,8
+cd,ext_matosfra,2025-12-12,Francisco Leonardo Vieira Matos,Adriana,5
+cd,ext_matosfra,2025-12-17,Francisco Leonardo Vieira Matos,Adriana,2
+cd,ext_melqalve,2025-12-08,Melquiana Alves De Deus Lisboa,Adriana,28
+cd,ext_melqalve,2025-12-09,Melquiana Alves De Deus Lisboa,Adriana,25
+cd,ext_melqalve,2025-12-10,Melquiana Alves De Deus Lisboa,Adriana,12
+cd,ext_melqalve,2025-12-11,Melquiana Alves De Deus Lisboa,Adriana,1
+cd,ext_melqalve,2025-12-12,Melquiana Alves De Deus Lisboa,Adriana,12
+cd,ext_melqalve,2025-12-15,Melquiana Alves De Deus Lisboa,Adriana,32
+cd,ext_melqalve,2025-12-16,Melquiana Alves De Deus Lisboa,Adriana,32
+cd,ext_melqalve,2025-12-17,Melquiana Alves De Deus Lisboa,Adriana,11
+cd,ext_miguearc,2025-12-08,Miguel Arcanjo Pereira Da Silva,Nycolle,5
+cd,ext_miguearc,2025-12-09,Miguel Arcanjo Pereira Da Silva,Nycolle,55
+cd,ext_miguearc,2025-12-10,Miguel Arcanjo Pereira Da Silva,Nycolle,14
+cd,ext_miguearc,2025-12-11,Miguel Arcanjo Pereira Da Silva,Nycolle,6
+cd,ext_miguearc,2025-12-12,Miguel Arcanjo Pereira Da Silva,Nycolle,45
+cd,ext_miguearc,2025-12-15,Miguel Arcanjo Pereira Da Silva,Nycolle,13
+cd,ext_miguearc,2025-12-16,Miguel Arcanjo Pereira Da Silva,Nycolle,11
+cd,ext_miguearc,2025-12-17,Miguel Arcanjo Pereira Da Silva,Nycolle,14
+cd,ext_moa,2025-12-08,Ana Julia Oliveira de Morais,Klaus,53
+cd,ext_moa,2025-12-09,Ana Julia Oliveira de Morais,Klaus,47
+cd,ext_moa,2025-12-10,Ana Julia Oliveira de Morais,Klaus,64
+cd,ext_moa,2025-12-11,Ana Julia Oliveira de Morais,Klaus,62
+cd,ext_moa,2025-12-12,Ana Julia Oliveira de Morais,Klaus,57
+cd,ext_moa,2025-12-15,Ana Julia Oliveira de Morais,Klaus,75
+cd,ext_moa,2025-12-16,Ana Julia Oliveira de Morais,Klaus,30
+cd,ext_moa,2025-12-17,Ana Julia Oliveira de Morais,Klaus,20
+cd,ext_mroso,2025-12-08,Marco Antonio Gomes de Souza,Chayene,36
+cd,ext_mroso,2025-12-09,Marco Antonio Gomes de Souza,Chayene,39
+cd,ext_mroso,2025-12-10,Marco Antonio Gomes de Souza,Chayene,44
+cd,ext_mroso,2025-12-11,Marco Antonio Gomes de Souza,Chayene,28
+cd,ext_mroso,2025-12-12,Marco Antonio Gomes de Souza,Chayene,26
+cd,ext_mroso,2025-12-15,Marco Antonio Gomes de Souza,Chayene,32
+cd,ext_mycbezer,2025-12-09,Myckaelly Eduarda da Silva Bezerra,Nycolle,2
+cd,ext_mycbezer,2025-12-10,Myckaelly Eduarda da Silva Bezerra,Nycolle,14
+cd,ext_mycbezer,2025-12-11,Myckaelly Eduarda da Silva Bezerra,Nycolle,5
+cd,ext_mycbezer,2025-12-12,Myckaelly Eduarda da Silva Bezerra,Nycolle,6
+cd,ext_mycbezer,2025-12-16,Myckaelly Eduarda da Silva Bezerra,Nycolle,3
+cd,ext_nevitor,2025-12-08,Vitor Gabriel Batista Neves,Adriana,9
+cd,ext_nevitor,2025-12-09,Vitor Gabriel Batista Neves,Adriana,11
+cd,ext_nevitor,2025-12-10,Vitor Gabriel Batista Neves,Adriana,1
+cd,ext_nevitor,2025-12-11,Vitor Gabriel Batista Neves,Adriana,4
+cd,ext_nevitor,2025-12-12,Vitor Gabriel Batista Neves,Adriana,8
+cd,ext_nevitor,2025-12-15,Vitor Gabriel Batista Neves,Adriana,11
+cd,ext_nevitor,2025-12-16,Vitor Gabriel Batista Neves,Adriana,13
+cd,ext_nimeira,2025-12-08,Nickolas Mendes Meira,Klaus,31
+cd,ext_nimeira,2025-12-10,Nickolas Mendes Meira,Klaus,12
+cd,ext_nimeira,2025-12-11,Nickolas Mendes Meira,Klaus,15
+cd,ext_nimeira,2025-12-12,Nickolas Mendes Meira,Klaus,33
+cd,ext_nimeira,2025-12-13,Nickolas Mendes Meira,Klaus,26
+cd,ext_nimeira,2025-12-15,Nickolas Mendes Meira,Klaus,25
+cd,ext_nimeira,2025-12-16,Nickolas Mendes Meira,Klaus,8
+cd,ext_nimeira,2025-12-17,Nickolas Mendes Meira,Klaus,4
+cd,ext_niro,2025-12-08,Nicolas Rodrigues Dos Santos ,Adriana,1
+cd,ext_niro,2025-12-09,Nicolas Rodrigues Dos Santos ,Adriana,18
+cd,ext_niro,2025-12-10,Nicolas Rodrigues Dos Santos ,Adriana,5
+cd,ext_niro,2025-12-11,Nicolas Rodrigues Dos Santos ,Adriana,9
+cd,ext_niro,2025-12-12,Nicolas Rodrigues Dos Santos ,Adriana,22
+cd,ext_niro,2025-12-13,Nicolas Rodrigues Dos Santos ,Adriana,47
+cd,ext_niro,2025-12-15,Nicolas Rodrigues Dos Santos ,Adriana,29
+cd,ext_niro,2025-12-16,Nicolas Rodrigues Dos Santos ,Adriana,36
+cd,ext_niro,2025-12-17,Nicolas Rodrigues Dos Santos ,Adriana,12
+cd,ext_nubiansi,2025-12-08,Nubiane Pereira da Silva,Nycolle,60
+cd,ext_nubiansi,2025-12-09,Nubiane Pereira da Silva,Nycolle,82
+cd,ext_nubiansi,2025-12-10,Nubiane Pereira da Silva,Nycolle,60
+cd,ext_nubiansi,2025-12-11,Nubiane Pereira da Silva,Nycolle,45
+cd,ext_nubiansi,2025-12-12,Nubiane Pereira da Silva,Nycolle,53
+cd,ext_nubiansi,2025-12-13,Nubiane Pereira da Silva,Nycolle,68
+cd,ext_nubiansi,2025-12-15,Nubiane Pereira da Silva,Nycolle,65
+cd,ext_nubiansi,2025-12-16,Nubiane Pereira da Silva,Nycolle,70
+cd,ext_nycolive,2025-12-08,Nycolle Beatriz Rocha Oliveira,Mayara,14
+cd,ext_nycolive,2025-12-09,Nycolle Beatriz Rocha Oliveira,Mayara,3
+cd,ext_nycolive,2025-12-10,Nycolle Beatriz Rocha Oliveira,Mayara,3
+cd,ext_oliveray,2025-12-08,Rayssa Falcao de Macedo,Cinthya,45
+cd,ext_pabgama,2025-12-08,Pablo Henrique Torres Gama,Klaus,2
+cd,ext_pabgama,2025-12-09,Pablo Henrique Torres Gama,Klaus,5
+cd,ext_pabgama,2025-12-10,Pablo Henrique Torres Gama,Klaus,6
+cd,ext_pabgama,2025-12-15,Pablo Henrique Torres Gama,Klaus,38
+cd,ext_pabgama,2025-12-16,Pablo Henrique Torres Gama,Klaus,20
+cd,ext_pabgama,2025-12-17,Pablo Henrique Torres Gama,Klaus,9
+cd,ext_paulassu,2025-12-08,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,4
+cd,ext_paulassu,2025-12-09,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,2
+cd,ext_paulassu,2025-12-10,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,7
+cd,ext_paulassu,2025-12-11,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,14
+cd,ext_paulassu,2025-12-12,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,20
+cd,ext_paulassu,2025-12-13,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,12
+cd,ext_paulassu,2025-12-15,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,18
+cd,ext_paulassu,2025-12-16,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,26
+cd,ext_paulassu,2025-12-17,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,5
+cd,ext_pedro,2025-12-08,Pedro Henrique Silva de Oliveira,Klaus,17
+cd,ext_pedro,2025-12-09,Pedro Henrique Silva de Oliveira,Klaus,7
+cd,ext_pedro,2025-12-10,Pedro Henrique Silva de Oliveira,Klaus,37
+cd,ext_pedro,2025-12-11,Pedro Henrique Silva de Oliveira,Klaus,32
+cd,ext_pedro,2025-12-12,Pedro Henrique Silva de Oliveira,Klaus,26
+cd,ext_pedro,2025-12-13,Pedro Henrique Silva de Oliveira,Klaus,18
+cd,ext_pedro,2025-12-16,Pedro Henrique Silva de Oliveira,Klaus,15
+cd,ext_pedro,2025-12-17,Pedro Henrique Silva de Oliveira,Klaus,7
+cd,ext_peresuel,2025-12-08,Suelen Polliana Santos Pereira,Klaus,57
+cd,ext_peresuel,2025-12-09,Suelen Polliana Santos Pereira,Klaus,30
+cd,ext_peresuel,2025-12-10,Suelen Polliana Santos Pereira,Klaus,56
+cd,ext_peresuel,2025-12-11,Suelen Polliana Santos Pereira,Klaus,30
+cd,ext_peresuel,2025-12-12,Suelen Polliana Santos Pereira,Klaus,40
+cd,ext_peresuel,2025-12-13,Suelen Polliana Santos Pereira,Klaus,23
+cd,ext_peresuel,2025-12-15,Suelen Polliana Santos Pereira,Klaus,59
+cd,ext_peresuel,2025-12-17,Suelen Polliana Santos Pereira,Klaus,18
+cd,ext_qua,2025-12-08,Ana Carolina Batista de Queiroz,Adriana,30
+cd,ext_qua,2025-12-09,Ana Carolina Batista de Queiroz,Adriana,26
+cd,ext_qua,2025-12-10,Ana Carolina Batista de Queiroz,Adriana,25
+cd,ext_qua,2025-12-11,Ana Carolina Batista de Queiroz,Adriana,9
+cd,ext_qua,2025-12-12,Ana Carolina Batista de Queiroz,Adriana,12
+cd,ext_qua,2025-12-13,Ana Carolina Batista de Queiroz,Adriana,10
+cd,ext_qua,2025-12-15,Ana Carolina Batista de Queiroz,Adriana,34
+cd,ext_qua,2025-12-16,Ana Carolina Batista de Queiroz,Adriana,25
+cd,ext_raitavar,2025-12-09,Raissa Regina da Silva Tavares,Adriana,6
+cd,ext_raitavar,2025-12-10,Raissa Regina da Silva Tavares,Adriana,18
+cd,ext_raitavar,2025-12-11,Raissa Regina da Silva Tavares,Adriana,25
+cd,ext_raitavar,2025-12-12,Raissa Regina da Silva Tavares,Adriana,19
+cd,ext_raitavar,2025-12-13,Raissa Regina da Silva Tavares,Adriana,52
+cd,ext_raitavar,2025-12-17,Raissa Regina da Silva Tavares,Adriana,7
+cd,ext_raqusil,2025-12-08,Raquel Meneses Fernandes da Silva,Nycolle,116
+cd,ext_raqusil,2025-12-09,Raquel Meneses Fernandes da Silva,Nycolle,103
+cd,ext_raqusil,2025-12-10,Raquel Meneses Fernandes da Silva,Nycolle,61
+cd,ext_raqusil,2025-12-11,Raquel Meneses Fernandes da Silva,Nycolle,14
+cd,ext_raqusil,2025-12-12,Raquel Meneses Fernandes da Silva,Nycolle,66
+cd,ext_raqusil,2025-12-13,Raquel Meneses Fernandes da Silva,Nycolle,79
+cd,ext_raqusil,2025-12-15,Raquel Meneses Fernandes da Silva,Nycolle,65
+cd,ext_raqusil,2025-12-16,Raquel Meneses Fernandes da Silva,Nycolle,36
+cd,ext_raqusil,2025-12-17,Raquel Meneses Fernandes da Silva,Nycolle,16
+cd,ext_riasilv,2025-12-09,Maria Clara Pereira da Silva,Klaus,85
+cd,ext_riasilv,2025-12-10,Maria Clara Pereira da Silva,Klaus,85
+cd,ext_riasilv,2025-12-11,Maria Clara Pereira da Silva,Klaus,105
+cd,ext_riasilv,2025-12-12,Maria Clara Pereira da Silva,Klaus,72
+cd,ext_riasilv,2025-12-13,Maria Clara Pereira da Silva,Klaus,73
+cd,ext_riasilv,2025-12-15,Maria Clara Pereira da Silva,Klaus,87
+cd,ext_riasilv,2025-12-16,Maria Clara Pereira da Silva,Klaus,64
+cd,ext_riasilv,2025-12-17,Maria Clara Pereira da Silva,Klaus,14
+cd,ext_rosoluan,2025-12-08,Luan Rodrigues De Sousa,Nycolle,46
+cd,ext_rosoluan,2025-12-09,Luan Rodrigues De Sousa,Nycolle,62
+cd,ext_rosoluan,2025-12-10,Luan Rodrigues De Sousa,Nycolle,66
+cd,ext_rosoluan,2025-12-11,Luan Rodrigues De Sousa,Nycolle,76
+cd,ext_rosoluan,2025-12-12,Luan Rodrigues De Sousa,Nycolle,39
+cd,ext_rosoluan,2025-12-15,Luan Rodrigues De Sousa,Nycolle,57
+cd,ext_rosoluan,2025-12-16,Luan Rodrigues De Sousa,Nycolle,29
+cd,ext_sanludmi,2025-12-08,Ludmilla Santos Silva,Chayene,71
+cd,ext_sanludmi,2025-12-09,Ludmilla Santos Silva,Chayene,41
+cd,ext_sanludmi,2025-12-10,Ludmilla Santos Silva,Chayene,74
+cd,ext_sanludmi,2025-12-11,Ludmilla Santos Silva,Chayene,55
+cd,ext_sanludmi,2025-12-12,Ludmilla Santos Silva,Chayene,57
+cd,ext_sanludmi,2025-12-13,Ludmilla Santos Silva,Chayene,44
+cd,ext_sanludmi,2025-12-15,Ludmilla Santos Silva,Chayene,68
+cd,ext_sanludmi,2025-12-16,Ludmilla Santos Silva,Chayene,48
+cd,ext_sanludmi,2025-12-17,Ludmilla Santos Silva,Chayene,22
+cd,ext_santdi,2025-12-08,Diego Victor Carneiro de Santana,Cinthya,20
+cd,ext_santdi,2025-12-09,Diego Victor Carneiro de Santana,Cinthya,5
+cd,ext_santdi,2025-12-10,Diego Victor Carneiro de Santana,Cinthya,6
+cd,ext_santdi,2025-12-11,Diego Victor Carneiro de Santana,Cinthya,16
+cd,ext_santdi,2025-12-12,Diego Victor Carneiro de Santana,Cinthya,22
+cd,ext_santdi,2025-12-13,Diego Victor Carneiro de Santana,Cinthya,8
+cd,ext_santdi,2025-12-15,Diego Victor Carneiro de Santana,Cinthya,27
+cd,ext_santdi,2025-12-16,Diego Victor Carneiro de Santana,Cinthya,9
+cd,ext_santdi,2025-12-17,Diego Victor Carneiro de Santana,Cinthya,2
+cd,ext_santle,2025-12-08,Leandro Brito Pereira dos Santos,Klaus,91
+cd,ext_santle,2025-12-09,Leandro Brito Pereira dos Santos,Klaus,58
+cd,ext_santle,2025-12-10,Leandro Brito Pereira dos Santos,Klaus,95
+cd,ext_santle,2025-12-11,Leandro Brito Pereira dos Santos,Klaus,90
+cd,ext_santle,2025-12-12,Leandro Brito Pereira dos Santos,Klaus,77
+cd,ext_santle,2025-12-13,Leandro Brito Pereira dos Santos,Klaus,69
+cd,ext_santle,2025-12-15,Leandro Brito Pereira dos Santos,Klaus,82
+cd,ext_santle,2025-12-16,Leandro Brito Pereira dos Santos,Klaus,46
+cd,ext_santle,2025-12-17,Leandro Brito Pereira dos Santos,Klaus,35
+cd,ext_sarao,2025-12-08,Sarah Cristina Costa de Oliveira,Klaus,18
+cd,ext_sarao,2025-12-09,Sarah Cristina Costa de Oliveira,Klaus,20
+cd,ext_sarao,2025-12-10,Sarah Cristina Costa de Oliveira,Klaus,25
+cd,ext_sarao,2025-12-12,Sarah Cristina Costa de Oliveira,Klaus,24
+cd,ext_sarao,2025-12-15,Sarah Cristina Costa de Oliveira,Klaus,18
+cd,ext_sidavyd,2025-12-08,Davyd Lukas da Conceição Silva,Nycolle,33
+cd,ext_sidavyd,2025-12-09,Davyd Lukas da Conceição Silva,Nycolle,35
+cd,ext_sidavyd,2025-12-10,Davyd Lukas da Conceição Silva,Nycolle,36
+cd,ext_sidavyd,2025-12-11,Davyd Lukas da Conceição Silva,Nycolle,24
+cd,ext_sidavyd,2025-12-12,Davyd Lukas da Conceição Silva,Nycolle,41
+cd,ext_sidavyd,2025-12-15,Davyd Lukas da Conceição Silva,Nycolle,32
+cd,ext_sidavyd,2025-12-16,Davyd Lukas da Conceição Silva,Nycolle,26
+cd,ext_silelien,2025-12-08,Eliene Souza da Silva,Adriana,28
+cd,ext_silelien,2025-12-09,Eliene Souza da Silva,Adriana,25
+cd,ext_silelien,2025-12-10,Eliene Souza da Silva,Adriana,19
+cd,ext_silelien,2025-12-17,Eliene Souza da Silva,Adriana,5
+cd,ext_silpinto,2025-12-09,Silvana Fernandes Pinto,Chayene,2
+cd,ext_silpinto,2025-12-11,Silvana Fernandes Pinto,Chayene,1
+cd,ext_silsilv,2025-12-08,Maria Eduarda Campos da Silva,Klaus,34
+cd,ext_silsilv,2025-12-09,Maria Eduarda Campos da Silva,Klaus,36
+cd,ext_silsilv,2025-12-10,Maria Eduarda Campos da Silva,Klaus,29
+cd,ext_silsilv,2025-12-11,Maria Eduarda Campos da Silva,Klaus,16
+cd,ext_silsilv,2025-12-12,Maria Eduarda Campos da Silva,Klaus,30
+cd,ext_silsilv,2025-12-13,Maria Eduarda Campos da Silva,Klaus,30
+cd,ext_silsilv,2025-12-15,Maria Eduarda Campos da Silva,Klaus,34
+cd,ext_silsilv,2025-12-16,Maria Eduarda Campos da Silva,Klaus,26
+cd,ext_silvizab,2025-12-08,Izabella Pereira Da Silva,Cinthya,26
+cd,ext_silvizab,2025-12-09,Izabella Pereira Da Silva,Cinthya,42
+cd,ext_silvizab,2025-12-10,Izabella Pereira Da Silva,Cinthya,31
+cd,ext_silvizab,2025-12-11,Izabella Pereira Da Silva,Cinthya,29
+cd,ext_silvizab,2025-12-15,Izabella Pereira Da Silva,Cinthya,33
+cd,ext_silvizab,2025-12-16,Izabella Pereira Da Silva,Cinthya,22
+cd,ext_soas,2025-12-08,Bruna Dias Soares,Adriana,30
+cd,ext_soas,2025-12-09,Bruna Dias Soares,Adriana,16
+cd,ext_soas,2025-12-10,Bruna Dias Soares,Adriana,14
+cd,ext_soas,2025-12-11,Bruna Dias Soares,Adriana,8
+cd,ext_soas,2025-12-12,Bruna Dias Soares,Adriana,10
+cd,ext_soas,2025-12-13,Bruna Dias Soares,Adriana,11
+cd,ext_soas,2025-12-15,Bruna Dias Soares,Adriana,23
+cd,ext_soas,2025-12-16,Bruna Dias Soares,Adriana,29
+cd,ext_soas,2025-12-17,Bruna Dias Soares,Adriana,5
+cd,ext_sothalyt,2025-12-08,Thalyta Gabriela Fernandes de Souza,Chayene,102
+cd,ext_sothalyt,2025-12-09,Thalyta Gabriela Fernandes de Souza,Chayene,95
+cd,ext_sothalyt,2025-12-10,Thalyta Gabriela Fernandes de Souza,Chayene,114
+cd,ext_sothalyt,2025-12-11,Thalyta Gabriela Fernandes de Souza,Chayene,91
+cd,ext_sothalyt,2025-12-12,Thalyta Gabriela Fernandes de Souza,Chayene,94
+cd,ext_sothalyt,2025-12-15,Thalyta Gabriela Fernandes de Souza,Chayene,101
+cd,ext_sothalyt,2025-12-16,Thalyta Gabriela Fernandes de Souza,Chayene,53
+cd,ext_sousbarb,2025-12-08,Barbara Ribeiro dos Santos Sousa,Adriana,54
+cd,ext_sousbarb,2025-12-09,Barbara Ribeiro dos Santos Sousa,Adriana,44
+cd,ext_sousbarb,2025-12-10,Barbara Ribeiro dos Santos Sousa,Adriana,29
+cd,ext_sousbarb,2025-12-11,Barbara Ribeiro dos Santos Sousa,Adriana,29
+cd,ext_sousbarb,2025-12-12,Barbara Ribeiro dos Santos Sousa,Adriana,28
+cd,ext_sousbarb,2025-12-13,Barbara Ribeiro dos Santos Sousa,Adriana,51
+cd,ext_sousbarb,2025-12-15,Barbara Ribeiro dos Santos Sousa,Adriana,31
+cd,ext_sousbarb,2025-12-16,Barbara Ribeiro dos Santos Sousa,Adriana,24
+cd,ext_stelasou,2025-12-08,Stela Bezerra de Souza,Chayene,15
+cd,ext_stelasou,2025-12-09,Stela Bezerra de Souza,Chayene,66
+cd,ext_stelasou,2025-12-10,Stela Bezerra de Souza,Chayene,78
+cd,ext_stelasou,2025-12-11,Stela Bezerra de Souza,Chayene,57
+cd,ext_stelasou,2025-12-12,Stela Bezerra de Souza,Chayene,43
+cd,ext_stelasou,2025-12-15,Stela Bezerra de Souza,Chayene,47
+cd,ext_stelasou,2025-12-16,Stela Bezerra de Souza,Chayene,45
+cd,ext_stelasou,2025-12-17,Stela Bezerra de Souza,Chayene,20
+cd,ext_stephas,2025-12-08,Stephane Sophia Gonzaga da Silva,Adriana,3
+cd,ext_stephas,2025-12-10,Stephane Sophia Gonzaga da Silva,Adriana,2
+cd,ext_stephas,2025-12-11,Stephane Sophia Gonzaga da Silva,Adriana,11
+cd,ext_stephas,2025-12-16,Stephane Sophia Gonzaga da Silva,Adriana,1
+cd,ext_talits,2025-12-08,Talita Gabriela Cordeiro Santana,Cinthya,20
+cd,ext_talits,2025-12-13,Talita Gabriela Cordeiro Santana,Cinthya,24
+cd,ext_talits,2025-12-15,Talita Gabriela Cordeiro Santana,Cinthya,58
+cd,ext_talits,2025-12-16,Talita Gabriela Cordeiro Santana,Cinthya,18
+cd,ext_talits,2025-12-17,Talita Gabriela Cordeiro Santana,Cinthya,16
+cd,ext_tava,2025-12-08,Ana Luisa Guedes Tavares,Adriana,9
+cd,ext_tava,2025-12-09,Ana Luisa Guedes Tavares,Adriana,22
+cd,ext_tava,2025-12-10,Ana Luisa Guedes Tavares,Adriana,11
+cd,ext_tava,2025-12-11,Ana Luisa Guedes Tavares,Adriana,21
+cd,ext_tava,2025-12-12,Ana Luisa Guedes Tavares,Adriana,12
+cd,ext_tava,2025-12-15,Ana Luisa Guedes Tavares,Adriana,19
+cd,ext_tava,2025-12-16,Ana Luisa Guedes Tavares,Adriana,9
+cd,ext_tava,2025-12-17,Ana Luisa Guedes Tavares,Adriana,3
+cd,ext_theferre,2025-12-08,Therlys Alencar Ferreira,Klaus,46
+cd,ext_theferre,2025-12-09,Therlys Alencar Ferreira,Klaus,28
+cd,ext_theferre,2025-12-10,Therlys Alencar Ferreira,Klaus,62
+cd,ext_theferre,2025-12-11,Therlys Alencar Ferreira,Klaus,53
+cd,ext_theferre,2025-12-12,Therlys Alencar Ferreira,Klaus,23
+cd,ext_theferre,2025-12-13,Therlys Alencar Ferreira,Klaus,38
+cd,ext_theferre,2025-12-15,Therlys Alencar Ferreira,Klaus,72
+cd,ext_theferre,2025-12-16,Therlys Alencar Ferreira,Klaus,20
+cd,ext_theferre,2025-12-17,Therlys Alencar Ferreira,Klaus,18
+cd,ext_thimaia,2025-12-08,Thiago Alexandre Maia,Cinthya,14
+cd,ext_thimaia,2025-12-09,Thiago Alexandre Maia,Cinthya,9
+cd,ext_thimaia,2025-12-10,Thiago Alexandre Maia,Cinthya,5
+cd,ext_thimaia,2025-12-11,Thiago Alexandre Maia,Cinthya,9
+cd,ext_thimaia,2025-12-12,Thiago Alexandre Maia,Cinthya,10
+cd,ext_thimaia,2025-12-13,Thiago Alexandre Maia,Cinthya,7
+cd,ext_thimaia,2025-12-15,Thiago Alexandre Maia,Cinthya,11
+cd,ext_thimaia,2025-12-16,Thiago Alexandre Maia,Cinthya,3
+cd,ext_thimaia,2025-12-17,Thiago Alexandre Maia,Cinthya,1
+cd,ext_valqucar,2025-12-08,Valquiria Alves Ferreira de Carvalho,Klaus,142
+cd,ext_valqucar,2025-12-09,Valquiria Alves Ferreira de Carvalho,Klaus,143
+cd,ext_valqucar,2025-12-10,Valquiria Alves Ferreira de Carvalho,Klaus,136
+cd,ext_valqucar,2025-12-11,Valquiria Alves Ferreira de Carvalho,Klaus,181
+cd,ext_valqucar,2025-12-12,Valquiria Alves Ferreira de Carvalho,Klaus,100
+cd,ext_valqucar,2025-12-15,Valquiria Alves Ferreira de Carvalho,Klaus,146
+cd,ext_valqucar,2025-12-16,Valquiria Alves Ferreira de Carvalho,Klaus,70
+cd,ext_viem,2025-12-10,Maria Clara Duraes Vieira ,Adriana,6
+cd,ext_viem,2025-12-11,Maria Clara Duraes Vieira ,Adriana,8
+cd,ext_viem,2025-12-12,Maria Clara Duraes Vieira ,Adriana,9
+cd,ext_viem,2025-12-13,Maria Clara Duraes Vieira ,Adriana,23
+cd,ext_viem,2025-12-15,Maria Clara Duraes Vieira ,Adriana,7
+cd,ext_viem,2025-12-16,Maria Clara Duraes Vieira ,Adriana,18
+cd,ext_vitomati,2025-12-08,Vitor Moraes Matias,Nycolle,36
+cd,ext_vitomati,2025-12-09,Vitor Moraes Matias,Nycolle,35
+cd,ext_vitomati,2025-12-10,Vitor Moraes Matias,Nycolle,32
+cd,ext_vitomati,2025-12-11,Vitor Moraes Matias,Nycolle,37
+cd,ext_vitomati,2025-12-12,Vitor Moraes Matias,Nycolle,28
+cd,ext_vitomati,2025-12-16,Vitor Moraes Matias,Nycolle,25
+cd,ext_yamin,2025-12-08,YASMIM GUIMARAES PONCE,Nycolle,79
+cd,ext_yamin,2025-12-09,YASMIM GUIMARAES PONCE,Nycolle,104
+cd,ext_yamin,2025-12-10,YASMIM GUIMARAES PONCE,Nycolle,96
+cd,ext_yamin,2025-12-11,YASMIM GUIMARAES PONCE,Nycolle,102
+cd,ext_yamin,2025-12-12,YASMIM GUIMARAES PONCE,Nycolle,81
+cd,ext_yamin,2025-12-15,YASMIM GUIMARAES PONCE,Nycolle,76
+cd,ext_yamin,2025-12-16,YASMIM GUIMARAES PONCE,Nycolle,74
+cd,ext_yasdamas,2025-12-08,Yasmyn Pereira Damasio,Cinthya,91
+cd,ext_yasdamas,2025-12-09,Yasmyn Pereira Damasio,Cinthya,96
+cd,ext_yasdamas,2025-12-10,Yasmyn Pereira Damasio,Cinthya,103
+cd,ext_yasdamas,2025-12-11,Yasmyn Pereira Damasio,Cinthya,115
+cd,ext_yasdamas,2025-12-12,Yasmyn Pereira Damasio,Cinthya,97
+cd,ext_yasdamas,2025-12-15,Yasmyn Pereira Damasio,Cinthya,70
+cd,ext_yasdamas,2025-12-16,Yasmyn Pereira Damasio,Cinthya,80
+cd,ext_yasms,2025-12-08,Yasmin Alves de Sousa,Cinthya,40
+cd,ext_yasms,2025-12-13,Yasmin Alves de Sousa,Cinthya,39
+cd,ext_yasms,2025-12-17,Yasmin Alves de Sousa,Cinthya,6
+ci,ext_aguisouz,2025-12-08,Aguida Manoela Pereira de Souza,Cinthya,1
+ci,ext_aguisouz,2025-12-09,Aguida Manoela Pereira de Souza,Cinthya,4
+ci,ext_aguisouz,2025-12-10,Aguida Manoela Pereira de Souza,Cinthya,4
+ci,ext_aguisouz,2025-12-11,Aguida Manoela Pereira de Souza,Cinthya,8
+ci,ext_aguisouz,2025-12-12,Aguida Manoela Pereira de Souza,Cinthya,6
+ci,ext_alesr,2025-12-08,Alessandro Ferreira Rodrigues,Cinthya,1
+ci,ext_alesr,2025-12-09,Alessandro Ferreira Rodrigues,Cinthya,3
+ci,ext_alesr,2025-12-10,Alessandro Ferreira Rodrigues,Cinthya,3
+ci,ext_alesr,2025-12-11,Alessandro Ferreira Rodrigues,Cinthya,2
+ci,ext_alesr,2025-12-12,Alessandro Ferreira Rodrigues,Cinthya,1
+ci,ext_alesr,2025-12-13,Alessandro Ferreira Rodrigues,Cinthya,3
+ci,ext_alycarva,2025-12-08,Alysson Kaua Rocha de Carvalho,Chayene,8
+ci,ext_alycarva,2025-12-09,Alysson Kaua Rocha de Carvalho,Chayene,9
+ci,ext_alycarva,2025-12-13,Alysson Kaua Rocha de Carvalho,Chayene,2
+ci,ext_alycarva,2025-12-15,Alysson Kaua Rocha de Carvalho,Chayene,3
+ci,ext_anatos,2025-12-08,Ana Beatriz Araujo Dos Santos,Adriana,1
+ci,ext_anatos,2025-12-09,Ana Beatriz Araujo Dos Santos,Adriana,2
+ci,ext_anatos,2025-12-15,Ana Beatriz Araujo Dos Santos,Adriana,2
+ci,ext_anatos,2025-12-16,Ana Beatriz Araujo Dos Santos,Adriana,1
+ci,ext_anivo,2025-12-08,Ana Clara Dos Santos Ivo,Cinthya,7
+ci,ext_anivo,2025-12-09,Ana Clara Dos Santos Ivo,Cinthya,4
+ci,ext_anivo,2025-12-10,Ana Clara Dos Santos Ivo,Cinthya,9
+ci,ext_anivo,2025-12-12,Ana Clara Dos Santos Ivo,Cinthya,2
+ci,ext_anivo,2025-12-13,Ana Clara Dos Santos Ivo,Cinthya,3
+ci,ext_anivo,2025-12-15,Ana Clara Dos Santos Ivo,Cinthya,7
+ci,ext_anivo,2025-12-16,Ana Clara Dos Santos Ivo,Cinthya,1
+ci,ext_anlisilv,2025-12-08,ANNA LIDIA DA SILVA SANTOS,Adriana,3
+ci,ext_anlisilv,2025-12-12,ANNA LIDIA DA SILVA SANTOS,Adriana,1
+ci,ext_anlisilv,2025-12-17,ANNA LIDIA DA SILVA SANTOS,Adriana,2
+ci,ext_anmart,2025-12-08,Andreia Torres Rocha Martins,Cinthya,13
+ci,ext_anmart,2025-12-09,Andreia Torres Rocha Martins,Cinthya,4
+ci,ext_anmart,2025-12-10,Andreia Torres Rocha Martins,Cinthya,7
+ci,ext_anmart,2025-12-11,Andreia Torres Rocha Martins,Cinthya,3
+ci,ext_anmart,2025-12-12,Andreia Torres Rocha Martins,Cinthya,2
+ci,ext_annicost,2025-12-08,Anniara Olga Marinho Costa,Klaus,13
+ci,ext_annicost,2025-12-09,Anniara Olga Marinho Costa,Klaus,17
+ci,ext_annicost,2025-12-10,Anniara Olga Marinho Costa,Klaus,11
+ci,ext_annicost,2025-12-11,Anniara Olga Marinho Costa,Klaus,13
+ci,ext_annicost,2025-12-12,Anniara Olga Marinho Costa,Klaus,19
+ci,ext_annicost,2025-12-13,Anniara Olga Marinho Costa,Klaus,12
+ci,ext_annicost,2025-12-15,Anniara Olga Marinho Costa,Klaus,21
+ci,ext_annicost,2025-12-16,Anniara Olga Marinho Costa,Klaus,14
+ci,ext_annicost,2025-12-17,Anniara Olga Marinho Costa,Klaus,5
+ci,ext_anvinhal,2025-12-08,Ana Carolina Silva Vinhal,Adriana,2
+ci,ext_anvinhal,2025-12-09,Ana Carolina Silva Vinhal,Adriana,2
+ci,ext_anvinhal,2025-12-12,Ana Carolina Silva Vinhal,Adriana,1
+ci,ext_anvinhal,2025-12-13,Ana Carolina Silva Vinhal,Adriana,3
+ci,ext_anvinhal,2025-12-15,Ana Carolina Silva Vinhal,Adriana,4
+ci,ext_asilv,2025-12-08,Ana Carolina dos Santos Silva,Cinthya,13
+ci,ext_asilv,2025-12-09,Ana Carolina dos Santos Silva,Cinthya,21
+ci,ext_asilv,2025-12-10,Ana Carolina dos Santos Silva,Cinthya,15
+ci,ext_asilv,2025-12-11,Ana Carolina dos Santos Silva,Cinthya,5
+ci,ext_asilv,2025-12-12,Ana Carolina dos Santos Silva,Cinthya,9
+ci,ext_asilv,2025-12-13,Ana Carolina dos Santos Silva,Cinthya,19
+ci,ext_asilv,2025-12-15,Ana Carolina dos Santos Silva,Cinthya,12
+ci,ext_asilv,2025-12-16,Ana Carolina dos Santos Silva,Cinthya,2
+ci,ext_ayxavier,2025-12-08,Ayla Miranda Xavier,Cinthya,2
+ci,ext_ayxavier,2025-12-09,Ayla Miranda Xavier,Cinthya,3
+ci,ext_ayxavier,2025-12-10,Ayla Miranda Xavier,Cinthya,4
+ci,ext_ayxavier,2025-12-11,Ayla Miranda Xavier,Cinthya,3
+ci,ext_ayxavier,2025-12-12,Ayla Miranda Xavier,Cinthya,1
+ci,ext_ayxavier,2025-12-15,Ayla Miranda Xavier,Cinthya,4
+ci,ext_ayxavier,2025-12-16,Ayla Miranda Xavier,Cinthya,4
+ci,ext_ayxavier,2025-12-17,Ayla Miranda Xavier,Cinthya,1
+ci,ext_barvaler,2025-12-08,Valeria de Paula Barbosa,Chayene,3
+ci,ext_barvaler,2025-12-09,Valeria de Paula Barbosa,Chayene,2
+ci,ext_barvaler,2025-12-10,Valeria de Paula Barbosa,Chayene,4
+ci,ext_barvaler,2025-12-11,Valeria de Paula Barbosa,Chayene,14
+ci,ext_barvaler,2025-12-12,Valeria de Paula Barbosa,Chayene,3
+ci,ext_barvaler,2025-12-13,Valeria de Paula Barbosa,Chayene,4
+ci,ext_barvaler,2025-12-15,Valeria de Paula Barbosa,Chayene,4
+ci,ext_barvaler,2025-12-16,Valeria de Paula Barbosa,Chayene,2
+ci,ext_beatraze,2025-12-08,Beatriz Saraiva de Azevedo,Adriana,15
+ci,ext_brenndna,2025-12-09,Brennda Yasmin Alves Do Nascimento,Cinthya,1
+ci,ext_brenndna,2025-12-10,Brennda Yasmin Alves Do Nascimento,Cinthya,2
+ci,ext_cardclar,2025-12-08,Clara de Sousa Cardoso,Klaus,8
+ci,ext_cardclar,2025-12-09,Clara de Sousa Cardoso,Klaus,12
+ci,ext_cardclar,2025-12-10,Clara de Sousa Cardoso,Klaus,5
+ci,ext_cardclar,2025-12-11,Clara de Sousa Cardoso,Klaus,5
+ci,ext_cardclar,2025-12-16,Clara de Sousa Cardoso,Klaus,4
+ci,ext_chraiol,2025-12-08,Chayane Silveira Raiol,Cinthya,2
+ci,ext_chraiol,2025-12-09,Chayane Silveira Raiol,Cinthya,2
+ci,ext_chraiol,2025-12-11,Chayane Silveira Raiol,Cinthya,6
+ci,ext_chraiol,2025-12-12,Chayane Silveira Raiol,Cinthya,5
+ci,ext_chraiol,2025-12-13,Chayane Silveira Raiol,Cinthya,2
+ci,ext_chraiol,2025-12-15,Chayane Silveira Raiol,Cinthya,10
+ci,ext_chraiol,2025-12-17,Chayane Silveira Raiol,Cinthya,1
+ci,ext_coizabel,2025-12-08,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,1
+ci,ext_coizabel,2025-12-09,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,2
+ci,ext_coizabel,2025-12-10,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,1
+ci,ext_coizabel,2025-12-15,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,1
+ci,ext_coizabel,2025-12-16,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,1
+ci,ext_correhen,2025-12-08,Henrique Oliveira Correa,Adriana,5
+ci,ext_correhen,2025-12-09,Henrique Oliveira Correa,Adriana,6
+ci,ext_correhen,2025-12-10,Henrique Oliveira Correa,Adriana,1
+ci,ext_correhen,2025-12-11,Henrique Oliveira Correa,Adriana,6
+ci,ext_correhen,2025-12-12,Henrique Oliveira Correa,Adriana,1
+ci,ext_correhen,2025-12-13,Henrique Oliveira Correa,Adriana,1
+ci,ext_correhen,2025-12-15,Henrique Oliveira Correa,Adriana,3
+ci,ext_davpa,2025-12-11,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,2
+ci,ext_davpa,2025-12-12,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,2
+ci,ext_davpa,2025-12-15,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,6
+ci,ext_davpa,2025-12-16,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,1
+ci,ext_dayp,2025-12-08,DAYANE GABRYELLI ALVES PEREIRA,Chayene,3
+ci,ext_dayp,2025-12-09,DAYANE GABRYELLI ALVES PEREIRA,Chayene,2
+ci,ext_dayp,2025-12-10,DAYANE GABRYELLI ALVES PEREIRA,Chayene,3
+ci,ext_dayp,2025-12-11,DAYANE GABRYELLI ALVES PEREIRA,Chayene,3
+ci,ext_dayp,2025-12-12,DAYANE GABRYELLI ALVES PEREIRA,Chayene,2
+ci,ext_dayp,2025-12-13,DAYANE GABRYELLI ALVES PEREIRA,Chayene,1
+ci,ext_dayp,2025-12-15,DAYANE GABRYELLI ALVES PEREIRA,Chayene,2
+ci,ext_dayp,2025-12-16,DAYANE GABRYELLI ALVES PEREIRA,Chayene,3
+ci,ext_deba,2025-12-08,Debora Guedes Alves,Nycolle,17
+ci,ext_deba,2025-12-09,Debora Guedes Alves,Nycolle,37
+ci,ext_deba,2025-12-10,Debora Guedes Alves,Nycolle,13
+ci,ext_deba,2025-12-11,Debora Guedes Alves,Nycolle,37
+ci,ext_deba,2025-12-12,Debora Guedes Alves,Nycolle,20
+ci,ext_deba,2025-12-13,Debora Guedes Alves,Nycolle,28
+ci,ext_deba,2025-12-15,Debora Guedes Alves,Nycolle,11
+ci,ext_deba,2025-12-16,Debora Guedes Alves,Nycolle,11
+ci,ext_deba,2025-12-17,Debora Guedes Alves,Nycolle,4
+ci,ext_dousa,2025-12-08,Douglas Oliveira dos Santos,Klaus,4
+ci,ext_dousa,2025-12-09,Douglas Oliveira dos Santos,Klaus,9
+ci,ext_dousa,2025-12-10,Douglas Oliveira dos Santos,Klaus,12
+ci,ext_dousa,2025-12-11,Douglas Oliveira dos Santos,Klaus,6
+ci,ext_dousa,2025-12-12,Douglas Oliveira dos Santos,Klaus,8
+ci,ext_dousa,2025-12-15,Douglas Oliveira dos Santos,Klaus,13
+ci,ext_dousa,2025-12-16,Douglas Oliveira dos Santos,Klaus,10
+ci,ext_edisjuni,2025-12-09,Edison Galdino Junior,Chayene,2
+ci,ext_edisjuni,2025-12-10,Edison Galdino Junior,Chayene,1
+ci,ext_edisjuni,2025-12-15,Edison Galdino Junior,Chayene,4
+ci,ext_edisjuni,2025-12-16,Edison Galdino Junior,Chayene,2
+ci,ext_elinalds,2025-12-08,Elinaldo da Silva Araujo,Chayene,2
+ci,ext_elinalds,2025-12-09,Elinaldo da Silva Araujo,Chayene,1
+ci,ext_elinalds,2025-12-10,Elinaldo da Silva Araujo,Chayene,1
+ci,ext_elinalds,2025-12-16,Elinaldo da Silva Araujo,Chayene,2
+ci,ext_elinalds,2025-12-17,Elinaldo da Silva Araujo,Chayene,2
+ci,ext_emo,2025-12-15,Emilly Gabrielly Almeida de Oliveira,Chayene,1
+ci,ext_eussi,2025-12-16,Matheus De Souza Silva ,Adriana,7
+ci,ext_fekaic,2025-12-08,Kaic Miguel da Silva Ferreira,Cinthya,7
+ci,ext_fekaic,2025-12-09,Kaic Miguel da Silva Ferreira,Cinthya,1
+ci,ext_fekaic,2025-12-10,Kaic Miguel da Silva Ferreira,Cinthya,6
+ci,ext_fekaic,2025-12-11,Kaic Miguel da Silva Ferreira,Cinthya,2
+ci,ext_fekaic,2025-12-12,Kaic Miguel da Silva Ferreira,Cinthya,2
+ci,ext_fekaic,2025-12-13,Kaic Miguel da Silva Ferreira,Cinthya,12
+ci,ext_fekaic,2025-12-15,Kaic Miguel da Silva Ferreira,Cinthya,6
+ci,ext_fekaic,2025-12-16,Kaic Miguel da Silva Ferreira,Cinthya,1
+ci,ext_games,2025-12-09,GABRIEL DE SOUZA MESSIAS ,Chayene,1
+ci,ext_gianmend,2025-12-08,Giana Gisely de Sousa Mendes,Nycolle,1
+ci,ext_gianmend,2025-12-09,Giana Gisely de Sousa Mendes,Nycolle,3
+ci,ext_gianmend,2025-12-12,Giana Gisely de Sousa Mendes,Nycolle,3
+ci,ext_giog,2025-12-08,Giovanna Soares Araújo Gonçalves,Klaus,3
+ci,ext_giog,2025-12-11,Giovanna Soares Araújo Gonçalves,Klaus,2
+ci,ext_giog,2025-12-12,Giovanna Soares Araújo Gonçalves,Klaus,1
+ci,ext_giog,2025-12-13,Giovanna Soares Araújo Gonçalves,Klaus,2
+ci,ext_giog,2025-12-15,Giovanna Soares Araújo Gonçalves,Klaus,2
+ci,ext_giso,2025-12-08,Geovani Lucio Soares,Cinthya,2
+ci,ext_giso,2025-12-09,Geovani Lucio Soares,Cinthya,1
+ci,ext_giso,2025-12-11,Geovani Lucio Soares,Cinthya,4
+ci,ext_giso,2025-12-12,Geovani Lucio Soares,Cinthya,1
+ci,ext_giso,2025-12-13,Geovani Lucio Soares,Cinthya,2
+ci,ext_giso,2025-12-15,Geovani Lucio Soares,Cinthya,3
+ci,ext_grazielg,2025-12-08,Maria Graziella Oliveira Gomes,Nycolle,12
+ci,ext_grazielg,2025-12-09,Maria Graziella Oliveira Gomes,Nycolle,7
+ci,ext_grazielg,2025-12-10,Maria Graziella Oliveira Gomes,Nycolle,6
+ci,ext_grazielg,2025-12-11,Maria Graziella Oliveira Gomes,Nycolle,8
+ci,ext_grazielg,2025-12-12,Maria Graziella Oliveira Gomes,Nycolle,12
+ci,ext_grazielg,2025-12-15,Maria Graziella Oliveira Gomes,Nycolle,5
+ci,ext_grazielg,2025-12-16,Maria Graziella Oliveira Gomes,Nycolle,5
+ci,ext_guilhec,2025-12-10,Guilherme Daniel Garcia da Costa,Nycolle,1
+ci,ext_guilhec,2025-12-11,Guilherme Daniel Garcia da Costa,Nycolle,1
+ci,ext_guilhec,2025-12-12,Guilherme Daniel Garcia da Costa,Nycolle,1
+ci,ext_hubotelh,2025-12-08,Hugo Almeida Botelho,Chayene,3
+ci,ext_hubotelh,2025-12-09,Hugo Almeida Botelho,Chayene,3
+ci,ext_hubotelh,2025-12-11,Hugo Almeida Botelho,Chayene,3
+ci,ext_hubotelh,2025-12-12,Hugo Almeida Botelho,Chayene,5
+ci,ext_hubotelh,2025-12-13,Hugo Almeida Botelho,Chayene,2
+ci,ext_hubotelh,2025-12-16,Hugo Almeida Botelho,Chayene,1
+ci,ext_igso,2025-12-08,Igor de Araujo Sousa,Nycolle,5
+ci,ext_igso,2025-12-09,Igor de Araujo Sousa,Nycolle,4
+ci,ext_igso,2025-12-10,Igor de Araujo Sousa,Nycolle,2
+ci,ext_igso,2025-12-11,Igor de Araujo Sousa,Nycolle,9
+ci,ext_igso,2025-12-12,Igor de Araujo Sousa,Nycolle,3
+ci,ext_igso,2025-12-15,Igor de Araujo Sousa,Nycolle,5
+ci,ext_igso,2025-12-17,Igor de Araujo Sousa,Nycolle,2
+ci,ext_incardoz,2025-12-08,Ingrid Siqueira Cardozo,Nycolle,13
+ci,ext_incardoz,2025-12-09,Ingrid Siqueira Cardozo,Nycolle,4
+ci,ext_incardoz,2025-12-10,Ingrid Siqueira Cardozo,Nycolle,7
+ci,ext_incardoz,2025-12-11,Ingrid Siqueira Cardozo,Nycolle,3
+ci,ext_incardoz,2025-12-12,Ingrid Siqueira Cardozo,Nycolle,2
+ci,ext_incardoz,2025-12-15,Ingrid Siqueira Cardozo,Nycolle,11
+ci,ext_incardoz,2025-12-16,Ingrid Siqueira Cardozo,Nycolle,1
+ci,ext_ingsa,2025-12-08,INGRIDY LIRA DOS SANTOS,Cinthya,1
+ci,ext_ingsa,2025-12-09,INGRIDY LIRA DOS SANTOS,Cinthya,2
+ci,ext_ingsa,2025-12-11,INGRIDY LIRA DOS SANTOS,Cinthya,2
+ci,ext_issanto,2025-12-08,Isabela Menezes dos Santos,Nycolle,9
+ci,ext_issanto,2025-12-09,Isabela Menezes dos Santos,Nycolle,10
+ci,ext_issanto,2025-12-10,Isabela Menezes dos Santos,Nycolle,7
+ci,ext_issanto,2025-12-11,Isabela Menezes dos Santos,Nycolle,7
+ci,ext_issanto,2025-12-12,Isabela Menezes dos Santos,Nycolle,7
+ci,ext_issanto,2025-12-13,Isabela Menezes dos Santos,Nycolle,9
+ci,ext_issanto,2025-12-15,Isabela Menezes dos Santos,Nycolle,10
+ci,ext_issanto,2025-12-16,Isabela Menezes dos Santos,Nycolle,4
+ci,ext_janaguia,2025-12-08,Janaína da Silva Aguiar,Klaus,7
+ci,ext_janaguia,2025-12-09,Janaína da Silva Aguiar,Klaus,12
+ci,ext_janaguia,2025-12-10,Janaína da Silva Aguiar,Klaus,7
+ci,ext_janaguia,2025-12-11,Janaína da Silva Aguiar,Klaus,9
+ci,ext_janaguia,2025-12-12,Janaína da Silva Aguiar,Klaus,6
+ci,ext_janaguia,2025-12-13,Janaína da Silva Aguiar,Klaus,2
+ci,ext_janaguia,2025-12-15,Janaína da Silva Aguiar,Klaus,6
+ci,ext_janaguia,2025-12-16,Janaína da Silva Aguiar,Klaus,4
+ci,ext_jaqveras,2025-12-08,JAQUELINE GONÇALVES VERAS,Adriana,9
+ci,ext_jaqveras,2025-12-15,JAQUELINE GONÇALVES VERAS,Adriana,7
+ci,ext_jaqveras,2025-12-16,JAQUELINE GONÇALVES VERAS,Adriana,9
+ci,ext_jhenifso,2025-12-08,Jheniffer Alves de Sousa,Cinthya,6
+ci,ext_jhenifso,2025-12-09,Jheniffer Alves de Sousa,Cinthya,6
+ci,ext_jhenifso,2025-12-10,Jheniffer Alves de Sousa,Cinthya,14
+ci,ext_jhenifso,2025-12-15,Jheniffer Alves de Sousa,Cinthya,11
+ci,ext_jhenifso,2025-12-16,Jheniffer Alves de Sousa,Cinthya,3
+ci,ext_jhenifso,2025-12-17,Jheniffer Alves de Sousa,Cinthya,1
+ci,ext_joafe,2025-12-08,João Paulo Rodrigues Fernandes,Nycolle,6
+ci,ext_joigoula,2025-12-08,Joice Costa Goulart,Cinthya,4
+ci,ext_joigoula,2025-12-09,Joice Costa Goulart,Cinthya,6
+ci,ext_joigoula,2025-12-10,Joice Costa Goulart,Cinthya,11
+ci,ext_joigoula,2025-12-11,Joice Costa Goulart,Cinthya,10
+ci,ext_joigoula,2025-12-12,Joice Costa Goulart,Cinthya,2
+ci,ext_joigoula,2025-12-15,Joice Costa Goulart,Cinthya,7
+ci,ext_joigoula,2025-12-16,Joice Costa Goulart,Cinthya,5
+ci,ext_joigoula,2025-12-17,Joice Costa Goulart,Cinthya,2
+ci,ext_josiaand,2025-12-08,Josiane de Andrade,Cinthya,32
+ci,ext_josiaand,2025-12-09,Josiane de Andrade,Cinthya,4
+ci,ext_josiaand,2025-12-10,Josiane de Andrade,Cinthya,13
+ci,ext_josiaand,2025-12-11,Josiane de Andrade,Cinthya,6
+ci,ext_josiaand,2025-12-12,Josiane de Andrade,Cinthya,12
+ci,ext_josiaand,2025-12-13,Josiane de Andrade,Cinthya,18
+ci,ext_josiaand,2025-12-15,Josiane de Andrade,Cinthya,11
+ci,ext_josiaand,2025-12-16,Josiane de Andrade,Cinthya,8
+ci,ext_juaqueir,2025-12-10,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,1
+ci,ext_juaqueir,2025-12-15,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,1
+ci,ext_julgraca,2025-12-08,Julia Oliveira da Graça,Adriana,5
+ci,ext_julgraca,2025-12-09,Julia Oliveira da Graça,Adriana,6
+ci,ext_julgraca,2025-12-10,Julia Oliveira da Graça,Adriana,4
+ci,ext_julgraca,2025-12-11,Julia Oliveira da Graça,Adriana,2
+ci,ext_julgraca,2025-12-12,Julia Oliveira da Graça,Adriana,3
+ci,ext_julgraca,2025-12-13,Julia Oliveira da Graça,Adriana,3
+ci,ext_julgraca,2025-12-15,Julia Oliveira da Graça,Adriana,1
+ci,ext_julgraca,2025-12-16,Julia Oliveira da Graça,Adriana,6
+ci,ext_julgraca,2025-12-17,Julia Oliveira da Graça,Adriana,5
+ci,ext_jullyssa,2025-12-08,Jhully Ramos dos Santos,Chayene,1
+ci,ext_jullyssa,2025-12-09,Jhully Ramos dos Santos,Chayene,6
+ci,ext_jullyssa,2025-12-10,Jhully Ramos dos Santos,Chayene,1
+ci,ext_jullyssa,2025-12-11,Jhully Ramos dos Santos,Chayene,3
+ci,ext_jullyssa,2025-12-12,Jhully Ramos dos Santos,Chayene,2
+ci,ext_jullyssa,2025-12-15,Jhully Ramos dos Santos,Chayene,1
+ci,ext_karicsil,2025-12-08,Karoline Rodrigues da Silva,Cinthya,4
+ci,ext_karicsil,2025-12-09,Karoline Rodrigues da Silva,Cinthya,12
+ci,ext_karicsil,2025-12-10,Karoline Rodrigues da Silva,Cinthya,1
+ci,ext_karicsil,2025-12-13,Karoline Rodrigues da Silva,Cinthya,10
+ci,ext_karicsil,2025-12-15,Karoline Rodrigues da Silva,Cinthya,4
+ci,ext_kasmarqu,2025-12-10,Kassia Nathalia Marques De Matos,Cinthya,1
+ci,ext_kasmarqu,2025-12-11,Kassia Nathalia Marques De Matos,Cinthya,3
+ci,ext_kasmarqu,2025-12-12,Kassia Nathalia Marques De Matos,Cinthya,1
+ci,ext_kauso,2025-12-08,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,2
+ci,ext_kauso,2025-12-10,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,4
+ci,ext_kauso,2025-12-11,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,4
+ci,ext_kaymateu,2025-12-09,Kayro Mateus Mendes Ribeiro,Adriana,4
+ci,ext_kaymateu,2025-12-10,Kayro Mateus Mendes Ribeiro,Adriana,3
+ci,ext_kaymateu,2025-12-12,Kayro Mateus Mendes Ribeiro,Adriana,1
+ci,ext_kaymateu,2025-12-16,Kayro Mateus Mendes Ribeiro,Adriana,4
+ci,ext_kevebarb,2025-12-08,Keven Samuel Sousa Barbosa,Cinthya,5
+ci,ext_kevebarb,2025-12-09,Keven Samuel Sousa Barbosa,Cinthya,1
+ci,ext_kevebarb,2025-12-10,Keven Samuel Sousa Barbosa,Cinthya,8
+ci,ext_kevebarb,2025-12-11,Keven Samuel Sousa Barbosa,Cinthya,6
+ci,ext_kevebarb,2025-12-12,Keven Samuel Sousa Barbosa,Cinthya,4
+ci,ext_kevebarb,2025-12-15,Keven Samuel Sousa Barbosa,Cinthya,12
+ci,ext_kevebarb,2025-12-16,Keven Samuel Sousa Barbosa,Cinthya,3
+ci,ext_kevebarb,2025-12-17,Keven Samuel Sousa Barbosa,Cinthya,1
+ci,ext_lauramac,2025-12-08,Laura Vicente Maciel,Klaus,6
+ci,ext_lauramac,2025-12-09,Laura Vicente Maciel,Klaus,8
+ci,ext_lauramac,2025-12-10,Laura Vicente Maciel,Klaus,8
+ci,ext_lauramac,2025-12-12,Laura Vicente Maciel,Klaus,2
+ci,ext_lauramac,2025-12-13,Laura Vicente Maciel,Klaus,6
+ci,ext_lauramac,2025-12-15,Laura Vicente Maciel,Klaus,6
+ci,ext_lauramac,2025-12-16,Laura Vicente Maciel,Klaus,2
+ci,ext_lauramac,2025-12-17,Laura Vicente Maciel,Klaus,4
+ci,ext_layancar,2025-12-16,Layane Ribeiro Carvalho,Chayene,1
+ci,ext_leosia,2025-12-08,LEONARDO ALVES DA SILVA,Chayene,12
+ci,ext_leosia,2025-12-09,LEONARDO ALVES DA SILVA,Chayene,15
+ci,ext_leosia,2025-12-10,LEONARDO ALVES DA SILVA,Chayene,15
+ci,ext_leosia,2025-12-11,LEONARDO ALVES DA SILVA,Chayene,12
+ci,ext_leosia,2025-12-12,LEONARDO ALVES DA SILVA,Chayene,8
+ci,ext_leosia,2025-12-13,LEONARDO ALVES DA SILVA,Chayene,6
+ci,ext_leosia,2025-12-15,LEONARDO ALVES DA SILVA,Chayene,9
+ci,ext_leosia,2025-12-16,LEONARDO ALVES DA SILVA,Chayene,8
+ci,ext_lethonor,2025-12-16,LETICIA SIMAS RIBEIRO HONORIO,Chayene,1
+ci,ext_letico,2025-12-08,Leticia Mirella Carvalho de Oliveira,Klaus,14
+ci,ext_letico,2025-12-09,Leticia Mirella Carvalho de Oliveira,Klaus,5
+ci,ext_letico,2025-12-11,Leticia Mirella Carvalho de Oliveira,Klaus,3
+ci,ext_letico,2025-12-12,Leticia Mirella Carvalho de Oliveira,Klaus,5
+ci,ext_letico,2025-12-13,Leticia Mirella Carvalho de Oliveira,Klaus,11
+ci,ext_letico,2025-12-15,Leticia Mirella Carvalho de Oliveira,Klaus,3
+ci,ext_letico,2025-12-16,Leticia Mirella Carvalho de Oliveira,Klaus,3
+ci,ext_letico,2025-12-17,Leticia Mirella Carvalho de Oliveira,Klaus,1
+ci,ext_lilaisa,2025-12-08,Laisa Viana Lima,Klaus,6
+ci,ext_lilaisa,2025-12-09,Laisa Viana Lima,Klaus,3
+ci,ext_lilaisa,2025-12-10,Laisa Viana Lima,Klaus,4
+ci,ext_lilaisa,2025-12-11,Laisa Viana Lima,Klaus,8
+ci,ext_lilaisa,2025-12-12,Laisa Viana Lima,Klaus,11
+ci,ext_lilaisa,2025-12-13,Laisa Viana Lima,Klaus,5
+ci,ext_lilaisa,2025-12-15,Laisa Viana Lima,Klaus,9
+ci,ext_lilaisa,2025-12-16,Laisa Viana Lima,Klaus,4
+ci,ext_lofreire,2025-12-08,Lorenne Araujo Freire,Nycolle,5
+ci,ext_lofreire,2025-12-09,Lorenne Araujo Freire,Nycolle,2
+ci,ext_lofreire,2025-12-10,Lorenne Araujo Freire,Nycolle,2
+ci,ext_lofreire,2025-12-11,Lorenne Araujo Freire,Nycolle,3
+ci,ext_lofreire,2025-12-12,Lorenne Araujo Freire,Nycolle,6
+ci,ext_lofreire,2025-12-15,Lorenne Araujo Freire,Nycolle,9
+ci,ext_luavaran,2025-12-08,Luana de Oliveira Varanda,Nycolle,2
+ci,ext_luavaran,2025-12-09,Luana de Oliveira Varanda,Nycolle,6
+ci,ext_luavaran,2025-12-10,Luana de Oliveira Varanda,Nycolle,8
+ci,ext_luavaran,2025-12-11,Luana de Oliveira Varanda,Nycolle,8
+ci,ext_luavaran,2025-12-12,Luana de Oliveira Varanda,Nycolle,1
+ci,ext_luavaran,2025-12-16,Luana de Oliveira Varanda,Nycolle,4
+ci,ext_lucmat,2025-12-15,Lucas Oliveira Matos,Adriana,1
+ci,ext_luizn,2025-12-08,Luiz Eduardo de Souza Nascimento,Klaus,7
+ci,ext_luizn,2025-12-09,Luiz Eduardo de Souza Nascimento,Klaus,10
+ci,ext_luizn,2025-12-10,Luiz Eduardo de Souza Nascimento,Klaus,8
+ci,ext_luizn,2025-12-11,Luiz Eduardo de Souza Nascimento,Klaus,3
+ci,ext_luizn,2025-12-12,Luiz Eduardo de Souza Nascimento,Klaus,8
+ci,ext_luizn,2025-12-13,Luiz Eduardo de Souza Nascimento,Klaus,11
+ci,ext_luizn,2025-12-15,Luiz Eduardo de Souza Nascimento,Klaus,6
+ci,ext_luizn,2025-12-16,Luiz Eduardo de Souza Nascimento,Klaus,8
+ci,ext_malodani,2025-12-08,Daniel Martins Lopes,Klaus,3
+ci,ext_malodani,2025-12-09,Daniel Martins Lopes,Klaus,2
+ci,ext_malodani,2025-12-11,Daniel Martins Lopes,Klaus,1
+ci,ext_malodani,2025-12-12,Daniel Martins Lopes,Klaus,2
+ci,ext_malodani,2025-12-13,Daniel Martins Lopes,Klaus,2
+ci,ext_maranna,2025-12-08,Anna Carolina Dantas Martins,Cinthya,5
+ci,ext_maranna,2025-12-09,Anna Carolina Dantas Martins,Cinthya,5
+ci,ext_maranna,2025-12-10,Anna Carolina Dantas Martins,Cinthya,7
+ci,ext_maranna,2025-12-11,Anna Carolina Dantas Martins,Cinthya,6
+ci,ext_maranna,2025-12-12,Anna Carolina Dantas Martins,Cinthya,1
+ci,ext_maranna,2025-12-13,Anna Carolina Dantas Martins,Cinthya,9
+ci,ext_maranna,2025-12-17,Anna Carolina Dantas Martins,Cinthya,1
+ci,ext_marcuama,2025-12-08,Marcus Hyan de Jesus Amado,Klaus,11
+ci,ext_marcuama,2025-12-09,Marcus Hyan de Jesus Amado,Klaus,7
+ci,ext_marcuama,2025-12-10,Marcus Hyan de Jesus Amado,Klaus,10
+ci,ext_marcuama,2025-12-12,Marcus Hyan de Jesus Amado,Klaus,6
+ci,ext_marcuama,2025-12-13,Marcus Hyan de Jesus Amado,Klaus,8
+ci,ext_marcuama,2025-12-15,Marcus Hyan de Jesus Amado,Klaus,7
+ci,ext_marcuama,2025-12-16,Marcus Hyan de Jesus Amado,Klaus,1
+ci,ext_maridi,2025-12-08,Maria Eduarda Santos Dias,Nycolle,6
+ci,ext_maridi,2025-12-09,Maria Eduarda Santos Dias,Nycolle,7
+ci,ext_maridi,2025-12-10,Maria Eduarda Santos Dias,Nycolle,9
+ci,ext_maridi,2025-12-11,Maria Eduarda Santos Dias,Nycolle,5
+ci,ext_maridi,2025-12-12,Maria Eduarda Santos Dias,Nycolle,4
+ci,ext_maridi,2025-12-13,Maria Eduarda Santos Dias,Nycolle,9
+ci,ext_maridi,2025-12-15,Maria Eduarda Santos Dias,Nycolle,11
+ci,ext_maridi,2025-12-16,Maria Eduarda Santos Dias,Nycolle,1
+ci,ext_marifr,2025-12-08,Maria Eduarda dos Santos Freitas,Nycolle,8
+ci,ext_marifr,2025-12-09,Maria Eduarda dos Santos Freitas,Nycolle,8
+ci,ext_marifr,2025-12-10,Maria Eduarda dos Santos Freitas,Nycolle,7
+ci,ext_marifr,2025-12-11,Maria Eduarda dos Santos Freitas,Nycolle,4
+ci,ext_marifr,2025-12-12,Maria Eduarda dos Santos Freitas,Nycolle,5
+ci,ext_marifr,2025-12-15,Maria Eduarda dos Santos Freitas,Nycolle,2
+ci,ext_marifr,2025-12-16,Maria Eduarda dos Santos Freitas,Nycolle,3
+ci,ext_marisnaa,2025-12-08,Maria Isabela Pereira Santana,Nycolle,3
+ci,ext_marisnaa,2025-12-09,Maria Isabela Pereira Santana,Nycolle,9
+ci,ext_marisnaa,2025-12-12,Maria Isabela Pereira Santana,Nycolle,6
+ci,ext_marisnaa,2025-12-16,Maria Isabela Pereira Santana,Nycolle,1
+ci,ext_matosfra,2025-12-08,Francisco Leonardo Vieira Matos,Adriana,2
+ci,ext_matosfra,2025-12-10,Francisco Leonardo Vieira Matos,Adriana,2
+ci,ext_matosfra,2025-12-11,Francisco Leonardo Vieira Matos,Adriana,1
+ci,ext_matosfra,2025-12-12,Francisco Leonardo Vieira Matos,Adriana,1
+ci,ext_melqalve,2025-12-08,Melquiana Alves De Deus Lisboa,Adriana,2
+ci,ext_melqalve,2025-12-09,Melquiana Alves De Deus Lisboa,Adriana,5
+ci,ext_melqalve,2025-12-10,Melquiana Alves De Deus Lisboa,Adriana,3
+ci,ext_melqalve,2025-12-12,Melquiana Alves De Deus Lisboa,Adriana,2
+ci,ext_melqalve,2025-12-15,Melquiana Alves De Deus Lisboa,Adriana,2
+ci,ext_melqalve,2025-12-16,Melquiana Alves De Deus Lisboa,Adriana,2
+ci,ext_melqalve,2025-12-17,Melquiana Alves De Deus Lisboa,Adriana,4
+ci,ext_miguearc,2025-12-09,Miguel Arcanjo Pereira Da Silva,Nycolle,6
+ci,ext_miguearc,2025-12-10,Miguel Arcanjo Pereira Da Silva,Nycolle,1
+ci,ext_miguearc,2025-12-11,Miguel Arcanjo Pereira Da Silva,Nycolle,1
+ci,ext_miguearc,2025-12-12,Miguel Arcanjo Pereira Da Silva,Nycolle,1
+ci,ext_miguearc,2025-12-15,Miguel Arcanjo Pereira Da Silva,Nycolle,2
+ci,ext_miguearc,2025-12-16,Miguel Arcanjo Pereira Da Silva,Nycolle,1
+ci,ext_miguearc,2025-12-17,Miguel Arcanjo Pereira Da Silva,Nycolle,3
+ci,ext_moa,2025-12-08,Ana Julia Oliveira de Morais,Klaus,2
+ci,ext_moa,2025-12-09,Ana Julia Oliveira de Morais,Klaus,6
+ci,ext_moa,2025-12-10,Ana Julia Oliveira de Morais,Klaus,5
+ci,ext_moa,2025-12-11,Ana Julia Oliveira de Morais,Klaus,3
+ci,ext_moa,2025-12-12,Ana Julia Oliveira de Morais,Klaus,3
+ci,ext_moa,2025-12-15,Ana Julia Oliveira de Morais,Klaus,8
+ci,ext_moa,2025-12-17,Ana Julia Oliveira de Morais,Klaus,1
+ci,ext_mroso,2025-12-08,Marco Antonio Gomes de Souza,Chayene,6
+ci,ext_mroso,2025-12-09,Marco Antonio Gomes de Souza,Chayene,10
+ci,ext_mroso,2025-12-10,Marco Antonio Gomes de Souza,Chayene,11
+ci,ext_mroso,2025-12-11,Marco Antonio Gomes de Souza,Chayene,18
+ci,ext_mroso,2025-12-12,Marco Antonio Gomes de Souza,Chayene,16
+ci,ext_mroso,2025-12-15,Marco Antonio Gomes de Souza,Chayene,19
+ci,ext_mycbezer,2025-12-09,Myckaelly Eduarda da Silva Bezerra,Nycolle,7
+ci,ext_mycbezer,2025-12-10,Myckaelly Eduarda da Silva Bezerra,Nycolle,6
+ci,ext_mycbezer,2025-12-11,Myckaelly Eduarda da Silva Bezerra,Nycolle,3
+ci,ext_mycbezer,2025-12-12,Myckaelly Eduarda da Silva Bezerra,Nycolle,1
+ci,ext_nevitor,2025-12-08,Vitor Gabriel Batista Neves,Adriana,11
+ci,ext_nevitor,2025-12-09,Vitor Gabriel Batista Neves,Adriana,2
+ci,ext_nevitor,2025-12-10,Vitor Gabriel Batista Neves,Adriana,3
+ci,ext_nevitor,2025-12-11,Vitor Gabriel Batista Neves,Adriana,1
+ci,ext_nevitor,2025-12-12,Vitor Gabriel Batista Neves,Adriana,3
+ci,ext_nimeira,2025-12-08,Nickolas Mendes Meira,Klaus,6
+ci,ext_nimeira,2025-12-10,Nickolas Mendes Meira,Klaus,1
+ci,ext_nimeira,2025-12-12,Nickolas Mendes Meira,Klaus,6
+ci,ext_nimeira,2025-12-13,Nickolas Mendes Meira,Klaus,1
+ci,ext_nimeira,2025-12-15,Nickolas Mendes Meira,Klaus,1
+ci,ext_nimeira,2025-12-16,Nickolas Mendes Meira,Klaus,1
+ci,ext_niro,2025-12-13,Nicolas Rodrigues Dos Santos ,Adriana,2
+ci,ext_niro,2025-12-15,Nicolas Rodrigues Dos Santos ,Adriana,2
+ci,ext_niro,2025-12-16,Nicolas Rodrigues Dos Santos ,Adriana,3
+ci,ext_niro,2025-12-17,Nicolas Rodrigues Dos Santos ,Adriana,1
+ci,ext_nubiansi,2025-12-08,Nubiane Pereira da Silva,Nycolle,13
+ci,ext_nubiansi,2025-12-09,Nubiane Pereira da Silva,Nycolle,6
+ci,ext_nubiansi,2025-12-10,Nubiane Pereira da Silva,Nycolle,7
+ci,ext_nubiansi,2025-12-11,Nubiane Pereira da Silva,Nycolle,3
+ci,ext_nubiansi,2025-12-12,Nubiane Pereira da Silva,Nycolle,1
+ci,ext_nubiansi,2025-12-13,Nubiane Pereira da Silva,Nycolle,3
+ci,ext_nubiansi,2025-12-15,Nubiane Pereira da Silva,Nycolle,8
+ci,ext_nubiansi,2025-12-16,Nubiane Pereira da Silva,Nycolle,4
+ci,ext_oliveray,2025-12-08,Rayssa Falcao de Macedo,Cinthya,6
+ci,ext_pabgama,2025-12-09,Pablo Henrique Torres Gama,Klaus,2
+ci,ext_pabgama,2025-12-15,Pablo Henrique Torres Gama,Klaus,4
+ci,ext_pabgama,2025-12-17,Pablo Henrique Torres Gama,Klaus,1
+ci,ext_paulassu,2025-12-09,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,2
+ci,ext_paulassu,2025-12-10,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,1
+ci,ext_paulassu,2025-12-11,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,2
+ci,ext_paulassu,2025-12-12,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,2
+ci,ext_paulassu,2025-12-15,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,2
+ci,ext_pedro,2025-12-08,Pedro Henrique Silva de Oliveira,Klaus,1
+ci,ext_pedro,2025-12-10,Pedro Henrique Silva de Oliveira,Klaus,6
+ci,ext_pedro,2025-12-12,Pedro Henrique Silva de Oliveira,Klaus,5
+ci,ext_pedro,2025-12-13,Pedro Henrique Silva de Oliveira,Klaus,2
+ci,ext_pedro,2025-12-16,Pedro Henrique Silva de Oliveira,Klaus,2
+ci,ext_pedro,2025-12-17,Pedro Henrique Silva de Oliveira,Klaus,1
+ci,ext_peresuel,2025-12-08,Suelen Polliana Santos Pereira,Klaus,8
+ci,ext_peresuel,2025-12-09,Suelen Polliana Santos Pereira,Klaus,7
+ci,ext_peresuel,2025-12-10,Suelen Polliana Santos Pereira,Klaus,12
+ci,ext_peresuel,2025-12-11,Suelen Polliana Santos Pereira,Klaus,5
+ci,ext_peresuel,2025-12-12,Suelen Polliana Santos Pereira,Klaus,9
+ci,ext_peresuel,2025-12-13,Suelen Polliana Santos Pereira,Klaus,2
+ci,ext_peresuel,2025-12-15,Suelen Polliana Santos Pereira,Klaus,4
+ci,ext_peresuel,2025-12-17,Suelen Polliana Santos Pereira,Klaus,5
+ci,ext_qua,2025-12-08,Ana Carolina Batista de Queiroz,Adriana,16
+ci,ext_qua,2025-12-09,Ana Carolina Batista de Queiroz,Adriana,7
+ci,ext_qua,2025-12-10,Ana Carolina Batista de Queiroz,Adriana,2
+ci,ext_qua,2025-12-11,Ana Carolina Batista de Queiroz,Adriana,1
+ci,ext_qua,2025-12-12,Ana Carolina Batista de Queiroz,Adriana,7
+ci,ext_qua,2025-12-13,Ana Carolina Batista de Queiroz,Adriana,1
+ci,ext_qua,2025-12-15,Ana Carolina Batista de Queiroz,Adriana,2
+ci,ext_qua,2025-12-16,Ana Carolina Batista de Queiroz,Adriana,8
+ci,ext_raitavar,2025-12-09,Raissa Regina da Silva Tavares,Adriana,2
+ci,ext_raitavar,2025-12-10,Raissa Regina da Silva Tavares,Adriana,9
+ci,ext_raitavar,2025-12-11,Raissa Regina da Silva Tavares,Adriana,3
+ci,ext_raitavar,2025-12-12,Raissa Regina da Silva Tavares,Adriana,7
+ci,ext_raitavar,2025-12-13,Raissa Regina da Silva Tavares,Adriana,4
+ci,ext_raitavar,2025-12-17,Raissa Regina da Silva Tavares,Adriana,1
+ci,ext_raqusil,2025-12-08,Raquel Meneses Fernandes da Silva,Nycolle,6
+ci,ext_raqusil,2025-12-09,Raquel Meneses Fernandes da Silva,Nycolle,10
+ci,ext_raqusil,2025-12-10,Raquel Meneses Fernandes da Silva,Nycolle,5
+ci,ext_raqusil,2025-12-12,Raquel Meneses Fernandes da Silva,Nycolle,10
+ci,ext_raqusil,2025-12-13,Raquel Meneses Fernandes da Silva,Nycolle,10
+ci,ext_raqusil,2025-12-15,Raquel Meneses Fernandes da Silva,Nycolle,7
+ci,ext_raqusil,2025-12-16,Raquel Meneses Fernandes da Silva,Nycolle,3
+ci,ext_raqusil,2025-12-17,Raquel Meneses Fernandes da Silva,Nycolle,1
+ci,ext_riasilv,2025-12-09,Maria Clara Pereira da Silva,Klaus,4
+ci,ext_riasilv,2025-12-10,Maria Clara Pereira da Silva,Klaus,7
+ci,ext_riasilv,2025-12-11,Maria Clara Pereira da Silva,Klaus,3
+ci,ext_riasilv,2025-12-12,Maria Clara Pereira da Silva,Klaus,2
+ci,ext_riasilv,2025-12-13,Maria Clara Pereira da Silva,Klaus,1
+ci,ext_riasilv,2025-12-15,Maria Clara Pereira da Silva,Klaus,5
+ci,ext_riasilv,2025-12-16,Maria Clara Pereira da Silva,Klaus,2
+ci,ext_rosoluan,2025-12-08,Luan Rodrigues De Sousa,Nycolle,9
+ci,ext_rosoluan,2025-12-09,Luan Rodrigues De Sousa,Nycolle,14
+ci,ext_rosoluan,2025-12-10,Luan Rodrigues De Sousa,Nycolle,7
+ci,ext_rosoluan,2025-12-11,Luan Rodrigues De Sousa,Nycolle,9
+ci,ext_rosoluan,2025-12-12,Luan Rodrigues De Sousa,Nycolle,5
+ci,ext_rosoluan,2025-12-15,Luan Rodrigues De Sousa,Nycolle,7
+ci,ext_rosoluan,2025-12-16,Luan Rodrigues De Sousa,Nycolle,4
+ci,ext_sanludmi,2025-12-08,Ludmilla Santos Silva,Chayene,1
+ci,ext_sanludmi,2025-12-09,Ludmilla Santos Silva,Chayene,3
+ci,ext_sanludmi,2025-12-13,Ludmilla Santos Silva,Chayene,4
+ci,ext_sanludmi,2025-12-15,Ludmilla Santos Silva,Chayene,3
+ci,ext_sanludmi,2025-12-16,Ludmilla Santos Silva,Chayene,4
+ci,ext_santdi,2025-12-08,Diego Victor Carneiro de Santana,Cinthya,1
+ci,ext_santdi,2025-12-09,Diego Victor Carneiro de Santana,Cinthya,1
+ci,ext_santdi,2025-12-11,Diego Victor Carneiro de Santana,Cinthya,2
+ci,ext_santdi,2025-12-12,Diego Victor Carneiro de Santana,Cinthya,1
+ci,ext_santdi,2025-12-15,Diego Victor Carneiro de Santana,Cinthya,1
+ci,ext_santle,2025-12-08,Leandro Brito Pereira dos Santos,Klaus,10
+ci,ext_santle,2025-12-09,Leandro Brito Pereira dos Santos,Klaus,3
+ci,ext_santle,2025-12-10,Leandro Brito Pereira dos Santos,Klaus,3
+ci,ext_santle,2025-12-11,Leandro Brito Pereira dos Santos,Klaus,9
+ci,ext_santle,2025-12-12,Leandro Brito Pereira dos Santos,Klaus,11
+ci,ext_santle,2025-12-13,Leandro Brito Pereira dos Santos,Klaus,10
+ci,ext_santle,2025-12-15,Leandro Brito Pereira dos Santos,Klaus,7
+ci,ext_santle,2025-12-16,Leandro Brito Pereira dos Santos,Klaus,3
+ci,ext_sarao,2025-12-08,Sarah Cristina Costa de Oliveira,Klaus,3
+ci,ext_sarao,2025-12-09,Sarah Cristina Costa de Oliveira,Klaus,3
+ci,ext_sarao,2025-12-10,Sarah Cristina Costa de Oliveira,Klaus,1
+ci,ext_sarao,2025-12-12,Sarah Cristina Costa de Oliveira,Klaus,2
+ci,ext_sidavyd,2025-12-09,Davyd Lukas da Conceição Silva,Nycolle,1
+ci,ext_sidavyd,2025-12-11,Davyd Lukas da Conceição Silva,Nycolle,2
+ci,ext_sidavyd,2025-12-12,Davyd Lukas da Conceição Silva,Nycolle,2
+ci,ext_sidavyd,2025-12-15,Davyd Lukas da Conceição Silva,Nycolle,5
+ci,ext_sidavyd,2025-12-16,Davyd Lukas da Conceição Silva,Nycolle,1
+ci,ext_silelien,2025-12-08,Eliene Souza da Silva,Adriana,16
+ci,ext_silelien,2025-12-09,Eliene Souza da Silva,Adriana,16
+ci,ext_silelien,2025-12-10,Eliene Souza da Silva,Adriana,5
+ci,ext_silelien,2025-12-17,Eliene Souza da Silva,Adriana,4
+ci,ext_silsilv,2025-12-08,Maria Eduarda Campos da Silva,Klaus,3
+ci,ext_silsilv,2025-12-09,Maria Eduarda Campos da Silva,Klaus,7
+ci,ext_silsilv,2025-12-10,Maria Eduarda Campos da Silva,Klaus,3
+ci,ext_silsilv,2025-12-11,Maria Eduarda Campos da Silva,Klaus,10
+ci,ext_silsilv,2025-12-12,Maria Eduarda Campos da Silva,Klaus,7
+ci,ext_silsilv,2025-12-13,Maria Eduarda Campos da Silva,Klaus,3
+ci,ext_silsilv,2025-12-15,Maria Eduarda Campos da Silva,Klaus,6
+ci,ext_silsilv,2025-12-16,Maria Eduarda Campos da Silva,Klaus,9
+ci,ext_silvizab,2025-12-08,Izabella Pereira Da Silva,Cinthya,7
+ci,ext_silvizab,2025-12-09,Izabella Pereira Da Silva,Cinthya,10
+ci,ext_silvizab,2025-12-10,Izabella Pereira Da Silva,Cinthya,11
+ci,ext_silvizab,2025-12-11,Izabella Pereira Da Silva,Cinthya,4
+ci,ext_silvizab,2025-12-16,Izabella Pereira Da Silva,Cinthya,2
+ci,ext_soas,2025-12-08,Bruna Dias Soares,Adriana,3
+ci,ext_soas,2025-12-09,Bruna Dias Soares,Adriana,1
+ci,ext_soas,2025-12-10,Bruna Dias Soares,Adriana,5
+ci,ext_soas,2025-12-12,Bruna Dias Soares,Adriana,2
+ci,ext_soas,2025-12-13,Bruna Dias Soares,Adriana,1
+ci,ext_soas,2025-12-15,Bruna Dias Soares,Adriana,1
+ci,ext_soas,2025-12-17,Bruna Dias Soares,Adriana,1
+ci,ext_sothalyt,2025-12-08,Thalyta Gabriela Fernandes de Souza,Chayene,1
+ci,ext_sothalyt,2025-12-09,Thalyta Gabriela Fernandes de Souza,Chayene,7
+ci,ext_sothalyt,2025-12-10,Thalyta Gabriela Fernandes de Souza,Chayene,6
+ci,ext_sothalyt,2025-12-11,Thalyta Gabriela Fernandes de Souza,Chayene,4
+ci,ext_sothalyt,2025-12-12,Thalyta Gabriela Fernandes de Souza,Chayene,5
+ci,ext_sousbarb,2025-12-08,Barbara Ribeiro dos Santos Sousa,Adriana,5
+ci,ext_sousbarb,2025-12-09,Barbara Ribeiro dos Santos Sousa,Adriana,6
+ci,ext_sousbarb,2025-12-10,Barbara Ribeiro dos Santos Sousa,Adriana,3
+ci,ext_sousbarb,2025-12-11,Barbara Ribeiro dos Santos Sousa,Adriana,3
+ci,ext_sousbarb,2025-12-12,Barbara Ribeiro dos Santos Sousa,Adriana,3
+ci,ext_sousbarb,2025-12-13,Barbara Ribeiro dos Santos Sousa,Adriana,7
+ci,ext_sousbarb,2025-12-15,Barbara Ribeiro dos Santos Sousa,Adriana,4
+ci,ext_sousbarb,2025-12-16,Barbara Ribeiro dos Santos Sousa,Adriana,5
+ci,ext_stelasou,2025-12-08,Stela Bezerra de Souza,Chayene,1
+ci,ext_stelasou,2025-12-09,Stela Bezerra de Souza,Chayene,16
+ci,ext_stelasou,2025-12-10,Stela Bezerra de Souza,Chayene,14
+ci,ext_stelasou,2025-12-11,Stela Bezerra de Souza,Chayene,15
+ci,ext_stelasou,2025-12-12,Stela Bezerra de Souza,Chayene,5
+ci,ext_stelasou,2025-12-15,Stela Bezerra de Souza,Chayene,6
+ci,ext_stephas,2025-12-11,Stephane Sophia Gonzaga da Silva,Adriana,2
+ci,ext_talits,2025-12-08,Talita Gabriela Cordeiro Santana,Cinthya,1
+ci,ext_talits,2025-12-13,Talita Gabriela Cordeiro Santana,Cinthya,3
+ci,ext_talits,2025-12-15,Talita Gabriela Cordeiro Santana,Cinthya,6
+ci,ext_tava,2025-12-08,Ana Luisa Guedes Tavares,Adriana,3
+ci,ext_tava,2025-12-09,Ana Luisa Guedes Tavares,Adriana,6
+ci,ext_tava,2025-12-10,Ana Luisa Guedes Tavares,Adriana,4
+ci,ext_tava,2025-12-11,Ana Luisa Guedes Tavares,Adriana,1
+ci,ext_tava,2025-12-15,Ana Luisa Guedes Tavares,Adriana,2
+ci,ext_theferre,2025-12-08,Therlys Alencar Ferreira,Klaus,7
+ci,ext_theferre,2025-12-09,Therlys Alencar Ferreira,Klaus,2
+ci,ext_theferre,2025-12-10,Therlys Alencar Ferreira,Klaus,9
+ci,ext_theferre,2025-12-11,Therlys Alencar Ferreira,Klaus,6
+ci,ext_theferre,2025-12-12,Therlys Alencar Ferreira,Klaus,2
+ci,ext_theferre,2025-12-13,Therlys Alencar Ferreira,Klaus,4
+ci,ext_theferre,2025-12-15,Therlys Alencar Ferreira,Klaus,3
+ci,ext_theferre,2025-12-16,Therlys Alencar Ferreira,Klaus,1
+ci,ext_theferre,2025-12-17,Therlys Alencar Ferreira,Klaus,1
+ci,ext_thimaia,2025-12-09,Thiago Alexandre Maia,Cinthya,2
+ci,ext_thimaia,2025-12-10,Thiago Alexandre Maia,Cinthya,3
+ci,ext_thimaia,2025-12-12,Thiago Alexandre Maia,Cinthya,1
+ci,ext_thimaia,2025-12-15,Thiago Alexandre Maia,Cinthya,2
+ci,ext_valqucar,2025-12-08,Valquiria Alves Ferreira de Carvalho,Klaus,9
+ci,ext_valqucar,2025-12-09,Valquiria Alves Ferreira de Carvalho,Klaus,16
+ci,ext_valqucar,2025-12-10,Valquiria Alves Ferreira de Carvalho,Klaus,9
+ci,ext_valqucar,2025-12-11,Valquiria Alves Ferreira de Carvalho,Klaus,15
+ci,ext_valqucar,2025-12-12,Valquiria Alves Ferreira de Carvalho,Klaus,3
+ci,ext_valqucar,2025-12-15,Valquiria Alves Ferreira de Carvalho,Klaus,16
+ci,ext_valqucar,2025-12-16,Valquiria Alves Ferreira de Carvalho,Klaus,8
+ci,ext_viem,2025-12-08,Maria Clara Duraes Vieira ,Adriana,1
+ci,ext_vitomati,2025-12-09,Vitor Moraes Matias,Nycolle,1
+ci,ext_vitomati,2025-12-10,Vitor Moraes Matias,Nycolle,5
+ci,ext_vitomati,2025-12-11,Vitor Moraes Matias,Nycolle,8
+ci,ext_vitomati,2025-12-12,Vitor Moraes Matias,Nycolle,1
+ci,ext_yamin,2025-12-08,YASMIM GUIMARAES PONCE,Nycolle,5
+ci,ext_yamin,2025-12-09,YASMIM GUIMARAES PONCE,Nycolle,2
+ci,ext_yamin,2025-12-10,YASMIM GUIMARAES PONCE,Nycolle,2
+ci,ext_yamin,2025-12-11,YASMIM GUIMARAES PONCE,Nycolle,2
+ci,ext_yamin,2025-12-12,YASMIM GUIMARAES PONCE,Nycolle,5
+ci,ext_yamin,2025-12-15,YASMIM GUIMARAES PONCE,Nycolle,8
+ci,ext_yamin,2025-12-16,YASMIM GUIMARAES PONCE,Nycolle,1
+ci,ext_yasdamas,2025-12-08,Yasmyn Pereira Damasio,Cinthya,6
+ci,ext_yasdamas,2025-12-09,Yasmyn Pereira Damasio,Cinthya,4
+ci,ext_yasdamas,2025-12-10,Yasmyn Pereira Damasio,Cinthya,9
+ci,ext_yasdamas,2025-12-11,Yasmyn Pereira Damasio,Cinthya,8
+ci,ext_yasdamas,2025-12-12,Yasmyn Pereira Damasio,Cinthya,4
+ci,ext_yasdamas,2025-12-15,Yasmyn Pereira Damasio,Cinthya,3
+ci,ext_yasdamas,2025-12-16,Yasmyn Pereira Damasio,Cinthya,2
+ci,ext_yasms,2025-12-08,Yasmin Alves de Sousa,Cinthya,3
+ci,ext_yasms,2025-12-13,Yasmin Alves de Sousa,Cinthya,2
+ci,ext_yasms,2025-12-17,Yasmin Alves de Sousa,Cinthya,2
+nct,ext_aguisouz,2025-12-08,Aguida Manoela Pereira de Souza,Cinthya,197
+nct,ext_aguisouz,2025-12-09,Aguida Manoela Pereira de Souza,Cinthya,189
+nct,ext_aguisouz,2025-12-10,Aguida Manoela Pereira de Souza,Cinthya,181
+nct,ext_aguisouz,2025-12-11,Aguida Manoela Pereira de Souza,Cinthya,178
+nct,ext_aguisouz,2025-12-12,Aguida Manoela Pereira de Souza,Cinthya,192
+nct,ext_alesr,2025-12-08,Alessandro Ferreira Rodrigues,Cinthya,130
+nct,ext_alesr,2025-12-09,Alessandro Ferreira Rodrigues,Cinthya,152
+nct,ext_alesr,2025-12-10,Alessandro Ferreira Rodrigues,Cinthya,165
+nct,ext_alesr,2025-12-11,Alessandro Ferreira Rodrigues,Cinthya,164
+nct,ext_alesr,2025-12-12,Alessandro Ferreira Rodrigues,Cinthya,175
+nct,ext_alesr,2025-12-13,Alessandro Ferreira Rodrigues,Cinthya,147
+nct,ext_alycarva,2025-12-08,Alysson Kaua Rocha de Carvalho,Chayene,150
+nct,ext_alycarva,2025-12-09,Alysson Kaua Rocha de Carvalho,Chayene,146
+nct,ext_alycarva,2025-12-13,Alysson Kaua Rocha de Carvalho,Chayene,131
+nct,ext_alycarva,2025-12-15,Alysson Kaua Rocha de Carvalho,Chayene,94
+nct,ext_amaca,2025-12-08,Amanda Soares Cardoso,Chayene,20
+nct,ext_amaca,2025-12-09,Amanda Soares Cardoso,Chayene,22
+nct,ext_amaca,2025-12-10,Amanda Soares Cardoso,Chayene,28
+nct,ext_amaca,2025-12-11,Amanda Soares Cardoso,Chayene,14
+nct,ext_amaca,2025-12-12,Amanda Soares Cardoso,Chayene,21
+nct,ext_amaca,2025-12-15,Amanda Soares Cardoso,Chayene,6
+nct,ext_amanmace,2025-12-12,Amanda Macedo Santos,Thiago,500
+nct,ext_anatos,2025-12-08,Ana Beatriz Araujo Dos Santos,Adriana,109
+nct,ext_anatos,2025-12-09,Ana Beatriz Araujo Dos Santos,Adriana,57
+nct,ext_anatos,2025-12-10,Ana Beatriz Araujo Dos Santos,Adriana,38
+nct,ext_anatos,2025-12-11,Ana Beatriz Araujo Dos Santos,Adriana,16
+nct,ext_anatos,2025-12-12,Ana Beatriz Araujo Dos Santos,Adriana,65
+nct,ext_anatos,2025-12-13,Ana Beatriz Araujo Dos Santos,Adriana,126
+nct,ext_anatos,2025-12-15,Ana Beatriz Araujo Dos Santos,Adriana,86
+nct,ext_anivo,2025-12-08,Ana Clara Dos Santos Ivo,Cinthya,133
+nct,ext_anivo,2025-12-09,Ana Clara Dos Santos Ivo,Cinthya,150
+nct,ext_anivo,2025-12-10,Ana Clara Dos Santos Ivo,Cinthya,107
+nct,ext_anivo,2025-12-12,Ana Clara Dos Santos Ivo,Cinthya,157
+nct,ext_anivo,2025-12-13,Ana Clara Dos Santos Ivo,Cinthya,148
+nct,ext_anivo,2025-12-15,Ana Clara Dos Santos Ivo,Cinthya,142
+nct,ext_anlisilv,2025-12-08,ANNA LIDIA DA SILVA SANTOS,Adriana,1
+nct,ext_anlisilv,2025-12-11,ANNA LIDIA DA SILVA SANTOS,Adriana,1
+nct,ext_anlisilv,2025-12-16,ANNA LIDIA DA SILVA SANTOS,Adriana,2
+nct,ext_anmart,2025-12-08,Andreia Torres Rocha Martins,Cinthya,106
+nct,ext_anmart,2025-12-09,Andreia Torres Rocha Martins,Cinthya,154
+nct,ext_anmart,2025-12-10,Andreia Torres Rocha Martins,Cinthya,138
+nct,ext_anmart,2025-12-11,Andreia Torres Rocha Martins,Cinthya,153
+nct,ext_anmart,2025-12-12,Andreia Torres Rocha Martins,Cinthya,196
+nct,ext_annicost,2025-12-08,Anniara Olga Marinho Costa,Klaus,230
+nct,ext_annicost,2025-12-09,Anniara Olga Marinho Costa,Klaus,239
+nct,ext_annicost,2025-12-10,Anniara Olga Marinho Costa,Klaus,176
+nct,ext_annicost,2025-12-11,Anniara Olga Marinho Costa,Klaus,253
+nct,ext_annicost,2025-12-12,Anniara Olga Marinho Costa,Klaus,190
+nct,ext_annicost,2025-12-13,Anniara Olga Marinho Costa,Klaus,204
+nct,ext_annicost,2025-12-15,Anniara Olga Marinho Costa,Klaus,198
+nct,ext_annicost,2025-12-16,Anniara Olga Marinho Costa,Klaus,92
+nct,ext_annicost,2025-12-17,Anniara Olga Marinho Costa,Klaus,3
+nct,ext_anvinhal,2025-12-08,Ana Carolina Silva Vinhal,Adriana,88
+nct,ext_anvinhal,2025-12-09,Ana Carolina Silva Vinhal,Adriana,145
+nct,ext_anvinhal,2025-12-10,Ana Carolina Silva Vinhal,Adriana,77
+nct,ext_anvinhal,2025-12-11,Ana Carolina Silva Vinhal,Adriana,97
+nct,ext_anvinhal,2025-12-12,Ana Carolina Silva Vinhal,Adriana,112
+nct,ext_anvinhal,2025-12-13,Ana Carolina Silva Vinhal,Adriana,141
+nct,ext_anvinhal,2025-12-15,Ana Carolina Silva Vinhal,Adriana,234
+nct,ext_asilv,2025-12-08,Ana Carolina dos Santos Silva,Cinthya,146
+nct,ext_asilv,2025-12-09,Ana Carolina dos Santos Silva,Cinthya,115
+nct,ext_asilv,2025-12-10,Ana Carolina dos Santos Silva,Cinthya,146
+nct,ext_asilv,2025-12-11,Ana Carolina dos Santos Silva,Cinthya,142
+nct,ext_asilv,2025-12-12,Ana Carolina dos Santos Silva,Cinthya,165
+nct,ext_asilv,2025-12-13,Ana Carolina dos Santos Silva,Cinthya,197
+nct,ext_asilv,2025-12-15,Ana Carolina dos Santos Silva,Cinthya,158
+nct,ext_asilv,2025-12-16,Ana Carolina dos Santos Silva,Cinthya,13
+nct,ext_ayxavier,2025-12-08,Ayla Miranda Xavier,Cinthya,208
+nct,ext_ayxavier,2025-12-09,Ayla Miranda Xavier,Cinthya,125
+nct,ext_ayxavier,2025-12-10,Ayla Miranda Xavier,Cinthya,165
+nct,ext_ayxavier,2025-12-11,Ayla Miranda Xavier,Cinthya,170
+nct,ext_ayxavier,2025-12-12,Ayla Miranda Xavier,Cinthya,143
+nct,ext_ayxavier,2025-12-15,Ayla Miranda Xavier,Cinthya,174
+nct,ext_ayxavier,2025-12-16,Ayla Miranda Xavier,Cinthya,47
+nct,ext_ayxavier,2025-12-17,Ayla Miranda Xavier,Cinthya,7
+nct,ext_barrgust,2025-12-08,Gustavo Henrique Barros Ribeiro,Chayene,20
+nct,ext_barrgust,2025-12-09,Gustavo Henrique Barros Ribeiro,Chayene,20
+nct,ext_barrgust,2025-12-10,Gustavo Henrique Barros Ribeiro,Chayene,13
+nct,ext_barrgust,2025-12-11,Gustavo Henrique Barros Ribeiro,Chayene,26
+nct,ext_barrgust,2025-12-12,Gustavo Henrique Barros Ribeiro,Chayene,15
+nct,ext_barrgust,2025-12-13,Gustavo Henrique Barros Ribeiro,Chayene,21
+nct,ext_barrgust,2025-12-15,Gustavo Henrique Barros Ribeiro,Chayene,24
+nct,ext_barvaler,2025-12-08,Valeria de Paula Barbosa,Chayene,174
+nct,ext_barvaler,2025-12-09,Valeria de Paula Barbosa,Chayene,168
+nct,ext_barvaler,2025-12-10,Valeria de Paula Barbosa,Chayene,148
+nct,ext_barvaler,2025-12-11,Valeria de Paula Barbosa,Chayene,178
+nct,ext_barvaler,2025-12-12,Valeria de Paula Barbosa,Chayene,147
+nct,ext_barvaler,2025-12-13,Valeria de Paula Barbosa,Chayene,159
+nct,ext_barvaler,2025-12-15,Valeria de Paula Barbosa,Chayene,145
+nct,ext_barvaler,2025-12-16,Valeria de Paula Barbosa,Chayene,17
+nct,ext_barvaler,2025-12-17,Valeria de Paula Barbosa,Chayene,8
+nct,ext_beatraze,2025-12-08,Beatriz Saraiva de Azevedo,Adriana,95
+nct,ext_brenndna,2025-12-09,Brennda Yasmin Alves Do Nascimento,Cinthya,180
+nct,ext_brenndna,2025-12-10,Brennda Yasmin Alves Do Nascimento,Cinthya,188
+nct,ext_cail,2025-12-08,Caio Victor Mazieiro de Lima,Cinthya,3
+nct,ext_cail,2025-12-10,Caio Victor Mazieiro de Lima,Cinthya,15
+nct,ext_cail,2025-12-11,Caio Victor Mazieiro de Lima,Cinthya,3
+nct,ext_cail,2025-12-12,Caio Victor Mazieiro de Lima,Cinthya,1
+nct,ext_cail,2025-12-15,Caio Victor Mazieiro de Lima,Cinthya,4
+nct,ext_cail,2025-12-17,Caio Victor Mazieiro de Lima,Cinthya,1
+nct,ext_caljulia,2025-12-09,Juliano Ribeiro Caldas,Nycolle,15
+nct,ext_cardclar,2025-12-08,Clara de Sousa Cardoso,Klaus,238
+nct,ext_cardclar,2025-12-09,Clara de Sousa Cardoso,Klaus,223
+nct,ext_cardclar,2025-12-10,Clara de Sousa Cardoso,Klaus,232
+nct,ext_cardclar,2025-12-11,Clara de Sousa Cardoso,Klaus,220
+nct,ext_cardclar,2025-12-12,Clara de Sousa Cardoso,Klaus,223
+nct,ext_cardclar,2025-12-16,Clara de Sousa Cardoso,Klaus,108
+nct,ext_chraiol,2025-12-08,Chayane Silveira Raiol,Cinthya,188
+nct,ext_chraiol,2025-12-09,Chayane Silveira Raiol,Cinthya,189
+nct,ext_chraiol,2025-12-10,Chayane Silveira Raiol,Cinthya,71
+nct,ext_chraiol,2025-12-11,Chayane Silveira Raiol,Cinthya,200
+nct,ext_chraiol,2025-12-12,Chayane Silveira Raiol,Cinthya,204
+nct,ext_chraiol,2025-12-13,Chayane Silveira Raiol,Cinthya,198
+nct,ext_chraiol,2025-12-15,Chayane Silveira Raiol,Cinthya,241
+nct,ext_chraiol,2025-12-16,Chayane Silveira Raiol,Cinthya,8
+nct,ext_coizabel,2025-12-08,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,13
+nct,ext_coizabel,2025-12-09,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,20
+nct,ext_coizabel,2025-12-10,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,7
+nct,ext_coizabel,2025-12-11,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,10
+nct,ext_coizabel,2025-12-12,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,21
+nct,ext_coizabel,2025-12-15,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,14
+nct,ext_coizabel,2025-12-16,IZABELLA KAMILI DA SILVA DA COSTA ,Chayene,5
+nct,ext_correhen,2025-12-08,Henrique Oliveira Correa,Adriana,79
+nct,ext_correhen,2025-12-09,Henrique Oliveira Correa,Adriana,90
+nct,ext_correhen,2025-12-10,Henrique Oliveira Correa,Adriana,26
+nct,ext_correhen,2025-12-11,Henrique Oliveira Correa,Adriana,43
+nct,ext_correhen,2025-12-12,Henrique Oliveira Correa,Adriana,80
+nct,ext_correhen,2025-12-13,Henrique Oliveira Correa,Adriana,76
+nct,ext_correhen,2025-12-15,Henrique Oliveira Correa,Adriana,50
+nct,ext_davpa,2025-12-11,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,20
+nct,ext_davpa,2025-12-12,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,23
+nct,ext_davpa,2025-12-15,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,10
+nct,ext_davpa,2025-12-16,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,10
+nct,ext_davpa,2025-12-17,DAVI FRANCISCO RODRIGUES DE PAULA,Nycolle,3
+nct,ext_dayp,2025-12-08,DAYANE GABRYELLI ALVES PEREIRA,Chayene,4
+nct,ext_dayp,2025-12-09,DAYANE GABRYELLI ALVES PEREIRA,Chayene,14
+nct,ext_dayp,2025-12-10,DAYANE GABRYELLI ALVES PEREIRA,Chayene,11
+nct,ext_dayp,2025-12-11,DAYANE GABRYELLI ALVES PEREIRA,Chayene,10
+nct,ext_dayp,2025-12-12,DAYANE GABRYELLI ALVES PEREIRA,Chayene,8
+nct,ext_dayp,2025-12-13,DAYANE GABRYELLI ALVES PEREIRA,Chayene,7
+nct,ext_dayp,2025-12-15,DAYANE GABRYELLI ALVES PEREIRA,Chayene,3
+nct,ext_dayp,2025-12-16,DAYANE GABRYELLI ALVES PEREIRA,Chayene,1
+nct,ext_deba,2025-12-08,Debora Guedes Alves,Nycolle,175
+nct,ext_deba,2025-12-09,Debora Guedes Alves,Nycolle,158
+nct,ext_deba,2025-12-10,Debora Guedes Alves,Nycolle,136
+nct,ext_deba,2025-12-11,Debora Guedes Alves,Nycolle,205
+nct,ext_deba,2025-12-12,Debora Guedes Alves,Nycolle,162
+nct,ext_deba,2025-12-13,Debora Guedes Alves,Nycolle,162
+nct,ext_deba,2025-12-15,Debora Guedes Alves,Nycolle,151
+nct,ext_deba,2025-12-16,Debora Guedes Alves,Nycolle,44
+nct,ext_deba,2025-12-17,Debora Guedes Alves,Nycolle,6
+nct,ext_dousa,2025-12-08,Douglas Oliveira dos Santos,Klaus,158
+nct,ext_dousa,2025-12-09,Douglas Oliveira dos Santos,Klaus,140
+nct,ext_dousa,2025-12-10,Douglas Oliveira dos Santos,Klaus,162
+nct,ext_dousa,2025-12-11,Douglas Oliveira dos Santos,Klaus,174
+nct,ext_dousa,2025-12-12,Douglas Oliveira dos Santos,Klaus,158
+nct,ext_dousa,2025-12-15,Douglas Oliveira dos Santos,Klaus,207
+nct,ext_dousa,2025-12-16,Douglas Oliveira dos Santos,Klaus,60
+nct,ext_edisjuni,2025-12-08,Edison Galdino Junior,Chayene,109
+nct,ext_edisjuni,2025-12-09,Edison Galdino Junior,Chayene,176
+nct,ext_edisjuni,2025-12-10,Edison Galdino Junior,Chayene,164
+nct,ext_edisjuni,2025-12-11,Edison Galdino Junior,Chayene,167
+nct,ext_edisjuni,2025-12-12,Edison Galdino Junior,Chayene,167
+nct,ext_edisjuni,2025-12-13,Edison Galdino Junior,Chayene,218
+nct,ext_edisjuni,2025-12-15,Edison Galdino Junior,Chayene,166
+nct,ext_edisjuni,2025-12-16,Edison Galdino Junior,Chayene,14
+nct,ext_elinalds,2025-12-08,Elinaldo da Silva Araujo,Chayene,2
+nct,ext_elinalds,2025-12-09,Elinaldo da Silva Araujo,Chayene,2
+nct,ext_elinalds,2025-12-10,Elinaldo da Silva Araujo,Chayene,1
+nct,ext_elinalds,2025-12-11,Elinaldo da Silva Araujo,Chayene,6
+nct,ext_elinalds,2025-12-12,Elinaldo da Silva Araujo,Chayene,5
+nct,ext_elinalds,2025-12-13,Elinaldo da Silva Araujo,Chayene,3
+nct,ext_elinalds,2025-12-15,Elinaldo da Silva Araujo,Chayene,2
+nct,ext_elinalds,2025-12-16,Elinaldo da Silva Araujo,Chayene,5
+nct,ext_elinalds,2025-12-17,Elinaldo da Silva Araujo,Chayene,1
+nct,ext_emo,2025-12-08,Emilly Gabrielly Almeida de Oliveira,Chayene,20
+nct,ext_emo,2025-12-10,Emilly Gabrielly Almeida de Oliveira,Chayene,26
+nct,ext_emo,2025-12-11,Emilly Gabrielly Almeida de Oliveira,Chayene,26
+nct,ext_emo,2025-12-12,Emilly Gabrielly Almeida de Oliveira,Chayene,21
+nct,ext_emo,2025-12-13,Emilly Gabrielly Almeida de Oliveira,Chayene,30
+nct,ext_emo,2025-12-15,Emilly Gabrielly Almeida de Oliveira,Chayene,36
+nct,ext_fekaic,2025-12-08,Kaic Miguel da Silva Ferreira,Cinthya,120
+nct,ext_fekaic,2025-12-09,Kaic Miguel da Silva Ferreira,Cinthya,128
+nct,ext_fekaic,2025-12-10,Kaic Miguel da Silva Ferreira,Cinthya,143
+nct,ext_fekaic,2025-12-11,Kaic Miguel da Silva Ferreira,Cinthya,143
+nct,ext_fekaic,2025-12-12,Kaic Miguel da Silva Ferreira,Cinthya,123
+nct,ext_fekaic,2025-12-13,Kaic Miguel da Silva Ferreira,Cinthya,121
+nct,ext_fekaic,2025-12-15,Kaic Miguel da Silva Ferreira,Cinthya,102
+nct,ext_games,2025-12-08,GABRIEL DE SOUZA MESSIAS ,Chayene,2
+nct,ext_games,2025-12-09,GABRIEL DE SOUZA MESSIAS ,Chayene,2
+nct,ext_games,2025-12-10,GABRIEL DE SOUZA MESSIAS ,Chayene,2
+nct,ext_games,2025-12-11,GABRIEL DE SOUZA MESSIAS ,Chayene,1
+nct,ext_gbilpere,2025-12-08,Gabriel Rodrigues Pereira,Cinthya,167
+nct,ext_gbilpere,2025-12-09,Gabriel Rodrigues Pereira,Cinthya,148
+nct,ext_gbilpere,2025-12-10,Gabriel Rodrigues Pereira,Cinthya,156
+nct,ext_gbilpere,2025-12-11,Gabriel Rodrigues Pereira,Cinthya,127
+nct,ext_gbilpere,2025-12-12,Gabriel Rodrigues Pereira,Cinthya,148
+nct,ext_gbilpere,2025-12-13,Gabriel Rodrigues Pereira,Cinthya,164
+nct,ext_gbilpere,2025-12-15,Gabriel Rodrigues Pereira,Cinthya,133
+nct,ext_gianmend,2025-12-08,Giana Gisely de Sousa Mendes,Nycolle,114
+nct,ext_gianmend,2025-12-09,Giana Gisely de Sousa Mendes,Nycolle,175
+nct,ext_gianmend,2025-12-10,Giana Gisely de Sousa Mendes,Nycolle,97
+nct,ext_gianmend,2025-12-11,Giana Gisely de Sousa Mendes,Nycolle,158
+nct,ext_gianmend,2025-12-12,Giana Gisely de Sousa Mendes,Nycolle,138
+nct,ext_gianmend,2025-12-15,Giana Gisely de Sousa Mendes,Nycolle,146
+nct,ext_gianmend,2025-12-16,Giana Gisely de Sousa Mendes,Nycolle,3
+nct,ext_giog,2025-12-08,Giovanna Soares Araújo Gonçalves,Klaus,97
+nct,ext_giog,2025-12-09,Giovanna Soares Araújo Gonçalves,Klaus,122
+nct,ext_giog,2025-12-10,Giovanna Soares Araújo Gonçalves,Klaus,112
+nct,ext_giog,2025-12-11,Giovanna Soares Araújo Gonçalves,Klaus,139
+nct,ext_giog,2025-12-12,Giovanna Soares Araújo Gonçalves,Klaus,113
+nct,ext_giog,2025-12-13,Giovanna Soares Araújo Gonçalves,Klaus,101
+nct,ext_giog,2025-12-15,Giovanna Soares Araújo Gonçalves,Klaus,132
+nct,ext_giso,2025-12-08,Geovani Lucio Soares,Cinthya,102
+nct,ext_giso,2025-12-09,Geovani Lucio Soares,Cinthya,151
+nct,ext_giso,2025-12-10,Geovani Lucio Soares,Cinthya,108
+nct,ext_giso,2025-12-11,Geovani Lucio Soares,Cinthya,154
+nct,ext_giso,2025-12-12,Geovani Lucio Soares,Cinthya,129
+nct,ext_giso,2025-12-13,Geovani Lucio Soares,Cinthya,132
+nct,ext_giso,2025-12-15,Geovani Lucio Soares,Cinthya,55
+nct,ext_grazielg,2025-12-08,Maria Graziella Oliveira Gomes,Nycolle,153
+nct,ext_grazielg,2025-12-09,Maria Graziella Oliveira Gomes,Nycolle,171
+nct,ext_grazielg,2025-12-10,Maria Graziella Oliveira Gomes,Nycolle,122
+nct,ext_grazielg,2025-12-11,Maria Graziella Oliveira Gomes,Nycolle,158
+nct,ext_grazielg,2025-12-12,Maria Graziella Oliveira Gomes,Nycolle,128
+nct,ext_grazielg,2025-12-15,Maria Graziella Oliveira Gomes,Nycolle,107
+nct,ext_grazielg,2025-12-16,Maria Graziella Oliveira Gomes,Nycolle,18
+nct,ext_grazielg,2025-12-17,Maria Graziella Oliveira Gomes,Nycolle,1
+nct,ext_guilhec,2025-12-10,Guilherme Daniel Garcia da Costa,Nycolle,121
+nct,ext_guilhec,2025-12-11,Guilherme Daniel Garcia da Costa,Nycolle,136
+nct,ext_guilhec,2025-12-12,Guilherme Daniel Garcia da Costa,Nycolle,137
+nct,ext_guilhec,2025-12-15,Guilherme Daniel Garcia da Costa,Nycolle,106
+nct,ext_guilhec,2025-12-16,Guilherme Daniel Garcia da Costa,Nycolle,20
+nct,ext_guilhec,2025-12-17,Guilherme Daniel Garcia da Costa,Nycolle,13
+nct,ext_hubotelh,2025-12-08,Hugo Almeida Botelho,Chayene,127
+nct,ext_hubotelh,2025-12-09,Hugo Almeida Botelho,Chayene,275
+nct,ext_hubotelh,2025-12-10,Hugo Almeida Botelho,Chayene,196
+nct,ext_hubotelh,2025-12-11,Hugo Almeida Botelho,Chayene,271
+nct,ext_hubotelh,2025-12-12,Hugo Almeida Botelho,Chayene,140
+nct,ext_hubotelh,2025-12-13,Hugo Almeida Botelho,Chayene,151
+nct,ext_hubotelh,2025-12-15,Hugo Almeida Botelho,Chayene,152
+nct,ext_hubotelh,2025-12-16,Hugo Almeida Botelho,Chayene,13
+nct,ext_igso,2025-12-08,Igor de Araujo Sousa,Nycolle,177
+nct,ext_igso,2025-12-09,Igor de Araujo Sousa,Nycolle,264
+nct,ext_igso,2025-12-10,Igor de Araujo Sousa,Nycolle,176
+nct,ext_igso,2025-12-11,Igor de Araujo Sousa,Nycolle,201
+nct,ext_igso,2025-12-12,Igor de Araujo Sousa,Nycolle,217
+nct,ext_igso,2025-12-13,Igor de Araujo Sousa,Nycolle,222
+nct,ext_igso,2025-12-15,Igor de Araujo Sousa,Nycolle,169
+nct,ext_igso,2025-12-16,Igor de Araujo Sousa,Nycolle,22
+nct,ext_igso,2025-12-17,Igor de Araujo Sousa,Nycolle,21
+nct,ext_incardoz,2025-12-08,Ingrid Siqueira Cardozo,Nycolle,141
+nct,ext_incardoz,2025-12-09,Ingrid Siqueira Cardozo,Nycolle,152
+nct,ext_incardoz,2025-12-10,Ingrid Siqueira Cardozo,Nycolle,161
+nct,ext_incardoz,2025-12-11,Ingrid Siqueira Cardozo,Nycolle,152
+nct,ext_incardoz,2025-12-12,Ingrid Siqueira Cardozo,Nycolle,130
+nct,ext_incardoz,2025-12-15,Ingrid Siqueira Cardozo,Nycolle,165
+nct,ext_incardoz,2025-12-16,Ingrid Siqueira Cardozo,Nycolle,8
+nct,ext_ingsa,2025-12-08,INGRIDY LIRA DOS SANTOS,Cinthya,68
+nct,ext_ingsa,2025-12-09,INGRIDY LIRA DOS SANTOS,Cinthya,31
+nct,ext_ingsa,2025-12-10,INGRIDY LIRA DOS SANTOS,Cinthya,15
+nct,ext_ingsa,2025-12-11,INGRIDY LIRA DOS SANTOS,Cinthya,61
+nct,ext_ingsa,2025-12-12,INGRIDY LIRA DOS SANTOS,Cinthya,29
+nct,ext_ingsa,2025-12-13,INGRIDY LIRA DOS SANTOS,Cinthya,54
+nct,ext_ingsa,2025-12-15,INGRIDY LIRA DOS SANTOS,Cinthya,30
+nct,ext_issanto,2025-12-08,Isabela Menezes dos Santos,Nycolle,115
+nct,ext_issanto,2025-12-09,Isabela Menezes dos Santos,Nycolle,216
+nct,ext_issanto,2025-12-10,Isabela Menezes dos Santos,Nycolle,164
+nct,ext_issanto,2025-12-11,Isabela Menezes dos Santos,Nycolle,169
+nct,ext_issanto,2025-12-12,Isabela Menezes dos Santos,Nycolle,179
+nct,ext_issanto,2025-12-13,Isabela Menezes dos Santos,Nycolle,165
+nct,ext_issanto,2025-12-15,Isabela Menezes dos Santos,Nycolle,146
+nct,ext_issanto,2025-12-16,Isabela Menezes dos Santos,Nycolle,39
+nct,ext_janaguia,2025-12-08,Janaína da Silva Aguiar,Klaus,112
+nct,ext_janaguia,2025-12-09,Janaína da Silva Aguiar,Klaus,111
+nct,ext_janaguia,2025-12-10,Janaína da Silva Aguiar,Klaus,75
+nct,ext_janaguia,2025-12-11,Janaína da Silva Aguiar,Klaus,55
+nct,ext_janaguia,2025-12-12,Janaína da Silva Aguiar,Klaus,108
+nct,ext_janaguia,2025-12-13,Janaína da Silva Aguiar,Klaus,109
+nct,ext_janaguia,2025-12-15,Janaína da Silva Aguiar,Klaus,129
+nct,ext_janaguia,2025-12-16,Janaína da Silva Aguiar,Klaus,31
+nct,ext_jaqveras,2025-12-08,JAQUELINE GONÇALVES VERAS,Adriana,9
+nct,ext_jaqveras,2025-12-15,JAQUELINE GONÇALVES VERAS,Adriana,11
+nct,ext_jaqveras,2025-12-16,JAQUELINE GONÇALVES VERAS,Adriana,2
+nct,ext_jhenifso,2025-12-08,Jheniffer Alves de Sousa,Cinthya,198
+nct,ext_jhenifso,2025-12-09,Jheniffer Alves de Sousa,Cinthya,237
+nct,ext_jhenifso,2025-12-10,Jheniffer Alves de Sousa,Cinthya,383
+nct,ext_jhenifso,2025-12-15,Jheniffer Alves de Sousa,Cinthya,197
+nct,ext_jhenifso,2025-12-16,Jheniffer Alves de Sousa,Cinthya,116
+nct,ext_jhenifso,2025-12-17,Jheniffer Alves de Sousa,Cinthya,34
+nct,ext_joafe,2025-12-08,João Paulo Rodrigues Fernandes,Nycolle,67
+nct,ext_joigoula,2025-12-08,Joice Costa Goulart,Cinthya,144
+nct,ext_joigoula,2025-12-09,Joice Costa Goulart,Cinthya,146
+nct,ext_joigoula,2025-12-10,Joice Costa Goulart,Cinthya,151
+nct,ext_joigoula,2025-12-11,Joice Costa Goulart,Cinthya,174
+nct,ext_joigoula,2025-12-12,Joice Costa Goulart,Cinthya,181
+nct,ext_joigoula,2025-12-15,Joice Costa Goulart,Cinthya,162
+nct,ext_joigoula,2025-12-16,Joice Costa Goulart,Cinthya,13
+nct,ext_joigoula,2025-12-17,Joice Costa Goulart,Cinthya,1
+nct,ext_jomi,2025-12-08,JOAO VITOR OLIVEIRA MIRANDA,Chayene,1
+nct,ext_jomi,2025-12-09,JOAO VITOR OLIVEIRA MIRANDA,Chayene,1
+nct,ext_jomi,2025-12-11,JOAO VITOR OLIVEIRA MIRANDA,Chayene,1
+nct,ext_josiaand,2025-12-08,Josiane de Andrade,Cinthya,160
+nct,ext_josiaand,2025-12-09,Josiane de Andrade,Cinthya,214
+nct,ext_josiaand,2025-12-10,Josiane de Andrade,Cinthya,203
+nct,ext_josiaand,2025-12-11,Josiane de Andrade,Cinthya,188
+nct,ext_josiaand,2025-12-12,Josiane de Andrade,Cinthya,247
+nct,ext_josiaand,2025-12-13,Josiane de Andrade,Cinthya,191
+nct,ext_josiaand,2025-12-15,Josiane de Andrade,Cinthya,173
+nct,ext_josiaand,2025-12-16,Josiane de Andrade,Cinthya,9
+nct,ext_juaqueir,2025-12-08,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,1
+nct,ext_juaqueir,2025-12-11,JUAN VINICIUS MARIANO DE QUEIROZ,Chayene,1
+nct,ext_julgraca,2025-12-08,Julia Oliveira da Graça,Adriana,150
+nct,ext_julgraca,2025-12-09,Julia Oliveira da Graça,Adriana,70
+nct,ext_julgraca,2025-12-10,Julia Oliveira da Graça,Adriana,57
+nct,ext_julgraca,2025-12-11,Julia Oliveira da Graça,Adriana,54
+nct,ext_julgraca,2025-12-12,Julia Oliveira da Graça,Adriana,126
+nct,ext_julgraca,2025-12-13,Julia Oliveira da Graça,Adriana,144
+nct,ext_julgraca,2025-12-15,Julia Oliveira da Graça,Adriana,106
+nct,ext_julgraca,2025-12-16,Julia Oliveira da Graça,Adriana,19
+nct,ext_julgraca,2025-12-17,Julia Oliveira da Graça,Adriana,8
+nct,ext_jullyssa,2025-12-08,Jhully Ramos dos Santos,Chayene,103
+nct,ext_jullyssa,2025-12-09,Jhully Ramos dos Santos,Chayene,145
+nct,ext_jullyssa,2025-12-10,Jhully Ramos dos Santos,Chayene,137
+nct,ext_jullyssa,2025-12-11,Jhully Ramos dos Santos,Chayene,136
+nct,ext_jullyssa,2025-12-12,Jhully Ramos dos Santos,Chayene,116
+nct,ext_jullyssa,2025-12-15,Jhully Ramos dos Santos,Chayene,117
+nct,ext_karicsil,2025-12-08,Karoline Rodrigues da Silva,Cinthya,158
+nct,ext_karicsil,2025-12-09,Karoline Rodrigues da Silva,Cinthya,118
+nct,ext_karicsil,2025-12-10,Karoline Rodrigues da Silva,Cinthya,147
+nct,ext_karicsil,2025-12-13,Karoline Rodrigues da Silva,Cinthya,116
+nct,ext_karicsil,2025-12-15,Karoline Rodrigues da Silva,Cinthya,142
+nct,ext_karicsil,2025-12-16,Karoline Rodrigues da Silva,Cinthya,1
+nct,ext_kasmarqu,2025-12-08,Kassia Nathalia Marques De Matos,Cinthya,112
+nct,ext_kasmarqu,2025-12-09,Kassia Nathalia Marques De Matos,Cinthya,139
+nct,ext_kasmarqu,2025-12-10,Kassia Nathalia Marques De Matos,Cinthya,88
+nct,ext_kasmarqu,2025-12-11,Kassia Nathalia Marques De Matos,Cinthya,88
+nct,ext_kasmarqu,2025-12-12,Kassia Nathalia Marques De Matos,Cinthya,121
+nct,ext_kasmarqu,2025-12-16,Kassia Nathalia Marques De Matos,Cinthya,2
+nct,ext_kauso,2025-12-10,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,24
+nct,ext_kauso,2025-12-11,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,22
+nct,ext_kauso,2025-12-15,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,11
+nct,ext_kauso,2025-12-16,KAUAN ANTONY FERREIRA DE SOUZA,Klaus,5
+nct,ext_kaymateu,2025-12-09,Kayro Mateus Mendes Ribeiro,Adriana,107
+nct,ext_kaymateu,2025-12-10,Kayro Mateus Mendes Ribeiro,Adriana,52
+nct,ext_kaymateu,2025-12-12,Kayro Mateus Mendes Ribeiro,Adriana,97
+nct,ext_kaymateu,2025-12-16,Kayro Mateus Mendes Ribeiro,Adriana,3
+nct,ext_kaymateu,2025-12-17,Kayro Mateus Mendes Ribeiro,Adriana,2
+nct,ext_kevebarb,2025-12-08,Keven Samuel Sousa Barbosa,Cinthya,191
+nct,ext_kevebarb,2025-12-09,Keven Samuel Sousa Barbosa,Cinthya,249
+nct,ext_kevebarb,2025-12-10,Keven Samuel Sousa Barbosa,Cinthya,159
+nct,ext_kevebarb,2025-12-11,Keven Samuel Sousa Barbosa,Cinthya,218
+nct,ext_kevebarb,2025-12-12,Keven Samuel Sousa Barbosa,Cinthya,224
+nct,ext_kevebarb,2025-12-15,Keven Samuel Sousa Barbosa,Cinthya,201
+nct,ext_kevebarb,2025-12-16,Keven Samuel Sousa Barbosa,Cinthya,70
+nct,ext_kevebarb,2025-12-17,Keven Samuel Sousa Barbosa,Cinthya,13
+nct,ext_lauramac,2025-12-08,Laura Vicente Maciel,Klaus,119
+nct,ext_lauramac,2025-12-09,Laura Vicente Maciel,Klaus,133
+nct,ext_lauramac,2025-12-10,Laura Vicente Maciel,Klaus,83
+nct,ext_lauramac,2025-12-12,Laura Vicente Maciel,Klaus,122
+nct,ext_lauramac,2025-12-13,Laura Vicente Maciel,Klaus,165
+nct,ext_lauramac,2025-12-15,Laura Vicente Maciel,Klaus,116
+nct,ext_lauramac,2025-12-16,Laura Vicente Maciel,Klaus,42
+nct,ext_lauramac,2025-12-17,Laura Vicente Maciel,Klaus,7
+nct,ext_layancar,2025-12-10,Layane Ribeiro Carvalho,Chayene,130
+nct,ext_layancar,2025-12-11,Layane Ribeiro Carvalho,Chayene,149
+nct,ext_layancar,2025-12-12,Layane Ribeiro Carvalho,Chayene,126
+nct,ext_layancar,2025-12-13,Layane Ribeiro Carvalho,Chayene,165
+nct,ext_layancar,2025-12-15,Layane Ribeiro Carvalho,Chayene,115
+nct,ext_layancar,2025-12-16,Layane Ribeiro Carvalho,Chayene,2
+nct,ext_leosia,2025-12-08,LEONARDO ALVES DA SILVA,Chayene,41
+nct,ext_leosia,2025-12-09,LEONARDO ALVES DA SILVA,Chayene,36
+nct,ext_leosia,2025-12-10,LEONARDO ALVES DA SILVA,Chayene,53
+nct,ext_leosia,2025-12-11,LEONARDO ALVES DA SILVA,Chayene,38
+nct,ext_leosia,2025-12-12,LEONARDO ALVES DA SILVA,Chayene,82
+nct,ext_leosia,2025-12-13,LEONARDO ALVES DA SILVA,Chayene,51
+nct,ext_leosia,2025-12-15,LEONARDO ALVES DA SILVA,Chayene,77
+nct,ext_leosia,2025-12-16,LEONARDO ALVES DA SILVA,Chayene,39
+nct,ext_lethonor,2025-12-08,LETICIA SIMAS RIBEIRO HONORIO,Chayene,1
+nct,ext_lethonor,2025-12-09,LETICIA SIMAS RIBEIRO HONORIO,Chayene,1
+nct,ext_lethonor,2025-12-10,LETICIA SIMAS RIBEIRO HONORIO,Chayene,1
+nct,ext_lethonor,2025-12-11,LETICIA SIMAS RIBEIRO HONORIO,Chayene,1
+nct,ext_lethonor,2025-12-13,LETICIA SIMAS RIBEIRO HONORIO,Chayene,1
+nct,ext_lethonor,2025-12-15,LETICIA SIMAS RIBEIRO HONORIO,Chayene,4
+nct,ext_letico,2025-12-08,Leticia Mirella Carvalho de Oliveira,Klaus,204
+nct,ext_letico,2025-12-09,Leticia Mirella Carvalho de Oliveira,Klaus,282
+nct,ext_letico,2025-12-10,Leticia Mirella Carvalho de Oliveira,Klaus,156
+nct,ext_letico,2025-12-11,Leticia Mirella Carvalho de Oliveira,Klaus,283
+nct,ext_letico,2025-12-12,Leticia Mirella Carvalho de Oliveira,Klaus,155
+nct,ext_letico,2025-12-13,Leticia Mirella Carvalho de Oliveira,Klaus,191
+nct,ext_letico,2025-12-15,Leticia Mirella Carvalho de Oliveira,Klaus,157
+nct,ext_letico,2025-12-16,Leticia Mirella Carvalho de Oliveira,Klaus,47
+nct,ext_letico,2025-12-17,Leticia Mirella Carvalho de Oliveira,Klaus,15
+nct,ext_lilaisa,2025-12-08,Laisa Viana Lima,Klaus,155
+nct,ext_lilaisa,2025-12-09,Laisa Viana Lima,Klaus,169
+nct,ext_lilaisa,2025-12-10,Laisa Viana Lima,Klaus,125
+nct,ext_lilaisa,2025-12-11,Laisa Viana Lima,Klaus,239
+nct,ext_lilaisa,2025-12-12,Laisa Viana Lima,Klaus,178
+nct,ext_lilaisa,2025-12-13,Laisa Viana Lima,Klaus,254
+nct,ext_lilaisa,2025-12-15,Laisa Viana Lima,Klaus,269
+nct,ext_lilaisa,2025-12-16,Laisa Viana Lima,Klaus,99
+nct,ext_lilaisa,2025-12-17,Laisa Viana Lima,Klaus,6
+nct,ext_limlara,2025-12-09,LARA MARINHO TAVARES LIMA ,Chayene,5
+nct,ext_limlara,2025-12-11,LARA MARINHO TAVARES LIMA ,Chayene,3
+nct,ext_lofreire,2025-12-08,Lorenne Araujo Freire,Nycolle,242
+nct,ext_lofreire,2025-12-09,Lorenne Araujo Freire,Nycolle,88
+nct,ext_lofreire,2025-12-10,Lorenne Araujo Freire,Nycolle,116
+nct,ext_lofreire,2025-12-11,Lorenne Araujo Freire,Nycolle,153
+nct,ext_lofreire,2025-12-12,Lorenne Araujo Freire,Nycolle,119
+nct,ext_lofreire,2025-12-15,Lorenne Araujo Freire,Nycolle,146
+nct,ext_lofreire,2025-12-16,Lorenne Araujo Freire,Nycolle,9
+nct,ext_lofreire,2025-12-17,Lorenne Araujo Freire,Nycolle,3
+nct,ext_luavaran,2025-12-08,Luana de Oliveira Varanda,Nycolle,184
+nct,ext_luavaran,2025-12-09,Luana de Oliveira Varanda,Nycolle,216
+nct,ext_luavaran,2025-12-10,Luana de Oliveira Varanda,Nycolle,196
+nct,ext_luavaran,2025-12-11,Luana de Oliveira Varanda,Nycolle,177
+nct,ext_luavaran,2025-12-12,Luana de Oliveira Varanda,Nycolle,207
+nct,ext_luavaran,2025-12-16,Luana de Oliveira Varanda,Nycolle,28
+nct,ext_lucmat,2025-12-08,Lucas Oliveira Matos,Adriana,71
+nct,ext_lucmat,2025-12-09,Lucas Oliveira Matos,Adriana,45
+nct,ext_lucmat,2025-12-12,Lucas Oliveira Matos,Adriana,105
+nct,ext_lucmat,2025-12-13,Lucas Oliveira Matos,Adriana,108
+nct,ext_lucmat,2025-12-15,Lucas Oliveira Matos,Adriana,82
+nct,ext_luizn,2025-12-08,Luiz Eduardo de Souza Nascimento,Klaus,175
+nct,ext_luizn,2025-12-09,Luiz Eduardo de Souza Nascimento,Klaus,195
+nct,ext_luizn,2025-12-10,Luiz Eduardo de Souza Nascimento,Klaus,47
+nct,ext_luizn,2025-12-11,Luiz Eduardo de Souza Nascimento,Klaus,95
+nct,ext_luizn,2025-12-12,Luiz Eduardo de Souza Nascimento,Klaus,221
+nct,ext_luizn,2025-12-13,Luiz Eduardo de Souza Nascimento,Klaus,230
+nct,ext_luizn,2025-12-15,Luiz Eduardo de Souza Nascimento,Klaus,196
+nct,ext_luizn,2025-12-16,Luiz Eduardo de Souza Nascimento,Klaus,36
+nct,ext_malodani,2025-12-08,Daniel Martins Lopes,Klaus,179
+nct,ext_malodani,2025-12-09,Daniel Martins Lopes,Klaus,148
+nct,ext_malodani,2025-12-11,Daniel Martins Lopes,Klaus,193
+nct,ext_malodani,2025-12-12,Daniel Martins Lopes,Klaus,168
+nct,ext_malodani,2025-12-13,Daniel Martins Lopes,Klaus,53
+nct,ext_maranna,2025-12-08,Anna Carolina Dantas Martins,Cinthya,161
+nct,ext_maranna,2025-12-09,Anna Carolina Dantas Martins,Cinthya,180
+nct,ext_maranna,2025-12-10,Anna Carolina Dantas Martins,Cinthya,142
+nct,ext_maranna,2025-12-11,Anna Carolina Dantas Martins,Cinthya,194
+nct,ext_maranna,2025-12-12,Anna Carolina Dantas Martins,Cinthya,165
+nct,ext_maranna,2025-12-13,Anna Carolina Dantas Martins,Cinthya,170
+nct,ext_maranna,2025-12-17,Anna Carolina Dantas Martins,Cinthya,1
+nct,ext_marcuama,2025-12-08,Marcus Hyan de Jesus Amado,Klaus,179
+nct,ext_marcuama,2025-12-09,Marcus Hyan de Jesus Amado,Klaus,103
+nct,ext_marcuama,2025-12-10,Marcus Hyan de Jesus Amado,Klaus,148
+nct,ext_marcuama,2025-12-12,Marcus Hyan de Jesus Amado,Klaus,173
+nct,ext_marcuama,2025-12-13,Marcus Hyan de Jesus Amado,Klaus,181
+nct,ext_marcuama,2025-12-15,Marcus Hyan de Jesus Amado,Klaus,175
+nct,ext_marcuama,2025-12-16,Marcus Hyan de Jesus Amado,Klaus,59
+nct,ext_marcuama,2025-12-17,Marcus Hyan de Jesus Amado,Klaus,18
+nct,ext_maridi,2025-12-08,Maria Eduarda Santos Dias,Nycolle,121
+nct,ext_maridi,2025-12-09,Maria Eduarda Santos Dias,Nycolle,204
+nct,ext_maridi,2025-12-10,Maria Eduarda Santos Dias,Nycolle,112
+nct,ext_maridi,2025-12-11,Maria Eduarda Santos Dias,Nycolle,259
+nct,ext_maridi,2025-12-12,Maria Eduarda Santos Dias,Nycolle,195
+nct,ext_maridi,2025-12-13,Maria Eduarda Santos Dias,Nycolle,233
+nct,ext_maridi,2025-12-15,Maria Eduarda Santos Dias,Nycolle,132
+nct,ext_maridi,2025-12-16,Maria Eduarda Santos Dias,Nycolle,81
+nct,ext_maridi,2025-12-17,Maria Eduarda Santos Dias,Nycolle,5
+nct,ext_marifr,2025-12-08,Maria Eduarda dos Santos Freitas,Nycolle,133
+nct,ext_marifr,2025-12-09,Maria Eduarda dos Santos Freitas,Nycolle,160
+nct,ext_marifr,2025-12-10,Maria Eduarda dos Santos Freitas,Nycolle,137
+nct,ext_marifr,2025-12-11,Maria Eduarda dos Santos Freitas,Nycolle,110
+nct,ext_marifr,2025-12-12,Maria Eduarda dos Santos Freitas,Nycolle,147
+nct,ext_marifr,2025-12-15,Maria Eduarda dos Santos Freitas,Nycolle,143
+nct,ext_marifr,2025-12-16,Maria Eduarda dos Santos Freitas,Nycolle,24
+nct,ext_marisnaa,2025-12-08,Maria Isabela Pereira Santana,Nycolle,144
+nct,ext_marisnaa,2025-12-09,Maria Isabela Pereira Santana,Nycolle,183
+nct,ext_marisnaa,2025-12-10,Maria Isabela Pereira Santana,Nycolle,79
+nct,ext_marisnaa,2025-12-12,Maria Isabela Pereira Santana,Nycolle,137
+nct,ext_marisnaa,2025-12-15,Maria Isabela Pereira Santana,Nycolle,102
+nct,ext_marisnaa,2025-12-16,Maria Isabela Pereira Santana,Nycolle,7
+nct,ext_marisnaa,2025-12-17,Maria Isabela Pereira Santana,Nycolle,1
+nct,ext_matosfra,2025-12-08,Francisco Leonardo Vieira Matos,Adriana,42
+nct,ext_matosfra,2025-12-09,Francisco Leonardo Vieira Matos,Adriana,46
+nct,ext_matosfra,2025-12-10,Francisco Leonardo Vieira Matos,Adriana,26
+nct,ext_matosfra,2025-12-11,Francisco Leonardo Vieira Matos,Adriana,21
+nct,ext_matosfra,2025-12-12,Francisco Leonardo Vieira Matos,Adriana,43
+nct,ext_maylrodr,2025-12-09,Mayla Silva Rodrigues,Amanda,32
+nct,ext_melqalve,2025-12-08,Melquiana Alves De Deus Lisboa,Adriana,164
+nct,ext_melqalve,2025-12-09,Melquiana Alves De Deus Lisboa,Adriana,90
+nct,ext_melqalve,2025-12-10,Melquiana Alves De Deus Lisboa,Adriana,51
+nct,ext_melqalve,2025-12-11,Melquiana Alves De Deus Lisboa,Adriana,37
+nct,ext_melqalve,2025-12-12,Melquiana Alves De Deus Lisboa,Adriana,73
+nct,ext_melqalve,2025-12-15,Melquiana Alves De Deus Lisboa,Adriana,93
+nct,ext_melqalve,2025-12-16,Melquiana Alves De Deus Lisboa,Adriana,62
+nct,ext_melqalve,2025-12-17,Melquiana Alves De Deus Lisboa,Adriana,20
+nct,ext_miguearc,2025-12-08,Miguel Arcanjo Pereira Da Silva,Nycolle,160
+nct,ext_miguearc,2025-12-09,Miguel Arcanjo Pereira Da Silva,Nycolle,92
+nct,ext_miguearc,2025-12-10,Miguel Arcanjo Pereira Da Silva,Nycolle,85
+nct,ext_miguearc,2025-12-11,Miguel Arcanjo Pereira Da Silva,Nycolle,186
+nct,ext_miguearc,2025-12-12,Miguel Arcanjo Pereira Da Silva,Nycolle,104
+nct,ext_miguearc,2025-12-15,Miguel Arcanjo Pereira Da Silva,Nycolle,55
+nct,ext_miguearc,2025-12-17,Miguel Arcanjo Pereira Da Silva,Nycolle,1
+nct,ext_moa,2025-12-08,Ana Julia Oliveira de Morais,Klaus,193
+nct,ext_moa,2025-12-09,Ana Julia Oliveira de Morais,Klaus,142
+nct,ext_moa,2025-12-10,Ana Julia Oliveira de Morais,Klaus,124
+nct,ext_moa,2025-12-11,Ana Julia Oliveira de Morais,Klaus,191
+nct,ext_moa,2025-12-12,Ana Julia Oliveira de Morais,Klaus,145
+nct,ext_moa,2025-12-15,Ana Julia Oliveira de Morais,Klaus,165
+nct,ext_moa,2025-12-16,Ana Julia Oliveira de Morais,Klaus,11
+nct,ext_moa,2025-12-17,Ana Julia Oliveira de Morais,Klaus,7
+nct,ext_mroso,2025-12-08,Marco Antonio Gomes de Souza,Chayene,136
+nct,ext_mroso,2025-12-09,Marco Antonio Gomes de Souza,Chayene,184
+nct,ext_mroso,2025-12-10,Marco Antonio Gomes de Souza,Chayene,158
+nct,ext_mroso,2025-12-11,Marco Antonio Gomes de Souza,Chayene,191
+nct,ext_mroso,2025-12-12,Marco Antonio Gomes de Souza,Chayene,175
+nct,ext_mroso,2025-12-15,Marco Antonio Gomes de Souza,Chayene,106
+nct,ext_mycbezer,2025-12-09,Myckaelly Eduarda da Silva Bezerra,Nycolle,117
+nct,ext_mycbezer,2025-12-10,Myckaelly Eduarda da Silva Bezerra,Nycolle,151
+nct,ext_mycbezer,2025-12-11,Myckaelly Eduarda da Silva Bezerra,Nycolle,162
+nct,ext_mycbezer,2025-12-12,Myckaelly Eduarda da Silva Bezerra,Nycolle,114
+nct,ext_nevitor,2025-12-08,Vitor Gabriel Batista Neves,Adriana,141
+nct,ext_nevitor,2025-12-09,Vitor Gabriel Batista Neves,Adriana,53
+nct,ext_nevitor,2025-12-10,Vitor Gabriel Batista Neves,Adriana,75
+nct,ext_nevitor,2025-12-11,Vitor Gabriel Batista Neves,Adriana,58
+nct,ext_nevitor,2025-12-12,Vitor Gabriel Batista Neves,Adriana,85
+nct,ext_nevitor,2025-12-15,Vitor Gabriel Batista Neves,Adriana,120
+nct,ext_nevitor,2025-12-16,Vitor Gabriel Batista Neves,Adriana,22
+nct,ext_nimeira,2025-12-08,Nickolas Mendes Meira,Klaus,140
+nct,ext_nimeira,2025-12-10,Nickolas Mendes Meira,Klaus,183
+nct,ext_nimeira,2025-12-11,Nickolas Mendes Meira,Klaus,221
+nct,ext_nimeira,2025-12-12,Nickolas Mendes Meira,Klaus,141
+nct,ext_nimeira,2025-12-13,Nickolas Mendes Meira,Klaus,151
+nct,ext_nimeira,2025-12-15,Nickolas Mendes Meira,Klaus,162
+nct,ext_nimeira,2025-12-16,Nickolas Mendes Meira,Klaus,43
+nct,ext_nimeira,2025-12-17,Nickolas Mendes Meira,Klaus,8
+nct,ext_niro,2025-12-08,Nicolas Rodrigues Dos Santos ,Adriana,26
+nct,ext_niro,2025-12-09,Nicolas Rodrigues Dos Santos ,Adriana,9
+nct,ext_niro,2025-12-12,Nicolas Rodrigues Dos Santos ,Adriana,4
+nct,ext_niro,2025-12-13,Nicolas Rodrigues Dos Santos ,Adriana,6
+nct,ext_niro,2025-12-16,Nicolas Rodrigues Dos Santos ,Adriana,4
+nct,ext_niro,2025-12-17,Nicolas Rodrigues Dos Santos ,Adriana,4
+nct,ext_nubiansi,2025-12-08,Nubiane Pereira da Silva,Nycolle,158
+nct,ext_nubiansi,2025-12-09,Nubiane Pereira da Silva,Nycolle,226
+nct,ext_nubiansi,2025-12-10,Nubiane Pereira da Silva,Nycolle,194
+nct,ext_nubiansi,2025-12-11,Nubiane Pereira da Silva,Nycolle,207
+nct,ext_nubiansi,2025-12-12,Nubiane Pereira da Silva,Nycolle,169
+nct,ext_nubiansi,2025-12-13,Nubiane Pereira da Silva,Nycolle,220
+nct,ext_nubiansi,2025-12-15,Nubiane Pereira da Silva,Nycolle,212
+nct,ext_nubiansi,2025-12-16,Nubiane Pereira da Silva,Nycolle,57
+nct,ext_nycolive,2025-12-08,Nycolle Beatriz Rocha Oliveira,Mayara,128
+nct,ext_nycolive,2025-12-09,Nycolle Beatriz Rocha Oliveira,Mayara,34
+nct,ext_nycolive,2025-12-10,Nycolle Beatriz Rocha Oliveira,Mayara,10
+nct,ext_oliveray,2025-12-08,Rayssa Falcao de Macedo,Cinthya,136
+nct,ext_pabgama,2025-12-08,Pablo Henrique Torres Gama,Klaus,2
+nct,ext_pabgama,2025-12-09,Pablo Henrique Torres Gama,Klaus,152
+nct,ext_pabgama,2025-12-10,Pablo Henrique Torres Gama,Klaus,11
+nct,ext_pabgama,2025-12-15,Pablo Henrique Torres Gama,Klaus,109
+nct,ext_pabgama,2025-12-16,Pablo Henrique Torres Gama,Klaus,14
+nct,ext_paulassu,2025-12-08,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,149
+nct,ext_paulassu,2025-12-09,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,153
+nct,ext_paulassu,2025-12-10,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,123
+nct,ext_paulassu,2025-12-11,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,324
+nct,ext_paulassu,2025-12-12,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,179
+nct,ext_paulassu,2025-12-13,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,195
+nct,ext_paulassu,2025-12-15,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,300
+nct,ext_paulassu,2025-12-16,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,30
+nct,ext_paulassu,2025-12-17,Paulo Ricardo Pereira De Asuncao Grangeiro,Nycolle,47
+nct,ext_pedro,2025-12-08,Pedro Henrique Silva de Oliveira,Klaus,86
+nct,ext_pedro,2025-12-09,Pedro Henrique Silva de Oliveira,Klaus,155
+nct,ext_pedro,2025-12-10,Pedro Henrique Silva de Oliveira,Klaus,93
+nct,ext_pedro,2025-12-11,Pedro Henrique Silva de Oliveira,Klaus,130
+nct,ext_pedro,2025-12-12,Pedro Henrique Silva de Oliveira,Klaus,105
+nct,ext_pedro,2025-12-13,Pedro Henrique Silva de Oliveira,Klaus,126
+nct,ext_pedro,2025-12-16,Pedro Henrique Silva de Oliveira,Klaus,3
+nct,ext_pedro,2025-12-17,Pedro Henrique Silva de Oliveira,Klaus,1
+nct,ext_peresuel,2025-12-08,Suelen Polliana Santos Pereira,Klaus,119
+nct,ext_peresuel,2025-12-09,Suelen Polliana Santos Pereira,Klaus,191
+nct,ext_peresuel,2025-12-10,Suelen Polliana Santos Pereira,Klaus,173
+nct,ext_peresuel,2025-12-11,Suelen Polliana Santos Pereira,Klaus,239
+nct,ext_peresuel,2025-12-12,Suelen Polliana Santos Pereira,Klaus,183
+nct,ext_peresuel,2025-12-13,Suelen Polliana Santos Pereira,Klaus,171
+nct,ext_peresuel,2025-12-15,Suelen Polliana Santos Pereira,Klaus,167
+nct,ext_peresuel,2025-12-17,Suelen Polliana Santos Pereira,Klaus,5
+nct,ext_qua,2025-12-08,Ana Carolina Batista de Queiroz,Adriana,105
+nct,ext_qua,2025-12-09,Ana Carolina Batista de Queiroz,Adriana,55
+nct,ext_qua,2025-12-10,Ana Carolina Batista de Queiroz,Adriana,78
+nct,ext_qua,2025-12-11,Ana Carolina Batista de Queiroz,Adriana,49
+nct,ext_qua,2025-12-12,Ana Carolina Batista de Queiroz,Adriana,126
+nct,ext_qua,2025-12-13,Ana Carolina Batista de Queiroz,Adriana,48
+nct,ext_qua,2025-12-15,Ana Carolina Batista de Queiroz,Adriana,128
+nct,ext_qua,2025-12-16,Ana Carolina Batista de Queiroz,Adriana,23
+nct,ext_raitavar,2025-12-09,Raissa Regina da Silva Tavares,Adriana,22
+nct,ext_raitavar,2025-12-10,Raissa Regina da Silva Tavares,Adriana,34
+nct,ext_raitavar,2025-12-11,Raissa Regina da Silva Tavares,Adriana,63
+nct,ext_raitavar,2025-12-12,Raissa Regina da Silva Tavares,Adriana,94
+nct,ext_raitavar,2025-12-13,Raissa Regina da Silva Tavares,Adriana,111
+nct,ext_raitavar,2025-12-17,Raissa Regina da Silva Tavares,Adriana,4
+nct,ext_raqusil,2025-12-08,Raquel Meneses Fernandes da Silva,Nycolle,182
+nct,ext_raqusil,2025-12-09,Raquel Meneses Fernandes da Silva,Nycolle,251
+nct,ext_raqusil,2025-12-10,Raquel Meneses Fernandes da Silva,Nycolle,131
+nct,ext_raqusil,2025-12-11,Raquel Meneses Fernandes da Silva,Nycolle,28
+nct,ext_raqusil,2025-12-12,Raquel Meneses Fernandes da Silva,Nycolle,130
+nct,ext_raqusil,2025-12-13,Raquel Meneses Fernandes da Silva,Nycolle,137
+nct,ext_raqusil,2025-12-15,Raquel Meneses Fernandes da Silva,Nycolle,119
+nct,ext_raqusil,2025-12-16,Raquel Meneses Fernandes da Silva,Nycolle,6
+nct,ext_raqusil,2025-12-17,Raquel Meneses Fernandes da Silva,Nycolle,5
+nct,ext_riasilv,2025-12-09,Maria Clara Pereira da Silva,Klaus,117
+nct,ext_riasilv,2025-12-10,Maria Clara Pereira da Silva,Klaus,131
+nct,ext_riasilv,2025-12-11,Maria Clara Pereira da Silva,Klaus,183
+nct,ext_riasilv,2025-12-12,Maria Clara Pereira da Silva,Klaus,173
+nct,ext_riasilv,2025-12-13,Maria Clara Pereira da Silva,Klaus,84
+nct,ext_riasilv,2025-12-15,Maria Clara Pereira da Silva,Klaus,143
+nct,ext_riasilv,2025-12-16,Maria Clara Pereira da Silva,Klaus,6
+nct,ext_riasilv,2025-12-17,Maria Clara Pereira da Silva,Klaus,2
+nct,ext_rosoluan,2025-12-08,Luan Rodrigues De Sousa,Nycolle,208
+nct,ext_rosoluan,2025-12-09,Luan Rodrigues De Sousa,Nycolle,233
+nct,ext_rosoluan,2025-12-10,Luan Rodrigues De Sousa,Nycolle,210
+nct,ext_rosoluan,2025-12-11,Luan Rodrigues De Sousa,Nycolle,190
+nct,ext_rosoluan,2025-12-12,Luan Rodrigues De Sousa,Nycolle,201
+nct,ext_rosoluan,2025-12-15,Luan Rodrigues De Sousa,Nycolle,199
+nct,ext_rosoluan,2025-12-16,Luan Rodrigues De Sousa,Nycolle,42
+nct,ext_sanludmi,2025-12-08,Ludmilla Santos Silva,Chayene,10
+nct,ext_sanludmi,2025-12-09,Ludmilla Santos Silva,Chayene,5
+nct,ext_sanludmi,2025-12-10,Ludmilla Santos Silva,Chayene,4
+nct,ext_sanludmi,2025-12-11,Ludmilla Santos Silva,Chayene,8
+nct,ext_sanludmi,2025-12-12,Ludmilla Santos Silva,Chayene,4
+nct,ext_sanludmi,2025-12-13,Ludmilla Santos Silva,Chayene,7
+nct,ext_sanludmi,2025-12-15,Ludmilla Santos Silva,Chayene,23
+nct,ext_sanludmi,2025-12-16,Ludmilla Santos Silva,Chayene,6
+nct,ext_sanludmi,2025-12-17,Ludmilla Santos Silva,Chayene,3
+nct,ext_santdi,2025-12-08,Diego Victor Carneiro de Santana,Cinthya,164
+nct,ext_santdi,2025-12-09,Diego Victor Carneiro de Santana,Cinthya,175
+nct,ext_santdi,2025-12-10,Diego Victor Carneiro de Santana,Cinthya,145
+nct,ext_santdi,2025-12-11,Diego Victor Carneiro de Santana,Cinthya,147
+nct,ext_santdi,2025-12-12,Diego Victor Carneiro de Santana,Cinthya,134
+nct,ext_santdi,2025-12-13,Diego Victor Carneiro de Santana,Cinthya,149
+nct,ext_santdi,2025-12-15,Diego Victor Carneiro de Santana,Cinthya,136
+nct,ext_santle,2025-12-08,Leandro Brito Pereira dos Santos,Klaus,142
+nct,ext_santle,2025-12-09,Leandro Brito Pereira dos Santos,Klaus,152
+nct,ext_santle,2025-12-10,Leandro Brito Pereira dos Santos,Klaus,97
+nct,ext_santle,2025-12-11,Leandro Brito Pereira dos Santos,Klaus,190
+nct,ext_santle,2025-12-12,Leandro Brito Pereira dos Santos,Klaus,124
+nct,ext_santle,2025-12-13,Leandro Brito Pereira dos Santos,Klaus,85
+nct,ext_santle,2025-12-15,Leandro Brito Pereira dos Santos,Klaus,143
+nct,ext_santle,2025-12-16,Leandro Brito Pereira dos Santos,Klaus,3
+nct,ext_santle,2025-12-17,Leandro Brito Pereira dos Santos,Klaus,2
+nct,ext_sarao,2025-12-08,Sarah Cristina Costa de Oliveira,Klaus,114
+nct,ext_sarao,2025-12-09,Sarah Cristina Costa de Oliveira,Klaus,128
+nct,ext_sarao,2025-12-10,Sarah Cristina Costa de Oliveira,Klaus,87
+nct,ext_sarao,2025-12-12,Sarah Cristina Costa de Oliveira,Klaus,71
+nct,ext_sarao,2025-12-15,Sarah Cristina Costa de Oliveira,Klaus,124
+nct,ext_sidavyd,2025-12-08,Davyd Lukas da Conceição Silva,Nycolle,134
+nct,ext_sidavyd,2025-12-09,Davyd Lukas da Conceição Silva,Nycolle,151
+nct,ext_sidavyd,2025-12-10,Davyd Lukas da Conceição Silva,Nycolle,96
+nct,ext_sidavyd,2025-12-11,Davyd Lukas da Conceição Silva,Nycolle,148
+nct,ext_sidavyd,2025-12-12,Davyd Lukas da Conceição Silva,Nycolle,123
+nct,ext_sidavyd,2025-12-15,Davyd Lukas da Conceição Silva,Nycolle,149
+nct,ext_sidavyd,2025-12-16,Davyd Lukas da Conceição Silva,Nycolle,3
+nct,ext_silelien,2025-12-08,Eliene Souza da Silva,Adriana,112
+nct,ext_silelien,2025-12-09,Eliene Souza da Silva,Adriana,136
+nct,ext_silelien,2025-12-10,Eliene Souza da Silva,Adriana,60
+nct,ext_silpinto,2025-12-08,Silvana Fernandes Pinto,Chayene,16
+nct,ext_silpinto,2025-12-09,Silvana Fernandes Pinto,Chayene,40
+nct,ext_silpinto,2025-12-10,Silvana Fernandes Pinto,Chayene,20
+nct,ext_silpinto,2025-12-11,Silvana Fernandes Pinto,Chayene,15
+nct,ext_silpinto,2025-12-12,Silvana Fernandes Pinto,Chayene,25
+nct,ext_silpinto,2025-12-15,Silvana Fernandes Pinto,Chayene,13
+nct,ext_silsilv,2025-12-08,Maria Eduarda Campos da Silva,Klaus,133
+nct,ext_silsilv,2025-12-09,Maria Eduarda Campos da Silva,Klaus,142
+nct,ext_silsilv,2025-12-10,Maria Eduarda Campos da Silva,Klaus,103
+nct,ext_silsilv,2025-12-11,Maria Eduarda Campos da Silva,Klaus,67
+nct,ext_silsilv,2025-12-12,Maria Eduarda Campos da Silva,Klaus,128
+nct,ext_silsilv,2025-12-13,Maria Eduarda Campos da Silva,Klaus,118
+nct,ext_silsilv,2025-12-15,Maria Eduarda Campos da Silva,Klaus,141
+nct,ext_silsilv,2025-12-16,Maria Eduarda Campos da Silva,Klaus,32
+nct,ext_silvizab,2025-12-08,Izabella Pereira Da Silva,Cinthya,183
+nct,ext_silvizab,2025-12-09,Izabella Pereira Da Silva,Cinthya,160
+nct,ext_silvizab,2025-12-10,Izabella Pereira Da Silva,Cinthya,203
+nct,ext_silvizab,2025-12-11,Izabella Pereira Da Silva,Cinthya,185
+nct,ext_silvizab,2025-12-15,Izabella Pereira Da Silva,Cinthya,156
+nct,ext_silvizab,2025-12-16,Izabella Pereira Da Silva,Cinthya,2
+nct,ext_soas,2025-12-08,Bruna Dias Soares,Adriana,87
+nct,ext_soas,2025-12-09,Bruna Dias Soares,Adriana,66
+nct,ext_soas,2025-12-10,Bruna Dias Soares,Adriana,47
+nct,ext_soas,2025-12-11,Bruna Dias Soares,Adriana,33
+nct,ext_soas,2025-12-12,Bruna Dias Soares,Adriana,69
+nct,ext_soas,2025-12-13,Bruna Dias Soares,Adriana,72
+nct,ext_soas,2025-12-15,Bruna Dias Soares,Adriana,57
+nct,ext_soas,2025-12-16,Bruna Dias Soares,Adriana,2
+nct,ext_soas,2025-12-17,Bruna Dias Soares,Adriana,3
+nct,ext_sothalyt,2025-12-08,Thalyta Gabriela Fernandes de Souza,Chayene,90
+nct,ext_sothalyt,2025-12-09,Thalyta Gabriela Fernandes de Souza,Chayene,127
+nct,ext_sothalyt,2025-12-10,Thalyta Gabriela Fernandes de Souza,Chayene,128
+nct,ext_sothalyt,2025-12-11,Thalyta Gabriela Fernandes de Souza,Chayene,173
+nct,ext_sothalyt,2025-12-12,Thalyta Gabriela Fernandes de Souza,Chayene,120
+nct,ext_sothalyt,2025-12-15,Thalyta Gabriela Fernandes de Souza,Chayene,104
+nct,ext_sothalyt,2025-12-16,Thalyta Gabriela Fernandes de Souza,Chayene,8
+nct,ext_sousbarb,2025-12-08,Barbara Ribeiro dos Santos Sousa,Adriana,111
+nct,ext_sousbarb,2025-12-09,Barbara Ribeiro dos Santos Sousa,Adriana,55
+nct,ext_sousbarb,2025-12-10,Barbara Ribeiro dos Santos Sousa,Adriana,85
+nct,ext_sousbarb,2025-12-11,Barbara Ribeiro dos Santos Sousa,Adriana,61
+nct,ext_sousbarb,2025-12-12,Barbara Ribeiro dos Santos Sousa,Adriana,142
+nct,ext_sousbarb,2025-12-13,Barbara Ribeiro dos Santos Sousa,Adriana,81
+nct,ext_sousbarb,2025-12-15,Barbara Ribeiro dos Santos Sousa,Adriana,98
+nct,ext_sousbarb,2025-12-16,Barbara Ribeiro dos Santos Sousa,Adriana,18
+nct,ext_stelasou,2025-12-08,Stela Bezerra de Souza,Chayene,30
+nct,ext_stelasou,2025-12-09,Stela Bezerra de Souza,Chayene,174
+nct,ext_stelasou,2025-12-10,Stela Bezerra de Souza,Chayene,224
+nct,ext_stelasou,2025-12-11,Stela Bezerra de Souza,Chayene,246
+nct,ext_stelasou,2025-12-12,Stela Bezerra de Souza,Chayene,128
+nct,ext_stelasou,2025-12-15,Stela Bezerra de Souza,Chayene,163
+nct,ext_stelasou,2025-12-16,Stela Bezerra de Souza,Chayene,18
+nct,ext_stelasou,2025-12-17,Stela Bezerra de Souza,Chayene,2
+nct,ext_stephas,2025-12-08,Stephane Sophia Gonzaga da Silva,Adriana,52
+nct,ext_stephas,2025-12-10,Stephane Sophia Gonzaga da Silva,Adriana,43
+nct,ext_stephas,2025-12-11,Stephane Sophia Gonzaga da Silva,Adriana,47
+nct,ext_talits,2025-12-08,Talita Gabriela Cordeiro Santana,Cinthya,52
+nct,ext_talits,2025-12-13,Talita Gabriela Cordeiro Santana,Cinthya,212
+nct,ext_talits,2025-12-15,Talita Gabriela Cordeiro Santana,Cinthya,176
+nct,ext_talits,2025-12-16,Talita Gabriela Cordeiro Santana,Cinthya,1
+nct,ext_talits,2025-12-17,Talita Gabriela Cordeiro Santana,Cinthya,3
+nct,ext_tava,2025-12-08,Ana Luisa Guedes Tavares,Adriana,100
+nct,ext_tava,2025-12-09,Ana Luisa Guedes Tavares,Adriana,203
+nct,ext_tava,2025-12-10,Ana Luisa Guedes Tavares,Adriana,66
+nct,ext_tava,2025-12-11,Ana Luisa Guedes Tavares,Adriana,141
+nct,ext_tava,2025-12-12,Ana Luisa Guedes Tavares,Adriana,118
+nct,ext_tava,2025-12-15,Ana Luisa Guedes Tavares,Adriana,105
+nct,ext_theferre,2025-12-08,Therlys Alencar Ferreira,Klaus,75
+nct,ext_theferre,2025-12-09,Therlys Alencar Ferreira,Klaus,106
+nct,ext_theferre,2025-12-10,Therlys Alencar Ferreira,Klaus,113
+nct,ext_theferre,2025-12-11,Therlys Alencar Ferreira,Klaus,114
+nct,ext_theferre,2025-12-12,Therlys Alencar Ferreira,Klaus,63
+nct,ext_theferre,2025-12-13,Therlys Alencar Ferreira,Klaus,95
+nct,ext_theferre,2025-12-15,Therlys Alencar Ferreira,Klaus,72
+nct,ext_theferre,2025-12-16,Therlys Alencar Ferreira,Klaus,7
+nct,ext_theferre,2025-12-17,Therlys Alencar Ferreira,Klaus,4
+nct,ext_thimaia,2025-12-08,Thiago Alexandre Maia,Cinthya,128
+nct,ext_thimaia,2025-12-09,Thiago Alexandre Maia,Cinthya,191
+nct,ext_thimaia,2025-12-10,Thiago Alexandre Maia,Cinthya,168
+nct,ext_thimaia,2025-12-11,Thiago Alexandre Maia,Cinthya,151
+nct,ext_thimaia,2025-12-12,Thiago Alexandre Maia,Cinthya,157
+nct,ext_thimaia,2025-12-13,Thiago Alexandre Maia,Cinthya,156
+nct,ext_thimaia,2025-12-15,Thiago Alexandre Maia,Cinthya,171
+nct,ext_valqucar,2025-12-08,Valquiria Alves Ferreira de Carvalho,Klaus,147
+nct,ext_valqucar,2025-12-09,Valquiria Alves Ferreira de Carvalho,Klaus,129
+nct,ext_valqucar,2025-12-10,Valquiria Alves Ferreira de Carvalho,Klaus,120
+nct,ext_valqucar,2025-12-11,Valquiria Alves Ferreira de Carvalho,Klaus,195
+nct,ext_valqucar,2025-12-12,Valquiria Alves Ferreira de Carvalho,Klaus,96
+nct,ext_valqucar,2025-12-15,Valquiria Alves Ferreira de Carvalho,Klaus,103
+nct,ext_valqucar,2025-12-16,Valquiria Alves Ferreira de Carvalho,Klaus,47
+nct,ext_viem,2025-12-12,Maria Clara Duraes Vieira ,Adriana,11
+nct,ext_viem,2025-12-13,Maria Clara Duraes Vieira ,Adriana,1
+nct,ext_vitomati,2025-12-08,Vitor Moraes Matias,Nycolle,159
+nct,ext_vitomati,2025-12-09,Vitor Moraes Matias,Nycolle,161
+nct,ext_vitomati,2025-12-10,Vitor Moraes Matias,Nycolle,159
+nct,ext_vitomati,2025-12-11,Vitor Moraes Matias,Nycolle,182
+nct,ext_vitomati,2025-12-12,Vitor Moraes Matias,Nycolle,153
+nct,ext_vitomati,2025-12-16,Vitor Moraes Matias,Nycolle,2
+nct,ext_yamin,2025-12-08,YASMIM GUIMARAES PONCE,Nycolle,62
+nct,ext_yamin,2025-12-09,YASMIM GUIMARAES PONCE,Nycolle,30
+nct,ext_yamin,2025-12-10,YASMIM GUIMARAES PONCE,Nycolle,33
+nct,ext_yamin,2025-12-11,YASMIM GUIMARAES PONCE,Nycolle,62
+nct,ext_yamin,2025-12-12,YASMIM GUIMARAES PONCE,Nycolle,90
+nct,ext_yamin,2025-12-15,YASMIM GUIMARAES PONCE,Nycolle,42
+nct,ext_yamin,2025-12-16,YASMIM GUIMARAES PONCE,Nycolle,9
+nct,ext_yasdamas,2025-12-08,Yasmyn Pereira Damasio,Cinthya,168
+nct,ext_yasdamas,2025-12-09,Yasmyn Pereira Damasio,Cinthya,156
+nct,ext_yasdamas,2025-12-10,Yasmyn Pereira Damasio,Cinthya,192
+nct,ext_yasdamas,2025-12-11,Yasmyn Pereira Damasio,Cinthya,162
+nct,ext_yasdamas,2025-12-12,Yasmyn Pereira Damasio,Cinthya,215
+nct,ext_yasdamas,2025-12-15,Yasmyn Pereira Damasio,Cinthya,165
+nct,ext_yasdamas,2025-12-16,Yasmyn Pereira Damasio,Cinthya,9
+nct,ext_yasms,2025-12-08,Yasmin Alves de Sousa,Cinthya,191
+nct,ext_yasms,2025-12-13,Yasmin Alves de Sousa,Cinthya,147
+nct,ext_yasms,2025-12-17,Yasmin Alves de Sousa,Cinthya,5
